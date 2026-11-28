@@ -5,7 +5,7 @@ Historias reales e impactantes, narradas con IA, para Instagram (y después TikT
 ## Cómo funciona
 1. **Cerebro diario** (tarea programada de Claude): busca tendencias, investiga con 2+ fuentes,
    escribe guiones y crea los videos (`PROCESO.md`). Los deja en la rama `cola-videos`.
-2. **Publicador** (GitHub Actions, cada 15 min): te manda cada video a **Telegram** con botones
+2. **Publicador** (GitHub Actions, cada 30 min, de 6 am a 9 pm): te manda cada video a **Telegram** con botones
    ✅ Publicar / ❌ Descartar, y publica lo aprobado a las 7:00, 12:30 y 19:30 (hora de Texas).
 3. **Analista** (GitHub Actions, domingos): métricas de cada Reel → resumen por Telegram → el cerebro ajusta.
 

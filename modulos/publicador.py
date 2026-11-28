@@ -1,6 +1,6 @@
 """Módulo 5 – Aprobación por Telegram + Publicador de Instagram (Meta Graph API).
 
-Se ejecuta cada ~15 minutos (GitHub Actions). En cada vuelta:
+Se ejecuta cada ~30 minutos (GitHub Actions). En cada vuelta:
   1. Envía a Telegram los videos nuevos de la cola, con botones ✅ Publicar / ❌ Descartar.
   2. Lee los botones que tocaste.
   3. Si es un horario de publicación y hay un video aprobado, lo sube como Reel.
