@@ -152,6 +152,9 @@ def publicar_si_toca(est):
 
 
 def main():
+    if not os.environ.get("TELEGRAM_TOKEN") or not os.environ.get("TELEGRAM_CHAT_ID"):
+        print("Falta configurar TELEGRAM_TOKEN / TELEGRAM_CHAT_ID en los Secrets de GitHub. Nada que hacer.")
+        return
     est = leer_estado()
     try:
         enviar_nuevos(est)
