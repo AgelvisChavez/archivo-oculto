@@ -1,0 +1,91 @@
+{
+  "id": "2026-11-28-vuelo-19",
+  "titulo": "El Vuelo 19: 5 aviones desaparecieron en 1945… y nunca los encontraron",
+  "categoria": "desapariciones",
+  "voz": "es-MX-JorgeNeural",
+  "escenas": [
+    {
+      "texto": "En 1945, cinco aviones militares despegaron de Florida… y jamás volvieron.",
+      "prompt": "five vintage 1940s navy propeller torpedo bombers clearly visible flying in tight formation toward the camera above a dark stormy ocean, cinematic"
+    },
+    {
+      "texto": "Un vuelo de entrenamiento. Catorce hombres a bordo.",
+      "prompt": "1940s naval air station runway in Florida, vintage propeller airplanes lined up, golden afternoon light, cinematic wide shot, film still"
+    },
+    {
+      "texto": "En pleno vuelo, el líder avisó por radio: sus brújulas no funcionaban.",
+      "prompt": "close up of a vintage 1940s airplane cockpit compass and instruments, needle spinning, dramatic shadows, cinematic, tense atmosphere"
+    },
+    {
+      "texto": "Creía estar sobre los Cayos de Florida. Probablemente estaba mucho más lejos.",
+      "prompt": "silhouette of a 1940s pilot seen from behind inside a cockpit looking at an endless ocean horizon, no face visible, cinematic, dusk"
+    },
+    {
+      "texto": "El combustible se agotaba… y la radio quedó en silencio.",
+      "prompt": "old 1940s military radio room at night, glowing vacuum tube radio, empty chair, headphones on table, cinematic dark mood"
+    },
+    {
+      "texto": "Esa noche, un hidroavión salió a buscarlos con trece tripulantes.",
+      "prompt": "large 1940s flying boat seaplane taking off from water at night, searchlights, mist, cinematic, dramatic"
+    },
+    {
+      "texto": "Tres minutos después de despegar, envió su último mensaje… y también desapareció.",
+      "prompt": "distant orange glow on a dark night ocean horizon, smoke, ominous, cinematic wide shot, no people"
+    },
+    {
+      "texto": "La Marina buscó en más de trescientas mil millas cuadradas. Nada. Ni un ala. Ni un cuerpo.",
+      "prompt": "vast empty dark ocean seen from above, tiny search ship with spotlight, overwhelming scale, cinematic aerial shot, fog"
+    },
+    {
+      "texto": "Informe oficial: causas desconocidas. Así nació la leyenda del Triángulo de las Bermudas.",
+      "prompt": "old typewritten classified navy report on a desk with a map of the Atlantic and a red triangle drawn between Florida, Bermuda and Puerto Rico, cinematic lamp light"
+    },
+    {
+      "texto": "Pero no hay pruebas de nada sobrenatural. Lo más probable: se perdieron y se quedaron sin combustible.",
+      "prompt": "single vintage propeller airplane silhouette disappearing into dark storm clouds over the ocean, cinematic, melancholic"
+    },
+    {
+      "texto": "¿Tú qué crees que pasó? Te leo en los comentarios.",
+      "prompt": "calm ocean at dawn with soft fog, faint silhouette of five airplanes in the clouds like ghosts, cinematic, mysterious, beautiful"
+    }
+  ],
+  "descripcion": "5 de diciembre de 1945: cinco bombarderos Avenger de la Marina de EE. UU. despegaron de Fort Lauderdale en un vuelo de entrenamiento y desaparecieron con sus 14 tripulantes. El hidroavión que salió a buscarlos (13 tripulantes) también se perdió, probablemente por un incendio en vuelo. Nunca se encontraron restos del Vuelo 19.\n\n✅ Hechos verificados con fuentes (Marina de EE. UU., Smithsonian, History).\n⚠️ El \"Triángulo de las Bermudas\" es una leyenda: no existe prueba de fenómenos sobrenaturales.\n🤖 Imágenes y voz creadas con IA. Recreación ilustrativa, no son imágenes reales.",
+  "hashtags": [
+    "#vuelo19",
+    "#misterio",
+    "#triangulodelasbermudas",
+    "#historiareal",
+    "#casosreales",
+    "#misteriossinresolver",
+    "#historia",
+    "#curiosidades"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Naval History and Heritage Command (Marina de EE. UU.) – H-Gram 057-4",
+      "url": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-057/h-057-4.html"
+    },
+    {
+      "nombre": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-the-disappearance-of-flight-19-a-navy-squadron-lost-in-1945-fueled-the-legend-of-the-bermuda-triangle-180987759/"
+    },
+    {
+      "nombre": "History.com",
+      "url": "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19"
+    }
+  ],
+  "verificacion": {
+    "confirmado": [
+      "Fecha 5-dic-1945, 5 TBM Avenger, 14 tripulantes, salida de NAS Fort Lauderdale",
+      "Líder: Tte. Charles C. Taylor",
+      "PBM Mariner despegó 19:27, último mensaje 19:30, 13 tripulantes, nunca regresó",
+      "Búsqueda en >300.000 millas cuadradas sin hallar restos",
+      "Junta de la Marina: 'causas o razones desconocidas'"
+    ],
+    "hipotesis_o_leyenda": [
+      "Desorientación + falta de combustible (explicación más aceptada, no confirmada)",
+      "Incendio en vuelo del Mariner (probable según la Marina)",
+      "Triángulo de las Bermudas: leyenda sin pruebas"
+    ]
+  }
+}

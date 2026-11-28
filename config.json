@@ -1,0 +1,11 @@
+{
+  "nombre_cuenta": "Archivo Oculto",
+  "zona_horaria": "America/Chicago",
+  "horarios_publicacion": ["07:00", "12:30", "19:30"],
+  "max_reels_por_dia": 3,
+  "videos_por_dia_a_crear": 2,
+  "aprobacion_manual": true,
+  "meta_api_version": "v23.0",
+  "voz": "es-MX-JorgeNeural",
+  "duracion_objetivo_segundos": [40, 65]
+}

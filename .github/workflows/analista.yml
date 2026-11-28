@@ -1,0 +1,24 @@
+name: Analista semanal
+on:
+  schedule:
+    - cron: "17 14 * * 0"   # domingos ~9 am hora de Texas
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  analizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python -m modulos.analista
+      - run: |
+          git config user.name "archivo-oculto-bot"; git config user.email "bot@users.noreply.github.com"
+          git add datos/metricas.json
+          git diff --cached --quiet || (git commit -m "Métricas semanales" && git pull --rebase && git push)
