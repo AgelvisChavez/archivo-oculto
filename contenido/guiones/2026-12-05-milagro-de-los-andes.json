@@ -22,7 +22,7 @@
     },
     {
       "texto": "Octubre de 1972. Vuelo 571 de la Fuerza Aérea Uruguaya. Cuarenta y cinco a bordo, muchos de un equipo de rugby.",
-      "prompt": "1970s propeller airliner flying between snowy Andes peaks, cloudy sky, cinematic wide shot",
+      "prompt": "vintage 1970s twin-engine turboprop airliner with two propellers on high wings, Fairchild FH-227 style, small passenger plane flying low between snowy Andes peaks, cloudy sky, cinematic wide shot, film grain",
       "ov": "expediente",
       "titulo": "vuelo_571.txt",
       "lineas": [
@@ -124,6 +124,10 @@
       "resaltar": [
         "cruzado",
         "esperado"
+      ],
+      "pregunta": [
+        "¿CRUZAR",
+        "O ESPERAR?"
       ]
     }
   ],
@@ -162,5 +166,6 @@
       "Rescate 22-23 dic 1972"
     ],
     "hipotesis_o_leyenda": []
-  }
+  },
+  "portada_ms": 3828
 }

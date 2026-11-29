@@ -138,6 +138,10 @@
       "resaltar": [
         "espía",
         "crees"
+      ],
+      "pregunta": [
+        "¿ESPÍA, AMANTE",
+        "O ALGO MÁS?"
       ]
     }
   ],
@@ -179,5 +183,6 @@
       "Espía / amante: especulación",
       "Confirmación oficial del forense pendiente según fuentes"
     ]
-  }
+  },
+  "portada_ms": 3659
 }

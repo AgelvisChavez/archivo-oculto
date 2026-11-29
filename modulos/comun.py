@@ -58,7 +58,33 @@ def tg_mensaje(texto, botones=None):
     return _tg("sendMessage", data=datos)
 
 
+TG_MAX = 45 * 1024 * 1024  # los bots de Telegram no pueden enviar archivos de más de 50 MB
+
+
+def _vista_previa(ruta):
+    """Copia comprimida (720p) solo para revisar en Telegram; a Instagram se sube el original."""
+    import shutil, subprocess, tempfile
+    ff = shutil.which("ffmpeg")
+    if not ff:
+        try:
+            import imageio_ffmpeg
+            ff = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            return None
+    salida = Path(tempfile.gettempdir()) / f"previa_{Path(ruta).name}"
+    r = subprocess.run([ff, "-v", "error", "-y", "-i", str(ruta), "-vf", "scale=720:-2", "-c:v", "libx264",
+                        "-preset", "veryfast", "-b:v", "2500k", "-maxrate", "3M", "-bufsize", "6M",
+                        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(salida)])
+    return salida if r.returncode == 0 and salida.exists() and salida.stat().st_size < TG_MAX else None
+
+
 def tg_video(ruta, texto):
+    ruta = Path(ruta)
+    if ruta.stat().st_size > TG_MAX:
+        previa = _vista_previa(ruta)
+        if not previa:  # sin ffmpeg: avisar con texto en vez de fallar
+            return tg_mensaje(texto + "\n\n(El video pesa demasiado para Telegram; revísalo en la rama cola-videos de GitHub.)")
+        ruta = previa
     with open(ruta, "rb") as f:
         return _tg("sendVideo", data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": texto[:1000],
                                       "supports_streaming": "true"}, files={"video": f})

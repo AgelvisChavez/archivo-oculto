@@ -151,6 +151,10 @@
       "resaltar": [
         "crees",
         "comentarios"
+      ],
+      "pregunta": [
+        "¿LA NIEVE",
+        "O ALGO MÁS?"
       ]
     }
   ],
@@ -191,5 +195,6 @@
       "Avalancha de placa: hipótesis más sólida, los autores no la dan por definitiva",
       "Ovnis, armas, yeti: sin pruebas"
     ]
-  }
+  },
+  "portada_ms": 4804
 }

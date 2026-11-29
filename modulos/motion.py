@@ -637,9 +637,9 @@ def crear(ruta_guion):
     salida = salida_dir / f"{g['id']}.mp4"
     proc = subprocess.Popen([FF, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium",
-                             # tope de 7 Mbps: GitHub rechaza archivos >100 MB y el grano disparaba el peso
-                             # (Instagram recomprime igual a menos bitrate, no se pierde calidad visible)
-                             "-crf", "20", "-maxrate", "7M", "-bufsize", "14M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                             # tope de 5 Mbps (~40 MB por minuto): GitHub rechaza >100 MB, Telegram >50 MB, y el
+                             # grano disparaba el peso. Instagram recomprime igual a menos bitrate.
+                             "-crf", "20", "-maxrate", "5M", "-bufsize", "10M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                              "-movflags", "+faststart", str(salida)], stdin=subprocess.PIPE)
     viñeta, granos = capa_viñeta(), capas_grano()
     negro = Image.new("RGB", (W, H)); blanco = Image.new("RGB", (W, H), BL)

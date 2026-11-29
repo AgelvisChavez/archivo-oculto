@@ -122,6 +122,10 @@
       "resaltar": [
         "quedado",
         "comentarios"
+      ],
+      "pregunta": [
+        "¿TE HABRÍAS",
+        "QUEDADO?"
       ]
     }
   ],
@@ -160,5 +164,6 @@
       "Árbol de Navidad anual de Nueva Escocia a Boston"
     ],
     "hipotesis_o_leyenda": []
-  }
+  },
+  "portada_ms": 4469
 }

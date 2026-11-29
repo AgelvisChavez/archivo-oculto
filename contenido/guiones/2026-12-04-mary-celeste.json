@@ -134,6 +134,10 @@
       "resaltar": [
         "abandonarías",
         "hundía"
+      ],
+      "pregunta": [
+        "¿POR QUÉ LO",
+        "ABANDONARON?"
       ]
     }
   ],
@@ -175,5 +179,6 @@
       "Comida servida: mito (Conan Doyle)",
       "Huida por miedo: hipótesis"
     ]
-  }
+  },
+  "portada_ms": 3660
 }

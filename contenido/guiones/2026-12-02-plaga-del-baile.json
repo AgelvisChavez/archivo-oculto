@@ -133,6 +133,10 @@
       "resaltar": [
         "mente",
         "comentarios"
+      ],
+      "pregunta": [
+        "¿LA MENTE",
+        "O ALGO MÁS?"
       ]
     }
   ],
@@ -174,5 +178,6 @@
       "Muertes discutidas",
       "Histeria colectiva (Waller) más aceptada; cornezuelo poco probable"
     ]
-  }
+  },
+  "portada_ms": 4708
 }

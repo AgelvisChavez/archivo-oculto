@@ -137,6 +137,10 @@
       "resaltar": [
         "ola",
         "comentarios"
+      ],
+      "pregunta": [
+        "¿UNA OLA",
+        "O ALGO MÁS?"
       ]
     }
   ],
@@ -178,5 +182,6 @@
       "Ola gigante: explicación más aceptada, no probada",
       "Diario con frases extrañas: autenticidad dudosa"
     ]
-  }
+  },
+  "portada_ms": 4121
 }
