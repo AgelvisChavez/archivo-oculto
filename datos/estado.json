@@ -1,11 +1,13 @@
 {
   "videos": {
     "2026-11-28-vuelo-19": {
-      "estado": "esperando_aprobacion",
-      "enviado": "2026-11-28T19:11:48.254098-06:00"
+      "estado": "aprobado",
+      "enviado": "2026-11-28T19:11:48.254098-06:00",
+      "aprobado": "2026-11-28T20:04:44.114415-06:00",
+      "errores": 1
     }
   },
-  "telegram_offset": 999130566,
+  "telegram_offset": 999130568,
   "publicaciones": [],
   "telegram_chat_id": 115659387
 }
