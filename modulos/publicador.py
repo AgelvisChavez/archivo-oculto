@@ -264,9 +264,12 @@ def vincular_chat(est):
 
 def main():
     if not os.environ.get("TELEGRAM_TOKEN"):
-        print("Falta configurar TELEGRAM_TOKEN en los Secrets de GitHub. Nada que hacer.")
-        return
+        # antes salía en silencio con "success" y nadie se enteraba; ahora la ejecución sale en ROJO
+        print("ERROR: falta TELEGRAM_TOKEN en los Secrets de GitHub (Settings > Secrets > Actions).")
+        sys.exit(1)
     est = leer_estado()
+    print(f"Estado: offset {est.get('telegram_offset')}, "
+          f"{sum(v['estado'] == 'esperando_aprobacion' for v in est['videos'].values())} esperando aprobación")
     if not vincular_chat(est):
         guardar_estado(est)
         return
