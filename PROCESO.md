@@ -38,12 +38,34 @@ Crea `contenido/guiones/AAAA-MM-DD-slug.json` con el mismo formato que
   usar siluetas, de espaldas, manos, objetos, lugares. Nada gráfico ni violento explícito.
 - Nada de noticias falsas, difamación ni acusaciones a personas vivas.
 
+### Gráficos de cada escena (estilo "expediente", OBLIGATORIO)
+Cada escena lleva, además de `texto` y `prompt`, campos para los gráficos animados.
+Ejemplo completo: `contenido/ejemplos/vuelo-19-motion.json`.
+- `resaltar`: 1-3 palabras de esa frase que salen en NARANJA en los subtítulos (las de más impacto).
+- `ov`: el panel animado de la escena. Alterna tipos; no repitas el mismo dos escenas seguidas.
+  - `contador`: `titulo`, `num` (número), `label`, opcional `extra` (texto rojo), `t_cuenta` (seg. que tarda en subir).
+    **Úsalo en la escena 1** con el dato más impactante (`t_cuenta: 0.6`) para el gancho.
+  - `expediente`: `titulo` (ej. "expediente.txt"), `lineas` (2-4 líneas cortas tipo ficha, máx. 28 caracteres).
+  - `reloj`: `titulo`, `hora` (ej. "19:30" o un año "1945"), `label`.
+  - `combustible`: `titulo` (barra que se vacía + señal que se pierde; para "se acaba el tiempo/aire/señal").
+  - `brujula`: `titulo`, `label` (aguja descontrolada; para desorientación).
+  - `mapa`: `titulo` (ruta punteada hacia un "¿AQUÍ?"). Sus etiquetas son del Vuelo 19: úsalo solo si encaja.
+  - `sello`: `titulo`, `sello` (ej. "CAUSA DESCONOCIDA", "CASO CERRADO"), `t_sello` (seg.).
+  - `veredicto`: `titulo`, `lineas`: `[["TEXTO", true/false], …]` (✓ naranja / ✗ rojo). Ideal para separar
+    lo confirmado de la leyenda.
+  - `cta`: solo en la ÚLTIMA escena (pregunta final + caja de comentario).
+- `sticker` (opcional, en 3-4 escenas): 1-3 palabras en mayúsculas ("JAMÁS VOLVIERON", "NI UN RESTO").
+  `sticker_rojo: true` para el momento más fuerte. `t_sticker` (0-1) = en qué parte de la escena aparece.
+- Todo número que aparezca en un gráfico debe estar verificado igual que el guion.
+
 ## Módulo 4 – Crear el video
 ```bash
-python -m modulos.visual contenido/guiones/<id>.json
+python -m modulos.motion contenido/guiones/<id>.json
 ```
-Revisa 3-4 fotogramas (ffmpeg) para comprobar que las imágenes tienen sentido; si una es mala,
-borra `contenido/trabajo/<id>/img_XX.jpg`, mejora el prompt y vuelve a correr.
+(El estilo anterior, solo imágenes, sigue disponible con `python -m modulos.visual`.)
+Revisa 3-4 fotogramas (ffmpeg) para comprobar que las imágenes y los gráficos se ven bien y que ningún
+texto se sale de la pantalla; si una imagen es mala, borra `contenido/trabajo/<id>/img_XX.jpg`,
+mejora el prompt y vuelve a correr.
 
 ## Entregar a la cola de aprobación
 1. En `main`: commit de los guiones e ideas (los videos NO van en main).
