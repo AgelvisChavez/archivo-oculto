@@ -47,5 +47,10 @@
       "media_id": "17958316332292809"
     }
   ],
-  "telegram_chat_id": 115659387
+  "telegram_chat_id": 115659387,
+  "ultima_revision": {
+    "hora": "2026-11-29T17:40:06-06:00",
+    "actualizaciones": 0,
+    "botones": []
+  }
 }
