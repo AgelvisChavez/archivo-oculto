@@ -1,0 +1,23 @@
+[
+  {
+    "fecha": "2026-11-29T08:59:54.889279-06:00",
+    "seguidores": 614,
+    "reels": [
+      {
+        "video": "2026-11-28-vuelo-19",
+        "categoria": "desapariciones",
+        "publicado": "2026-11-28T20:17:36.945824-06:00",
+        "views": 151,
+        "reach": 109,
+        "likes": 10,
+        "comments": 7,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 19,
+        "ig_reels_avg_watch_time": 23942,
+        "ig_reels_video_view_total_time": 2705452,
+        "retencion_seg": 23.9
+      }
+    ]
+  }
+]
