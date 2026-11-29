@@ -7,5 +7,5 @@
   "aprobacion_manual": true,
   "meta_api_version": "v23.0",
   "voz": "es-MX-JorgeNeural",
-  "duracion_objetivo_segundos": [40, 65]
+  "duracion_objetivo_segundos": [35, 55]
 }

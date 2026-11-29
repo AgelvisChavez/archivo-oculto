@@ -29,9 +29,15 @@ Para las `videos_por_dia_a_crear` mejores (ver `config.json`):
 ## Módulo 3 – Guionista
 Crea `contenido/guiones/AAAA-MM-DD-slug.json` con el mismo formato que
 `contenido/guiones/2026-11-28-vuelo-19.json`. Reglas:
-- 40 a 65 segundos de voz (≈ 110-150 palabras), 8 a 12 escenas.
-- **Gancho brutal** en la primera frase (dato concreto + misterio).
-- Frases cortas, suspenso creciente, **giro final**, y cierra con **una pregunta** para comentarios.
+- 35 a 55 segundos de voz (≈ 95-140 palabras), 8 a 11 escenas. Más corto = más gente lo ve
+  completo, y Instagram empuja los Reels que se ven hasta el final.
+- **Gancho brutal** en la primera frase, que se entienda en menos de 2 segundos (dato concreto +
+  misterio). Nada de introducciones ("Hoy te voy a contar…"): el video arranca en el hecho.
+- **Bucle abierto** en las primeras 3 escenas: una promesa que solo se cumple al final
+  ("pero lo más extraño llegó después…", "y el informe oficial dijo algo que nadie esperaba").
+- Frases cortas, suspenso creciente, **giro final**, y cierra con **una pregunta** para comentarios
+  que tenga dos bandos (que la gente discuta), no una pregunta de sí/no.
+- Si se puede, que la última frase enlace con la primera, para que el video se repita solo sin que se note.
 - Si algo no está confirmado, el guion lo dice en voz ("según la leyenda…", "nunca se probó…").
 - Título, descripción (con "🤖 Imágenes y voz creadas con IA") y 5 a 10 hashtags en español.
 - Prompts de imagen en inglés, cinematográficos. **Nunca** caras de personas reales identificables:
@@ -41,6 +47,8 @@ Crea `contenido/guiones/AAAA-MM-DD-slug.json` con el mismo formato que
 ### Gráficos de cada escena (estilo "expediente", OBLIGATORIO)
 Cada escena lleva, además de `texto` y `prompt`, campos para los gráficos animados.
 Ejemplo completo: `contenido/ejemplos/vuelo-19-motion.json`.
+- `caso` (en la raíz del guion, no en la escena): número de expediente de 3 cifras que sale en la cabecera
+  ("ARCHIVO OCULTO · 019") y en cada panel. Usa uno distinto por video (ej. el siguiente al último usado).
 - `resaltar`: 1-3 palabras de esa frase que salen en NARANJA en los subtítulos (las de más impacto).
 - `ov`: el panel animado de la escena. Alterna tipos; no repitas el mismo dos escenas seguidas.
   - `contador`: `titulo`, `num` (número), `label`, opcional `extra` (texto rojo), `t_cuenta` (seg. que tarda en subir).
@@ -49,13 +57,20 @@ Ejemplo completo: `contenido/ejemplos/vuelo-19-motion.json`.
   - `reloj`: `titulo`, `hora` (ej. "19:30" o un año "1945"), `label`.
   - `combustible`: `titulo` (barra que se vacía + señal que se pierde; para "se acaba el tiempo/aire/señal").
   - `brujula`: `titulo`, `label` (aguja descontrolada; para desorientación).
-  - `mapa`: `titulo` (ruta punteada hacia un "¿AQUÍ?"). Sus etiquetas son del Vuelo 19: úsalo solo si encaja.
-  - `sello`: `titulo`, `sello` (ej. "CAUSA DESCONOCIDA", "CASO CERRADO"), `t_sello` (seg.).
+  - `mapa`: `titulo`, `origen` (punto de partida), opcional `supuesto` (dónde se creía que estaba),
+    `destino` (texto del punto final, ej. "¿AQUÍ?"). Etiquetas cortas, máx. 16 caracteres.
+  - `sello`: `titulo`, `sello` (ej. "CAUSA DESCONOCIDA", "CASO CERRADO"), `t_sello` (seg.). Opcional
+    `lugares`: 3 nombres para dibujar un triángulo; sin `lugares` sale un documento con renglones tachados.
   - `veredicto`: `titulo`, `lineas`: `[["TEXTO", true/false], …]` (✓ naranja / ✗ rojo). Ideal para separar
     lo confirmado de la leyenda.
-  - `cta`: solo en la ÚLTIMA escena (pregunta final + caja de comentario).
+  - `cta`: solo en la ÚLTIMA escena (pregunta final + caja de comentario). `comentario`: respuesta de
+    ejemplo que se escribe sola en la caja (máx. 30 caracteres, que invite a opinar distinto).
 - `sticker` (opcional, en 3-4 escenas): 1-3 palabras en mayúsculas ("JAMÁS VOLVIERON", "NI UN RESTO").
   `sticker_rojo: true` para el momento más fuerte. `t_sticker` (0-1) = en qué parte de la escena aparece.
+  Mientras el sticker está en pantalla, se ocultan los subtítulos que repiten sus palabras (no salen dos veces).
+- Estilo visual (lo aplica el código, no hay que tocarlo): gradación de color común a todas las imágenes,
+  paneles tipo ficha de archivo, un solo destello (en el sello), rebotes suaves y stickers fuera de la zona
+  derecha donde Instagram pone sus botones.
 - Todo número que aparezca en un gráfico debe estar verificado igual que el guion.
 
 ## Módulo 4 – Crear el video

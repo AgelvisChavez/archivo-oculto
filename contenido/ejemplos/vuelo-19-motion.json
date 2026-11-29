@@ -1,5 +1,6 @@
 {
   "id": "ejemplo-vuelo-19",
+  "caso": "019",
   "titulo": "El Vuelo 19: 5 aviones desaparecieron en 1945… y nunca los encontraron",
   "categoria": "desapariciones",
   "voz": "es-MX-JorgeNeural",
@@ -55,7 +56,10 @@
       "resaltar": [
         "cayos",
         "lejos"
-      ]
+      ],
+      "origen": "FT. LAUDERDALE",
+      "supuesto": "CAYOS (CREÍA)",
+      "destino": "¿AQUÍ?"
     },
     {
       "texto": "El combustible se agotaba… y la radio quedó en silencio.",
@@ -126,6 +130,11 @@
         "desconocidas",
         "bermudas",
         "leyenda"
+      ],
+      "lugares": [
+        "FLORIDA",
+        "BERMUDAS",
+        "PUERTO RICO"
       ]
     },
     {
@@ -160,7 +169,8 @@
       "resaltar": [
         "crees",
         "comentarios"
-      ]
+      ],
+      "comentario": "Se quedaron sin combustible"
     }
   ],
   "descripcion": "5 de diciembre de 1945: cinco bombarderos Avenger de la Marina de EE. UU. despegaron de Fort Lauderdale en un vuelo de entrenamiento y desaparecieron con sus 14 tripulantes. El hidroavión que salió a buscarlos (13 tripulantes) también se perdió, probablemente por un incendio en vuelo. Nunca se encontraron restos del Vuelo 19.\n\n✅ Hechos verificados con fuentes (Marina de EE. UU., Smithsonian, History).\n⚠️ El \"Triángulo de las Bermudas\" es una leyenda: no existe prueba de fenómenos sobrenaturales.\n🤖 Imágenes y voz creadas con IA. Recreación ilustrativa, no son imágenes reales.",

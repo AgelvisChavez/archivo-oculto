@@ -66,7 +66,12 @@ def voz(texto, nombre_voz, mp3):
             pal = asyncio.run(_voz(texto, nombre_voz, mp3))
             pcm = subprocess.run([FF, "-v", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
                                  capture_output=True, check=True).stdout
-            return pal, np.frombuffer(pcm, dtype=np.float32).copy()
+            pcm = np.frombuffer(pcm, dtype=np.float32).copy()
+            # quita el silencio inicial de la voz para que la frase arranque justo en el corte
+            sonido = np.flatnonzero(np.abs(pcm) > 0.03 * np.abs(pcm).max())
+            ini = max(0, int(sonido[0]) - int(0.015 * SR)) if len(sonido) else 0
+            pal = [{**p, "t": max(0.0, p["t"] - ini / SR)} for p in pal]
+            return pal, pcm[ini:]
         except Exception as e:
             print("  reintento voz:", e); time.sleep(3)
     raise RuntimeError("No se pudo generar la voz")
@@ -99,9 +104,21 @@ def imagen(prompt, ruta, semilla):
     im = im.resize((math.ceil(im.width * esc), math.ceil(im.height * esc)), Image.LANCZOS)
     x, y = (im.width - bw) // 2, (im.height - bh) // 2
     im = im.crop((x, y, x + bw, y + bh))
-    im = ImageEnhance.Color(im).enhance(0.7)
-    im = ImageEnhance.Contrast(im).enhance(1.12)
-    return ImageEnhance.Brightness(im).enhance(0.62)
+    return gradear(im)
+
+
+def gradear(im):
+    """Gradación común para todas las escenas (skill color-motion): sombras frías azul petróleo,
+    luces cálidas, curva S suave y saturación contenida. Así imágenes IA distintas parecen un mismo rodaje."""
+    a = np.asarray(im).astype(np.float32) / 255
+    lum = (a @ np.array([0.299, 0.587, 0.114], np.float32))[..., None]
+    a = lum + (a - lum) * 0.72                                       # saturación contenida
+    s = a * a * (3 - 2 * a)                                          # curva S (contraste cinematográfico)
+    a = a * 0.7 + s * 0.3
+    a += (1 - lum) * np.array([-0.025, 0.012, 0.035], np.float32)   # sombras azul petróleo
+    a += lum * np.array([0.045, 0.018, -0.03], np.float32)          # luces cálidas
+    a = np.clip(a * 0.66 + 0.012, 0, 1)                              # más oscuro para que lean los gráficos
+    return Image.fromarray((a * 255).astype(np.uint8))
 
 
 # ---------------- capas fijas ----------------
@@ -120,12 +137,13 @@ def capas_grano(n=4):
 def panel(w, h, titulo):
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([0, 0, w - 1, h - 1], 24, fill=(12, 12, 15, 215), outline=NAR + (210,), width=3)
-    d.rounded_rectangle([3, 3, w - 4, 62], 22, fill=(30, 30, 35, 240))
-    d.rectangle([3, 40, w - 4, 62], fill=(30, 30, 35, 240))
-    for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
-        d.ellipse([24 + i * 32, 22, 42 + i * 32, 40], fill=c)
-    d.text((w / 2, 32), titulo, font=F("mono", 28), fill=GRIS, anchor="mm")
+    # ficha de archivo sobria: esquinas casi rectas, filo naranja arriba, rótulo mono a la izquierda
+    d.rounded_rectangle([0, 0, w - 1, h - 1], 8, fill=(10, 10, 12, 222), outline=(255, 255, 255, 38), width=2)
+    d.rectangle([0, 0, w - 1, 5], fill=NAR + (255,))
+    d.rectangle([2, 6, w - 3, 62], fill=(22, 22, 26, 235))
+    d.rectangle([28, 27, 42, 41], fill=NAR + (255,))
+    d.text((60, 34), titulo.upper(), font=F("mono", 26), fill=GRIS, anchor="lm")
+    d.text((w - 28, 34), f"REF {CASO}", font=F("mono", 22), fill=(110, 110, 116), anchor="rm")
     return im
 
 
@@ -152,22 +170,39 @@ def pop(x):
     """0→1 con rebote (para stickers y sellos)."""
     if x <= 0:
         return 0
+    # rebote contenido (4 %): la historia es seria, un rebote grande se ve de juguete
     if x < 0.6:
-        return ease(x / 0.6) * 1.12
-    return 1.12 - 0.12 * ease((x - 0.6) / 0.4)
+        return ease(x / 0.6) * 1.04
+    return 1.04 - 0.04 * ease((x - 0.6) / 0.4)
 
 
 # ---------------- gráficos por escena ----------------
 PX, PY, PW = 90, 300, 900
+CASO = "000"  # número de expediente; lo fija crear() a partir del guion
+
+
+SALIDA = 0.2  # seg. antes del corte en que el panel sale hacia arriba (corte "en movimiento")
+
+
+def ease_in(x):
+    x = min(max(x, 0.0), 1.0)
+    return x ** 3
 
 
 def ov_panel(fr, d, titulo, h, tl):
-    dy = int((1 - ease(tl / 0.35)) * 80)
+    # entra desde abajo con ease-out; sale hacia arriba con ease-in justo antes del corte,
+    # así el movimiento cruza el corte en la misma dirección que el siguiente panel que entra
+    dy = int((1 - ease(tl / 0.35)) * 80) - int(ease_in((tl - (DUR_ACTUAL - SALIDA)) / SALIDA) * 70)
     fr.paste(panel(PW, h, titulo), (PX, PY + dy), panel(PW, h, titulo))
     return PY + dy
 
 
+DUR_ACTUAL = 99.0
+
+
 def dibujar(fr, d, e, tl, dur):
+    global DUR_ACTUAL
+    DUR_ACTUAL = dur
     tipo = e.get("ov")
     if tipo == "contador":
         y = ov_panel(fr, d, e["titulo"], 470, tl)
@@ -218,10 +253,10 @@ def dibujar(fr, d, e, tl, dur):
             d.line([x0, y0 + j, x0 + 840, y0 + j], fill=(40, 40, 46), width=2)
         base, cayos, real = (x0 + 140, y0 + 160), (x0 + 120, y0 + 420), (x0 + 700, y0 + 230)
         d.ellipse([base[0] - 14, base[1] - 14, base[0] + 14, base[1] + 14], fill=BL)
-        d.text((base[0] + 28, base[1]), "FT. LAUDERDALE", font=F("mono", 30), fill=BL, anchor="lm")
-        if tl > 0.8:
+        d.text((base[0] + 28, base[1]), e.get("origen", "ORIGEN"), font=F("mono", 30), fill=BL, anchor="lm")
+        if tl > 0.8 and e.get("supuesto"):
             d.ellipse([cayos[0] - 12, cayos[1] - 12, cayos[0] + 12, cayos[1] + 12], outline=GRIS, width=4)
-            d.text((cayos[0] + 26, cayos[1]), "CAYOS (CREÍA)", font=F("mono", 30), fill=GRIS, anchor="lm")
+            d.text((cayos[0] + 26, cayos[1]), e["supuesto"], font=F("mono", 30), fill=GRIS, anchor="lm")
         k = ease((tl - 1.4) / 2.0)
         if k > 0:
             n = 22
@@ -232,7 +267,7 @@ def dibujar(fr, d, e, tl, dur):
         if k >= 1:
             rr = 20 + 8 * math.sin(tl * 8)
             d.ellipse([real[0] - rr, real[1] - rr, real[0] + rr, real[1] + rr], outline=NAR, width=5)
-            d.text((real[0], real[1] - 60), "¿AQUÍ?", font=F("titulo", 56), fill=NAR, anchor="mm")
+            d.text((real[0], real[1] - 60), e.get("destino", "¿AQUÍ?"), font=F("titulo", 56), fill=NAR, anchor="mm")
     elif tipo == "combustible":
         y = ov_panel(fr, d, e["titulo"], 560, tl)
         nivel = 1 - ease(tl / (dur * 0.75))
@@ -258,17 +293,26 @@ def dibujar(fr, d, e, tl, dur):
             d.line([PX + 60, y + 470, PX + PW - 60, y + 470], fill=ROJO, width=5)
     elif tipo == "sello":
         y = ov_panel(fr, d, e["titulo"], 660, tl)
-        pts = [(PX + 180, y + 470), (PX + 640, y + 170), (PX + 560, y + 560)]
-        noms = ["FLORIDA", "BERMUDAS", "PUERTO RICO"]
-        k = ease((tl - 0.3) / 1.6)
-        for i in range(3):
-            a, b = pts[i], pts[(i + 1) % 3]
-            seg = min(max(k * 3 - i, 0), 1)
-            if seg > 0:
-                d.line([a, (a[0] + (b[0] - a[0]) * seg, a[1] + (b[1] - a[1]) * seg)], fill=ROJO, width=7)
-        for p, nmb in zip(pts, noms):
-            d.ellipse([p[0] - 10, p[1] - 10, p[0] + 10, p[1] + 10], fill=BL)
-            d.text((p[0], p[1] + 36), nmb, font=F("mono", 28), fill=GRIS, anchor="mm")
+        noms = e.get("lugares")
+        if noms and len(noms) == 3:  # triángulo entre 3 lugares (opcional)
+            pts = [(PX + 180, y + 470), (PX + 640, y + 170), (PX + 560, y + 560)]
+            k = ease((tl - 0.3) / 1.6)
+            for i in range(3):
+                a, b = pts[i], pts[(i + 1) % 3]
+                seg = min(max(k * 3 - i, 0), 1)
+                if seg > 0:
+                    d.line([a, (a[0] + (b[0] - a[0]) * seg, a[1] + (b[1] - a[1]) * seg)], fill=ROJO, width=7)
+            for i, (p, nmb) in enumerate(zip(pts, noms)):
+                d.ellipse([p[0] - 10, p[1] - 10, p[0] + 10, p[1] + 10], fill=BL)
+                d.text((p[0], p[1] + (-36 if i == 1 else 36)), nmb, font=F("mono", 28), fill=GRIS, anchor="mm")
+        else:  # documento con renglones tachados (sirve para cualquier caso)
+            rng = random.Random(len(e["titulo"]))
+            for i in range(7):
+                yy = y + 120 + i * 66
+                ancho = rng.randint(380, 760)
+                if tl > 0.25 + i * 0.12:
+                    d.rectangle([PX + 60, yy, PX + 60 + ancho, yy + 30],
+                                fill=(8, 8, 8) if i % 3 != 1 else (58, 58, 62))
         s = pop((tl - e["t_sello"]) / 0.3) if tl >= e["t_sello"] else 0
         if s:
             pegar_escalado(fr, sello_img(e["sello"]), W / 2, y + 330, 2.2 - 1.2 * min(s, 1) if s < 1 else s)
@@ -333,17 +377,21 @@ def agrupar(pal):
     return out
 
 
-def subtitulos(d, grupos, t, clave):
+def subtitulos(d, grupos, t, clave, ocultar=frozenset()):
     for ini, fin, g in grupos:
         if ini <= t < fin:
             break
     else:
         return
+    if ocultar and any(norm(p["w"]) in ocultar for p in g):
+        return  # el sticker ya muestra estas palabras: no repetirlas dos veces en pantalla
     palabras = [p["w"].upper() for p in g]
     actual = max([i for i, p in enumerate(g) if p["t"] <= t] or [0])
+    # "pop" de la palabra que suena: entra un poco más grande y se asienta (ease-out, 120 ms)
+    escala = 1.12 + 0.14 * (1 - ease((t - g[actual]["t"]) / 0.12))
     tam = 112
     while True:
-        fn, fa = F("titulo", tam), F("titulo", int(tam * 1.12))
+        fn, fa = F("titulo", tam), F("titulo", int(tam * escala))
         anchos = [d.textlength(w, font=fa if i == actual else fn) for i, w in enumerate(palabras)]
         total = sum(anchos) + 28 * (len(palabras) - 1)
         if total < 960 or tam < 60:
@@ -386,27 +434,127 @@ def sfx_tecla():
     return (r - movavg(r, 4)) * np.exp(-250 * t) * 0.35
 
 
-def musica(dur):
-    n = int(dur * SR); t = np.arange(n) / SR
-    m = (0.45 * np.sin(2 * np.pi * 55 * t) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t)) +
-         0.25 * np.sin(2 * np.pi * 82.4 * t) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.07 * t + 1)) +
-         0.10 * np.sin(2 * np.pi * 164.8 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.23 * t)))
-    marron = np.cumsum(np.random.default_rng(4).standard_normal(n)) * 0.02
-    marron = marron - movavg(marron, 2000)
-    m += marron * 0.6
-    # latido (sube de intensidad hacia el final)
-    lat = np.zeros(n)
-    k = int(0.18 * SR); tk = np.arange(k) / SR
-    golpe = np.sin(2 * np.pi * 48 * tk) * np.exp(-22 * tk)
-    paso = 60 / 72
-    for b in np.arange(0.5, dur, paso):
-        for off, v in ((0, 1.0), (0.22, 0.6)):
-            i = int((b + off) * SR)
-            if i + k < n:
-                lat[i:i + k] += golpe * v * (0.4 + 0.6 * b / dur)
-    m += lat * 0.9
-    fade = np.minimum(1, np.minimum(t / 1.5, (dur - t) / 2.0))
-    return m * np.clip(fade, 0, 1)
+# ---------------- partitura (skill "soundtrack": música escrita para este video) ----------------
+# Re menor. Cada escena = un número entero de tiempos (el tempo se ajusta un poco por escena),
+# así cada corte cae en un tiempo fuerte. El corte se marca con cambio de acorde (V → i), no con volumen.
+BPM_BASE = 92
+ACORDES = {  # (notas del pad en Hz, raíz del bajo en Hz)
+    "i": ((146.83, 174.61, 220.00), 73.42),   # Re menor
+    "VI": ((116.54, 146.83, 174.61), 58.27),  # Si bemol
+    "iv": ((98.00, 116.54, 146.83), 49.00),   # Sol menor
+    "V": ((110.00, 138.59, 164.81), 55.00),   # La mayor (dominante, "pide" volver a casa)
+}
+
+
+def tempo_escenas(durs_voz):
+    """Duración de cada escena redondeada a tiempos enteros. Devuelve [(n_tiempos, seg_por_tiempo)]."""
+    b0 = 60 / BPM_BASE
+    out = []
+    for d in durs_voz:
+        n = max(4, round(d / b0))
+        out.append((n, max(d, n * b0) / n))
+    return out
+
+
+def acordes_de(n):
+    """Camino armónico dentro de una escena: empieza en i y termina en V (el corte siguiente vuelve a i)."""
+    seq = []
+    for k in range(n):
+        f = k / n
+        seq.append("V" if k == n - 1 else "i" if f < 0.5 else "VI" if f < 0.75 else "iv")
+    return seq
+
+
+def _nota_pad(freqs, n, fase0=0.0):
+    t = np.arange(n) / SR
+    s = np.zeros(n)
+    for f in freqs:
+        for det in (-0.6, 0.6):  # dos voces ligeramente desafinadas = pad ancho
+            for k in range(1, 6):
+                s += np.sin(2 * np.pi * (f + det) * k * t + fase0 * k) / (k * k)
+    return s
+
+
+def partitura(escenas, inicios, tempos, total, i_ruptura):
+    n_tot = int(total * SR) + SR
+    pad, bajo, bombo, hats, campana = (np.zeros(n_tot) for _ in range(5))
+    rng = np.random.default_rng(7)
+    ultima = len(escenas) - 1
+    tiempos = []  # (t, escena, k, acorde, seg_por_tiempo)
+    for i, (n, bs) in enumerate(tempos):
+        for k, ac in enumerate(acordes_de(n)):
+            tiempos.append((inicios[i] + k * bs, i, k, ac, bs))
+    for (tb, i, k, ac, bs) in tiempos:
+        a, b = int(tb * SR), int((tb + bs) * SR)
+        if a >= n_tot:
+            continue
+        notas, raiz = ACORDES[ac]
+        ruptura = (i == i_ruptura and k >= len(acordes_de(tempos[i][0])) - 2)
+        if ruptura:
+            continue  # silencio total antes del golpe principal
+        # pad: suena todo el video (con fundido corto entre acordes para que no haya clics)
+        largo = min(b + int(0.25 * SR), n_tot) - a
+        env = np.minimum(1, np.arange(largo) / (0.03 * SR)) * np.minimum(1, (largo - np.arange(largo)) / (0.25 * SR))
+        pad[a:a + largo] += _nota_pad(notas, largo) * env
+        # bombo suave en cada tiempo (latido); sin acento extra en el corte
+        if not (i == 0 and k == 0):
+            m = min(int(0.3 * SR), n_tot - a); tt = np.arange(m) / SR
+            bombo[a:a + m] += np.sin(2 * np.pi * (85 - 40 * np.minimum(tt / 0.08, 1)) * tt) * np.exp(-14 * tt)
+        # bajo: entra en el 5º tiempo (una "barra" después que el latido), en tiempos 1 y 3
+        if (i > 0 or k >= 4) and k % 2 == 0 and i != ultima:
+            m = min(int(bs * 1.8 * SR), n_tot - a); tt = np.arange(m) / SR
+            bajo[a:a + m] += (np.sin(2 * np.pi * raiz * tt) + 0.3 * np.sin(4 * np.pi * raiz * tt)) * \
+                np.minimum(1, tt / 0.02) * np.exp(-1.6 * tt)
+        # platillo cerrado en contratiempo: desde la escena 3
+        if i >= 2 and i != ultima:
+            j = int((tb + bs / 2) * SR); m = min(int(0.05 * SR), n_tot - j)
+            if m > 0:
+                r = rng.standard_normal(m)
+                hats[j:j + m] += (r - movavg(r, 3)) * np.exp(-90 * np.arange(m) / SR)
+        # campanas (arpegio en corcheas) desde la escena 5 y en el cierre
+        if i >= 4:
+            for c, mult in enumerate((4, 6, 5, 6)[:2]):
+                j = int((tb + c * bs / 2) * SR); m = min(int(0.9 * SR), n_tot - j)
+                if m <= 0:
+                    continue
+                f = notas[[0, 2, 1, 2][(k * 2 + c) % 4]] * 2
+                tt = np.arange(m) / SR
+                campana[j:j + m] += (np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(2 * np.pi * f * 2.76 * tt)) * \
+                    np.exp(-4.5 * tt) * np.minimum(1, tt / 0.004)
+    m = (pad / (np.abs(pad).max() + 1e-9) * 0.55 + bajo / (np.abs(bajo).max() + 1e-9) * 0.45 +
+         bombo / (np.abs(bombo).max() + 1e-9) * 0.55 + hats / (np.abs(hats).max() + 1e-9) * 0.12 +
+         campana / (np.abs(campana).max() + 1e-9) * 0.22)
+    t = np.arange(n_tot) / SR
+    m *= np.clip(np.minimum(t / 0.8, (total - t) / 2.0), 0, 1)
+    return m, [x[0] for x in tiempos]
+
+
+def revisar_sincronia(mezcla, cortes, total):
+    """Revisión automática (skill soundtrack): cada corte debe caer en un ataque del audio (±100 ms)
+    y sin un salto de volumen de más de +6 dB respecto al segundo anterior."""
+    hop = int(0.01 * SR)
+    e = np.sqrt(movavg(mezcla ** 2, hop)[::hop] + 1e-12)
+    db = 20 * np.log10(e + 1e-9)
+    flujo = np.maximum(np.diff(db, prepend=db[0]), 0)
+    ok = True
+    for c in cortes:
+        if c < 1.0 or c > total - 2.0:
+            continue
+        i = int(c / 0.01)
+        ventana = flujo[max(0, i - 15):i + 16]
+        off = (int(np.argmax(ventana)) - min(15, i)) * 10
+        nivel = lambda a, b: 20 * np.log10(np.sqrt(np.mean(mezcla[int(a * SR):int(b * SR)] ** 2)) + 1e-9)
+        # tras un silencio (ruptura) se compara con el nivel típico de los últimos 4 s
+        antes = max(nivel(c - 1.0, c - 0.05), nivel(max(0, c - 4.0), c - 0.05))
+        despues = 20 * np.log10(np.sqrt(np.mean(mezcla[int(c * SR):int((c + 0.25) * SR)] ** 2)) + 1e-9)
+        salto = despues - antes
+        estado = "OK"
+        if abs(off) > 100:
+            estado = "FUERA DE TIEMPO"; ok = False
+        elif salto > 6:
+            estado = "SUSTO (+dB)"; ok = False
+        print(f"  corte {c:6.2f}s  desfase {off:+4d} ms  salto {salto:+5.1f} dB  {estado}")
+    return ok
 
 
 def poner(pista, s, t):
@@ -419,19 +567,23 @@ def poner(pista, s, t):
 
 # ---------------- ensamble ----------------
 def crear(ruta_guion):
+    global CASO
     g = json.loads(Path(ruta_guion).read_text(encoding="utf-8"))
+    CASO = str(g.get("caso") or f"{sum(map(ord, g['id'])) % 900 + 100}")
+    panel.cache_clear()
     trabajo = RAIZ / "contenido" / "trabajo" / g["id"]; trabajo.mkdir(parents=True, exist_ok=True)
     escenas = g["escenas"]
     nvoz = g.get("voz", "es-MX-JorgeNeural")
     clave = {norm(w) for e in escenas for w in e.get("resaltar", [])}
 
-    t0, palabras, voces, fondos, inicios, durs = 0.0, [], [], [], [], []
+    t0, palabras, voces, fondos, inicios, durs, tempos = 0.0, [], [], [], [], [], []
     for n, e in enumerate(escenas):
         print(f"Escena {n + 1}/{len(escenas)}: voz + imagen")
         pal, pcm = voz(e["texto"], nvoz, trabajo / f"voz_{n:02d}.mp3")
-        dur = len(pcm) / SR + 0.3
+        nt, bs = tempo_escenas([len(pcm) / SR + 0.25])[0]  # la escena dura tiempos musicales enteros
+        dur = nt * bs
         palabras += [{**p, "t": p["t"] + t0} for p in pal]
-        voces.append((t0, pcm)); inicios.append(t0); durs.append(dur)
+        voces.append((t0, pcm)); inicios.append(t0); durs.append(dur); tempos.append((nt, bs))
         fondos.append(imagen(e["prompt"], trabajo / f"img_{n:02d}.jpg", 2000 + n))
         t0 += dur
     total = t0
@@ -442,10 +594,10 @@ def crear(ruta_guion):
     for ti, pcm in voces:
         poner(vz, pcm, ti)
     for n, e in enumerate(escenas):
-        if n:
-            poner(fx, sfx_whoosh(), inicios[n] - 0.38)
+        if n:  # whoosh suave que culmina un poco ANTES del corte (lleva el ojo; el corte lo marca el acorde)
+            poner(fx, sfx_whoosh() * 0.45, inicios[n] - 0.5)
         if e.get("sticker"):
-            poner(fx, sfx_impacto() * 0.7, inicios[n] + durs[n] * e.get("t_sticker", 0.45))
+            poner(fx, sfx_impacto() * 0.45, inicios[n] + durs[n] * e.get("t_sticker", 0.45))
         if e.get("ov") == "sello":
             poner(fx, sfx_impacto(), inicios[n] + e["t_sello"])
         if e.get("ov") == "expediente":
@@ -454,12 +606,22 @@ def crear(ruta_guion):
                 tt = 0.3 + c / 26
                 if tt < durs[n] and e["lineas"]:
                     poner(fx, sfx_tecla(), inicios[n] + tt)
-    mu = musica(len(vz) / SR)
+    i_sello = next((i for i, x in enumerate(escenas) if x.get("ov") == "sello"), None)
+    i_ruptura = i_sello - 1 if i_sello else -1  # silencio musical justo antes del sello
+    mu, tiempos_musica = partitura(escenas, inicios, tempos, total, i_ruptura)
+    mu = np.pad(mu, (0, max(0, len(vz) - len(mu))))[:len(vz)]
     env_voz = movavg(np.abs(vz), int(0.3 * SR))
-    duck = 1 - 0.55 * np.clip(env_voz / (env_voz.max() * 0.25 + 1e-9), 0, 1)
-    mezcla = vz / (np.abs(vz).max() + 1e-9) * 0.9 + mu / (np.abs(mu).max() + 1e-9) * 0.22 * duck + fx * 0.35
+    duck = 1 - 0.5 * np.clip(env_voz / (env_voz.max() * 0.25 + 1e-9), 0, 1)
+    fondo = mu / (np.abs(mu).max() + 1e-9) * 0.30 * duck + fx * 0.35  # música + efectos (sin voz)
+    mezcla = vz / (np.abs(vz).max() + 1e-9) * 0.9 + fondo
     mezcla = mezcla[:int(total * SR)]
-    mezcla = mezcla / (np.abs(mezcla).max() + 1e-9) * 0.95
+    pico = np.abs(mezcla).max() + 1e-9
+    mezcla = mezcla / pico * 0.95
+    # se revisa la pista de música+efectos: la voz que vuelve tras una pausa es natural, no un "susto"
+    print("Revisión de sincronía música/cortes:")
+    sincro_ok = revisar_sincronia(fondo[:int(total * SR)] / pico * 0.95, inicios[1:], total)
+    print("  →", "TODO EN TIEMPO" if sincro_ok else "HAY CORTES PARA REVISAR")
+    beats = np.array(tiempos_musica)
     wav = trabajo / "audio.wav"
     with wave.open(str(wav), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
@@ -486,35 +648,49 @@ def crear(ruta_guion):
         k = tl / dur
         z = [1 + 0.12 * k, 1.12 - 0.12 * k, 1.06, 1.06][n % 4]
         z *= 1 + 0.08 * (1 - ease(tl / 0.25))
+        # pulso visual con cada latido de la música (capa "ambiental", casi imperceptible)
+        ib = np.searchsorted(beats, t, side="right") - 1
+        pulso = math.exp(-(t - beats[ib]) / 0.15) if ib >= 0 else 0.0
+        z *= 1 + 0.008 * pulso
         cw, ch = bw / z, bh / z
         px = [0.5, 0.5, k, 1 - k][n % 4]
         x0, y0 = (bw - cw) * px, (bh - ch) / 2
         fr = bg.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
         fr.paste(negro, (0, 0), viñeta)
         fr.paste(granos[f % len(granos)], (0, 0), m_grano)
-        if tl < 0.12:
-            fr.paste(blanco, (0, 0), Image.new("L", (W, H), int(110 * (1 - tl / 0.12))))
+        # sin flash en cada corte (se ve barato); un solo destello en el golpe del sello
+        if e.get("ov") == "sello" and 0 <= tl - e["t_sello"] < 0.1:
+            fr.paste(blanco, (0, 0), Image.new("L", (W, H), int(90 * (1 - (tl - e["t_sello"]) / 0.1))))
         d = ImageDraw.Draw(fr)
-        # cabecera
-        if int(t * 2) % 2 == 0:
+        # cabecera: REC late con la música + marca del canal (sirve de firma si repostean el video)
+        if pulso > 0.25:
             d.ellipse([60, 92, 84, 116], fill=ROJO)
         d.text((100, 104), "REC", font=F("mono", 30), fill=BL, anchor="lm")
-        d.text((W - 60, 104), "EXPEDIENTE 019", font=F("mono", 30), fill=GRIS, anchor="rm")
+        d.text((W - 60, 104), f"ARCHIVO OCULTO · {CASO}", font=F("mono", 30), fill=GRIS, anchor="rm")
         dibujar(fr, d, e, tl, dur)
+        ocultar = frozenset()
         if e.get("sticker"):
             ts = dur * e.get("t_sticker", 0.45)
             if tl >= ts:
                 st = sticker(e["sticker"], e.get("sticker_rojo", False))
-                cx = 700 if n % 2 == 0 else 380
-                mitad = st.width * 1.12 / 2  # tamaño máximo durante el rebote
-                cx = min(max(cx, 30 + mitad), W - 30 - mitad)
-                pegar_escalado(fr, st, cx, 1150, pop((tl - ts) / 0.35))
-        subtitulos(d, grupos, t, clave)
+                cx = 680 if n % 2 == 0 else 400
+                ajuste = min(1.0, (W - 220) / (st.width * 1.04))  # stickers largos se achican para caber
+                mitad = st.width * 1.04 * ajuste / 2  # tamaño máximo durante el rebote
+                # margen derecho amplio: ahí van los botones de Instagram (me gusta, comentar…)
+                cx = min(max(cx, 60 + mitad), W - 160 - mitad)
+                pegar_escalado(fr, st, cx, 1150, pop((tl - ts) / 0.35) * ajuste)
+                ocultar = frozenset(norm(w) for w in e["sticker"].split() if len(norm(w)) > 3)
+        subtitulos(d, grupos, t, clave, ocultar)
         d.rectangle([0, H - 14, int(W * t / total), H], fill=NAR)
         proc.stdin.write(fr.tobytes())
         if f % 150 == 0:
             print(f"  fotograma {f}/{nframes}")
     proc.stdin.close(); proc.wait()
+    # portada del Reel: el gancho ya completo (número arriba + sticker), no el fotograma 0 a medio animar
+    e0 = escenas[0]
+    portada = durs[0] * e0.get("t_sticker", 0.45) + 0.6 if e0.get("sticker") else min(durs[0] - 0.3, 2.0)
+    g["portada_ms"] = int(min(portada, durs[0] - 0.3) * 1000)
+    Path(ruta_guion).write_text(json.dumps(g, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     caption = g["descripcion"] + "\n\n" + " ".join(g["hashtags"])
     (salida_dir / f"{g['id']}.txt").write_text(g["titulo"] + "\n\n" + caption, encoding="utf-8")
     print(f"\n✅ Video listo: {salida}  ({total:.1f} s)")

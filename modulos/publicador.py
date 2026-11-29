@@ -92,8 +92,10 @@ def url_publica(ruta_mp4):
     return f"https://raw.githubusercontent.com/{repo}/cola-videos/{Path(ruta_mp4).name}"
 
 
-def crear_contenedor(ruta_mp4, caption, token, ig):
+def crear_contenedor(ruta_mp4, caption, token, ig, portada_ms=None):
     base = {"media_type": "REELS", "caption": caption, "share_to_feed": "true", "access_token": token}
+    if portada_ms:  # portada = el gancho ya animado (lo calcula modulos/motion.py)
+        base["thumb_offset"] = str(int(portada_ms))
     # a) método principal: Instagram descarga el video desde GitHub
     url = url_publica(ruta_mp4)
     if url:
@@ -113,10 +115,10 @@ def crear_contenedor(ruta_mp4, caption, token, ig):
     return r["id"]
 
 
-def publicar_reel(ruta_mp4, caption):
+def publicar_reel(ruta_mp4, caption, portada_ms=None):
     token = os.environ["META_TOKEN"]
     ig = os.environ.get("IG_USER_ID") or obtener_ig_id(token)
-    cont = crear_contenedor(ruta_mp4, caption, token, ig)
+    cont = crear_contenedor(ruta_mp4, caption, token, ig, portada_ms)
     # b) esperar que Instagram procese el video
     for _ in range(40):
         s = requests.get(f"{API}/{cont}", params={"fields": "status_code,status", "access_token": token},
@@ -185,7 +187,7 @@ def publicar_si_toca(est):
     g = json.loads((COLA / f"{vid}.json").read_text(encoding="utf-8"))
     print("Publicando", vid, "en turno", turno)
     try:
-        media_id, link = publicar_reel(COLA / f"{vid}.mp4", caption_de(g))
+        media_id, link = publicar_reel(COLA / f"{vid}.mp4", caption_de(g), g.get("portada_ms"))
     except Exception as e:
         est["videos"][vid]["errores"] = est["videos"][vid].get("errores", 0) + 1
         tg_mensaje(f"⚠️ No pude publicar '{g['titulo']}'.\nError: {str(e)[:800]}\nLo reintentaré en el próximo horario.")
