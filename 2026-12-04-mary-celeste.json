@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-04-mary-celeste",
+  "caso": "024",
+  "publicar_desde": "2026-12-04",
+  "titulo": "Mary Celeste: el barco que apareció navegando solo en el Atlántico",
+  "categoria": "misterios del mar",
+  "voz": "es-MX-JorgeNeural",
+  "escenas": [
+    {
+      "texto": "Un barco apareció navegando solo en el Atlántico. No había nadie a bordo… y no se estaba hundiendo.",
+      "prompt": "19th century two-masted brigantine sailing ship drifting alone on the open Atlantic ocean, torn sails, grey sky, no people, cinematic, eerie",
+      "ov": "contador",
+      "titulo": "caso_024 · dic 1872",
+      "num": 10,
+      "label": "PERSONAS DESAPARECIDAS",
+      "t_cuenta": 0.6,
+      "sticker": "BARCO FANTASMA",
+      "resaltar": [
+        "nadie",
+        "hundiendo"
+      ]
+    },
+    {
+      "texto": "Diciembre de 1872. Los marineros del Dei Gratia ven un velero a la deriva.",
+      "prompt": "view through an old brass spyglass of a distant sailing ship on the horizon, vignette, cinematic",
+      "ov": "expediente",
+      "titulo": "avistamiento.txt",
+      "lineas": [
+        "BARCO ....... MARY CELESTE",
+        "FECHA ....... DIC 1872",
+        "CARGA ....... 1.701 BARRILES"
+      ],
+      "resaltar": [
+        "deriva",
+        "velero"
+      ]
+    },
+    {
+      "texto": "Suben a bordo. La carga, intacta. Comida y agua para seis meses.",
+      "prompt": "inside the hold of an old wooden ship full of wooden barrels, shafts of light, dust, cinematic",
+      "ov": "reloj",
+      "titulo": "inventario",
+      "hora": "6 MESES",
+      "label": "DE COMIDA Y AGUA",
+      "resaltar": [
+        "intacta",
+        "meses"
+      ]
+    },
+    {
+      "texto": "Pero faltaban el bote salvavidas… y los instrumentos de navegación.",
+      "prompt": "empty davits where a lifeboat should hang on the side of an old ship, ropes cut, grey sea, cinematic",
+      "ov": "brujula",
+      "titulo": "instrumentos",
+      "label": "NO ESTÁN A BORDO",
+      "sticker": "SIN BOTE",
+      "sticker_rojo": true,
+      "t_sticker": 0.55,
+      "resaltar": [
+        "bote",
+        "instrumentos"
+      ]
+    },
+    {
+      "texto": "A bordo iban el capitán, su esposa, su hija de dos años y siete marineros.",
+      "prompt": "old captain's cabin with a small child's toy and a woman's sewing kit on a table, lantern light, no people, cinematic",
+      "ov": "expediente",
+      "titulo": "tripulacion.txt",
+      "lineas": [
+        "CAPITÁN ..... B. BRIGGS",
+        "ESPOSA ...... SARAH",
+        "HIJA ........ SOPHIA, 2 AÑOS",
+        "MARINEROS ... 7"
+      ],
+      "resaltar": [
+        "hija",
+        "siete"
+      ]
+    },
+    {
+      "texto": "Iban de Nueva York a Génova. Último registro: cerca de las Azores. Nunca más se supo de ellos.",
+      "prompt": "antique nautical chart of the Atlantic with a pencil route line and compass, candle light, cinematic close up",
+      "ov": "mapa",
+      "titulo": "ruta",
+      "origen": "NUEVA YORK",
+      "supuesto": "AZORES",
+      "destino": "¿AQUÍ?",
+      "resaltar": [
+        "Azores",
+        "nunca"
+      ]
+    },
+    {
+      "texto": "¿La comida servida y el té caliente? Un mito, popularizado por un cuento de Conan Doyle.",
+      "prompt": "victorian writer's desk with an inkwell, quill and a manuscript, gas lamp light, no people, cinematic",
+      "ov": "sello",
+      "titulo": "leyenda.pdf",
+      "sello": "MITO",
+      "t_sello": 1.6,
+      "resaltar": [
+        "mito",
+        "Doyle"
+      ]
+    },
+    {
+      "texto": "Sin señales de violencia. La teoría más fuerte: creyeron que se hundían, huyeron en el bote… y el mar se los tragó.",
+      "prompt": "tiny lifeboat with silhouettes rowing away from a large sailing ship into a vast stormy sea, dusk, cinematic",
+      "ov": "veredicto",
+      "titulo": "analisis",
+      "lineas": [
+        [
+          "PIRATAS",
+          false
+        ],
+        [
+          "MONSTRUO MARINO",
+          false
+        ],
+        [
+          "HUYERON POR MIEDO",
+          true
+        ]
+      ],
+      "resaltar": [
+        "violencia",
+        "huyeron"
+      ]
+    },
+    {
+      "texto": "¿Por qué abandonarías un barco que no se hundía? Te leo.",
+      "prompt": "abandoned sailing ship in calm fog at dawn, ghostly, beautiful, cinematic",
+      "ov": "cta",
+      "comentario": "Algo los asustó de verdad",
+      "resaltar": [
+        "abandonarías",
+        "hundía"
+      ],
+      "pregunta": [
+        "¿POR QUÉ LO",
+        "ABANDONARON?"
+      ]
+    }
+  ],
+  "descripcion": "Diciembre de 1872: el bergantín Dei Gratia encuentra a la deriva el Mary Celeste, sin nadie a bordo, con su carga de 1.701 barriles de alcohol industrial casi intacta y provisiones, pero sin el bote salvavidas. El capitán Benjamin Briggs, su esposa, su hija de 2 años y 7 marineros nunca aparecieron. La investigación británica no halló pruebas de violencia.\n\n✅ Hechos verificados (Smithsonian, Britannica, Royal Museums Greenwich, History).\n⚠️ La 'comida servida' es un mito popularizado por un cuento de Arthur Conan Doyle (1884). Que huyeran por miedo es una hipótesis.\n\n🤖 Imágenes y voz creadas con IA. Recreación ilustrativa, no son imágenes reales.",
+  "hashtags": [
+    "#maryceleste",
+    "#barcofantasma",
+    "#misterio",
+    "#misteriossinresolver",
+    "#historiareal",
+    "#mar",
+    "#casosreales",
+    "#curiosidades"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/an-abandoned-merchant-ship-was-discovered-floating-in-the-atlantic-in-1872-the-mystery-of-its-missing-crew-was-never-solved-180985547/"
+    },
+    {
+      "nombre": "Britannica – Mary Celeste",
+      "url": "https://www.britannica.com/topic/Mary-Celeste"
+    },
+    {
+      "nombre": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+    }
+  ],
+  "verificacion": {
+    "confirmado": [
+      "Hallado por el Dei Gratia el 4/5-dic-1872",
+      "1.701 barriles de alcohol industrial",
+      "Faltaban bote e instrumentos",
+      "10 personas: capitán, esposa, hija de 2 años, 7 tripulantes",
+      "Nueva York → Génova, último registro cerca de las Azores",
+      "Sin pruebas de violencia"
+    ],
+    "hipotesis_o_leyenda": [
+      "Comida servida: mito (Conan Doyle)",
+      "Huida por miedo: hipótesis"
+    ]
+  },
+  "portada_ms": 3660
+}

@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-01-hombre-de-somerton",
+  "caso": "021",
+  "publicar_desde": "2026-12-01",
+  "titulo": "El hombre de Somerton: 74 años sin nombre y un mensaje en su bolsillo",
+  "categoria": "misterios sin resolver",
+  "voz": "es-MX-JorgeNeural",
+  "escenas": [
+    {
+      "texto": "Un hombre muerto en una playa de Australia. Setenta y cuatro años sin nombre… y un mensaje escondido.",
+      "prompt": "deserted australian beach at dawn with a seawall, a lone suitcase and a hat on the sand, no people, 1940s mood, cinematic, mysterious",
+      "ov": "contador",
+      "titulo": "caso_021 · dic 1948",
+      "num": 74,
+      "label": "AÑOS SIN NOMBRE",
+      "t_cuenta": 0.6,
+      "sticker": "SIN NOMBRE",
+      "resaltar": [
+        "setenta",
+        "mensaje"
+      ]
+    },
+    {
+      "texto": "Primero de diciembre de 1948, playa de Somerton. Traje elegante. Ningún documento.",
+      "prompt": "elegant 1940s suit jacket and tie folded on a sandy beach next to a seawall, morning light, no people, cinematic",
+      "ov": "expediente",
+      "titulo": "expediente.txt",
+      "lineas": [
+        "FECHA ....... 01-12-1948",
+        "LUGAR ....... SOMERTON, AUS",
+        "IDENTIDAD ... DESCONOCIDA"
+      ],
+      "resaltar": [
+        "documento",
+        "elegante"
+      ]
+    },
+    {
+      "texto": "Murió hacia las dos de la madrugada. A su ropa le habían quitado las etiquetas.",
+      "prompt": "close up of the inside collar of a vintage jacket where the clothing label has been cut out, scissors, dramatic shadows, cinematic",
+      "ov": "reloj",
+      "titulo": "forense",
+      "hora": "02:00",
+      "label": "HORA DE LA MUERTE",
+      "sticker": "SIN ETIQUETAS",
+      "t_sticker": 0.55,
+      "resaltar": [
+        "etiquetas",
+        "quitado"
+      ]
+    },
+    {
+      "texto": "Meses después, en un bolsillo secreto del pantalón, hallaron un papelito con dos palabras en persa.",
+      "prompt": "tiny rolled scrap of old paper being pulled out of a hidden trouser pocket with tweezers, macro, dramatic light, cinematic",
+      "ov": "expediente",
+      "titulo": "evidencia_01.txt",
+      "lineas": [
+        "BOLSILLO .... OCULTO",
+        "TEXTO ....... TAMÁM SHUD",
+        "IDIOMA ...... PERSA"
+      ],
+      "resaltar": [
+        "secreto",
+        "persa"
+      ]
+    },
+    {
+      "texto": "Tamám Shud. Significa: se acabó. Lo habían arrancado de un libro de poemas.",
+      "prompt": "old poetry book with the last page torn out, lying open on a dark table, single beam of light, cinematic",
+      "ov": "sello",
+      "titulo": "traduccion.pdf",
+      "sello": "TAMÁM SHUD",
+      "t_sello": 0.6,
+      "resaltar": [
+        "acabó",
+        "poemas"
+      ]
+    },
+    {
+      "texto": "En ese libro apareció un código escrito a lápiz. Nadie ha podido descifrarlo.",
+      "prompt": "faint pencil handwritten letters code on the back cover of an old book, magnifying glass, macro, moody, cinematic",
+      "ov": "expediente",
+      "titulo": "codigo.txt",
+      "lineas": [
+        "WRGOABABD",
+        "MLIAOI",
+        "WTBIMPANETP",
+        "MLIABOAIAQC"
+      ],
+      "sticker": "SIN DESCIFRAR",
+      "t_sticker": 0.7,
+      "resaltar": [
+        "código",
+        "descifrarlo"
+      ]
+    },
+    {
+      "texto": "En 2022, el ADN de un cabello en su máscara mortuoria dio un nombre: Carl Webb, ingeniero de Melbourne.",
+      "prompt": "laboratory DNA sequencing glowing screen with a plaster death mask silhouette in the background, blue light, cinematic, no face details",
+      "ov": "reloj",
+      "titulo": "adn_2022",
+      "hora": "2022",
+      "label": "IDENTIFICADO POR ADN",
+      "resaltar": [
+        "Webb",
+        "ADN"
+      ]
+    },
+    {
+      "texto": "Pero lo anunciaron investigadores, no un juez. Y nadie sabe cómo murió… ni qué dice el código.",
+      "prompt": "dark empty courtroom style archive room with closed boxes, single lamp, cinematic, mysterious",
+      "ov": "veredicto",
+      "titulo": "analisis",
+      "lineas": [
+        [
+          "NOMBRE: CARL WEBB (ADN)",
+          true
+        ],
+        [
+          "CAUSA DE MUERTE",
+          false
+        ],
+        [
+          "CÓDIGO DESCIFRADO",
+          false
+        ]
+      ],
+      "resaltar": [
+        "nadie",
+        "código"
+      ]
+    },
+    {
+      "texto": "¿Espía, amante o algo más? ¿Tú qué crees? Te leo.",
+      "prompt": "lonely beach at night with a single streetlight and a bench, fog, mysterious, cinematic",
+      "ov": "cta",
+      "comentario": "Era un espía, seguro",
+      "resaltar": [
+        "espía",
+        "crees"
+      ],
+      "pregunta": [
+        "¿ESPÍA, AMANTE",
+        "O ALGO MÁS?"
+      ]
+    }
+  ],
+  "descripcion": "1 de diciembre de 1948: un hombre aparece muerto en la playa de Somerton, Adelaida (Australia), sin documentos y con las etiquetas de la ropa quitadas. En un bolsillo oculto tenía un papel con 'Tamám shud', arrancado de un libro de poemas de Omar Jayam, donde había un código nunca descifrado. En 2022, investigadores de la Universidad de Adelaida lo identificaron por ADN como Carl 'Charles' Webb.\n\n✅ Hechos verificados (Smithsonian, Universidad de Adelaida vía prensa, Wikipedia).\n⚠️ La identificación la anunciaron investigadores; su confirmación oficial por el forense estaba pendiente según la última información pública. La causa de muerte y el código siguen sin resolverse.\n\n🤖 Imágenes y voz creadas con IA. Recreación ilustrativa, no son imágenes reales.",
+  "hashtags": [
+    "#hombredesomerton",
+    "#tamamshud",
+    "#misterio",
+    "#misteriossinresolver",
+    "#casosreales",
+    "#historiareal",
+    "#australia",
+    "#curiosidades"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Smithsonian – Mystery of the Somerton Man",
+      "url": "https://www.smithsonianmag.com/smart-news/mystery-somerton-man-finally-solved-180980540/"
+    },
+    {
+      "nombre": "Smithsonian – The enduring mystery of the Somerton Man",
+      "url": "https://www.smithsonianmag.com/history/the-enduring-mystery-somerton-man-one-of-australias-most-puzzling-cold-cases-50795611/"
+    },
+    {
+      "nombre": "InDaily – Somerton Man's identity revealed, professor says",
+      "url": "https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says"
+    }
+  ],
+  "verificacion": {
+    "confirmado": [
+      "Hallado 1-dic-1948 en Somerton Park",
+      "Muerte estimada ~2 a. m.",
+      "Etiquetas quitadas",
+      "Papel 'Tamám shud' en bolsillo oculto",
+      "Código sin descifrar en el libro",
+      "2022: ADN de cabello en máscara mortuoria → Carl Webb (investigadores)"
+    ],
+    "hipotesis_o_leyenda": [
+      "Espía / amante: especulación",
+      "Confirmación oficial del forense pendiente según fuentes"
+    ]
+  },
+  "portada_ms": 3659
+}

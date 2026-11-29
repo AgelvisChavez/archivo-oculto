@@ -1,0 +1,200 @@
+{
+  "id": "2026-11-30-paso-dyatlov",
+  "caso": "020",
+  "publicar_desde": "2026-11-30",
+  "titulo": "Paso Dyatlov: 9 excursionistas huyeron de su tienda en la noche… ¿qué los asustó?",
+  "categoria": "misterios resueltos por la ciencia",
+  "voz": "es-MX-JorgeNeural",
+  "escenas": [
+    {
+      "texto": "En 1959, nueve excursionistas huyeron de su tienda de noche, descalzos sobre la nieve. La respuesta tardó sesenta años.",
+      "prompt": "a lone torn tent half buried in snow on a dark mountain slope at night, footprints leading away into the darkness, Ural mountains, cinematic, eerie",
+      "ov": "contador",
+      "titulo": "caso_020 · feb 1959",
+      "num": 9,
+      "label": "EXCURSIONISTAS",
+      "t_cuenta": 0.6,
+      "sticker": "DESCALZOS",
+      "resaltar": [
+        "nueve",
+        "descalzos",
+        "sesenta"
+      ]
+    },
+    {
+      "texto": "Eran diez. Uno se enfermó y volvió a casa. Fue el único que sobrevivió.",
+      "prompt": "silhouette of a young hiker from behind walking away alone through a snowy birch forest, 1950s clothing, backpack, cold blue light, cinematic",
+      "ov": "expediente",
+      "titulo": "grupo.txt",
+      "lineas": [
+        "FECHA ....... FEB 1959",
+        "LUGAR ....... MONTES URALES",
+        "GRUPO ....... 10 PERSONAS",
+        "VOLVIÓ ...... 1"
+      ],
+      "resaltar": [
+        "diez",
+        "único"
+      ]
+    },
+    {
+      "texto": "Los rescatistas encontraron la tienda abandonada… y rasgada desde adentro.",
+      "prompt": "close up of a torn canvas tent fabric slashed open from the inside, snow blowing through, flashlight beam, night, cinematic, tense",
+      "ov": "reloj",
+      "titulo": "hallazgo",
+      "hora": "1959",
+      "label": "TIENDA ABANDONADA",
+      "sticker": "DESDE ADENTRO",
+      "sticker_rojo": true,
+      "t_sticker": 0.55,
+      "resaltar": [
+        "rasgada",
+        "adentro"
+      ]
+    },
+    {
+      "texto": "Algunos tenían fracturas gravísimas… casi sin heridas por fuera.",
+      "prompt": "old soviet forensic report papers and black and white photographs scattered on a wooden desk under a lamp, no people, cinematic, moody",
+      "ov": "expediente",
+      "titulo": "autopsia.txt",
+      "lineas": [
+        "VÍCTIMAS .... 9",
+        "FRACTURAS ... GRAVES",
+        "HERIDAS ..... CASI NINGUNA"
+      ],
+      "resaltar": [
+        "fracturas",
+        "heridas"
+      ]
+    },
+    {
+      "texto": "La investigación soviética lo cerró con una frase: una fuerza natural irresistible.",
+      "prompt": "vintage soviet case file folder stamped and closed on a desk, red stamp ink, cold war atmosphere, dramatic lamp light, cinematic",
+      "ov": "sello",
+      "titulo": "informe_1959.pdf",
+      "sello": "FUERZA NATURAL",
+      "t_sello": 1.8,
+      "resaltar": [
+        "irresistible",
+        "fuerza"
+      ]
+    },
+    {
+      "texto": "Durante décadas se habló de ovnis, armas secretas… y hasta del yeti.",
+      "prompt": "strange orange lights in the night sky above snowy mountains, mysterious, cinematic, grainy film look",
+      "ov": "brujula",
+      "titulo": "teorias",
+      "label": "TEORÍAS SIN PRUEBAS",
+      "sticker": "¿EL YETI?",
+      "t_sticker": 0.5,
+      "resaltar": [
+        "ovnis",
+        "yeti"
+      ]
+    },
+    {
+      "texto": "Hasta que en 2021, dos científicos suizos recrearon la montaña en computadora.",
+      "prompt": "scientist silhouette from behind looking at a glowing computer screen showing a 3D snow slope simulation, dark lab, cinematic",
+      "ov": "reloj",
+      "titulo": "nuevo_estudio",
+      "hora": "2021",
+      "label": "SIMULACIÓN",
+      "resaltar": [
+        "suizos",
+        "computadora"
+      ]
+    },
+    {
+      "texto": "Para armar la tienda cortaron la ladera. Horas después, una placa de nieve cayó sobre ellos.",
+      "prompt": "slab of compacted snow breaking off a mountain slope at night onto a small tent, dramatic, cinematic, powder snow",
+      "ov": "expediente",
+      "titulo": "hipotesis.txt",
+      "lineas": [
+        "CAUSA ....... AVALANCHA",
+        "TIPO ........ DE PLACA",
+        "DETONANTE ... CORTE LADERA"
+      ],
+      "resaltar": [
+        "ladera",
+        "nieve"
+      ]
+    },
+    {
+      "texto": "Su modelo explica las heridas. Pero ellos mismos advierten: nadie sobrevivió para contarlo.",
+      "prompt": "empty snowy mountain pass at dawn with a memorial stone, soft pink light, melancholic, cinematic",
+      "ov": "veredicto",
+      "titulo": "analisis",
+      "lineas": [
+        [
+          "OVNIS O YETI",
+          false
+        ],
+        [
+          "AVALANCHA DE PLACA",
+          true
+        ],
+        [
+          "CASO 100% CERRADO",
+          false
+        ]
+      ],
+      "resaltar": [
+        "heridas",
+        "nadie"
+      ]
+    },
+    {
+      "texto": "¿Tú crees que fue la nieve… o algo más? Te leo en los comentarios.",
+      "prompt": "snowy mountain ridge under a starry night sky with faint aurora, mysterious, beautiful, cinematic",
+      "ov": "cta",
+      "comentario": "Para mí fue algo más",
+      "resaltar": [
+        "crees",
+        "comentarios"
+      ],
+      "pregunta": [
+        "¿LA NIEVE",
+        "O ALGO MÁS?"
+      ]
+    }
+  ],
+  "descripcion": "Febrero de 1959, montes Urales: nueve excursionistas soviéticos huyeron de su tienda de noche y murieron. La investigación de 1959 habló de una 'fuerza natural irresistible'. En 2021, un estudio de la EPFL y la ETH de Zúrich propuso una avalancha de placa causada por el corte que hicieron para instalar la tienda.\n\n✅ Hechos verificados (Communications Earth & Environment, EPFL, Live Science).\n⚠️ Ovnis, armas secretas y yeti son teorías sin pruebas. Los autores del estudio aclaran que no lo dan por resuelto al 100%.\n\n🤖 Imágenes y voz creadas con IA. Recreación ilustrativa, no son imágenes reales.",
+  "hashtags": [
+    "#pasodyatlov",
+    "#misterio",
+    "#misteriossinresolver",
+    "#historiareal",
+    "#casosreales",
+    "#ciencia",
+    "#curiosidades",
+    "#rusia"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Gaume & Puzrin (2021), Communications Earth & Environment",
+      "url": "https://www.nature.com/articles/s43247-020-00081-8"
+    },
+    {
+      "nombre": "EPFL – Using science to explore a 60-year-old Russian mystery",
+      "url": "https://longread.epfl.ch/en/dossier/q"
+    },
+    {
+      "nombre": "Live Science",
+      "url": "https://www.livescience.com/dyatlov-pass-incident-slab-avalanche-hypothesis.html"
+    }
+  ],
+  "verificacion": {
+    "confirmado": [
+      "Feb 1959, 9 muertos, grupo de 10 (Yudin regresó enfermo)",
+      "Tienda abandonada y abierta desde dentro, varios sin calzado",
+      "Fracturas graves en algunos cuerpos",
+      "Conclusión 1959: 'fuerza natural irresistible'",
+      "Estudio 2021 Gaume (EPFL) y Puzrin (ETH): avalancha de placa por corte en la ladera"
+    ],
+    "hipotesis_o_leyenda": [
+      "Avalancha de placa: hipótesis más sólida, los autores no la dan por definitiva",
+      "Ovnis, armas, yeti: sin pruebas"
+    ]
+  },
+  "portada_ms": 4804
+}
