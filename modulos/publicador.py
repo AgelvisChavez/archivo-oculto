@@ -147,6 +147,33 @@ def obtener_ig_id(token):
     return pag["instagram_business_account"]["id"]
 
 
+def publicar_facebook(ruta_mp4, descripcion):
+    """Publica el mismo video como Reel en la página de Facebook (más alcance y monetización de Facebook)."""
+    token = os.environ["META_TOKEN"]
+    pagina = requests.get(f"{API}/me", params={"fields": "id", "access_token": token}, timeout=60).json()["id"]
+    ini = requests.post(f"{API}/{pagina}/video_reels", data={"upload_phase": "start", "access_token": token},
+                        timeout=60).json()
+    if "video_id" not in ini:
+        raise RuntimeError(f"Facebook no inició la subida: {ini}")
+    video_id = ini["video_id"]
+    url = url_publica(ruta_mp4)
+    if url:  # Facebook descarga el video desde GitHub
+        up = requests.post(ini["upload_url"], headers={"Authorization": f"OAuth {token}", "file_url": url},
+                           timeout=600)
+    else:
+        datos = Path(ruta_mp4).read_bytes()
+        up = requests.post(ini["upload_url"], headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                                      "file_size": str(len(datos))}, data=datos, timeout=600)
+    if up.status_code >= 300:
+        raise RuntimeError(f"Facebook rechazó la subida: {up.text}")
+    fin = requests.post(f"{API}/{pagina}/video_reels",
+                        data={"upload_phase": "finish", "video_id": video_id, "video_state": "PUBLISHED",
+                              "description": descripcion, "access_token": token}, timeout=60).json()
+    if not fin.get("success"):
+        raise RuntimeError(f"Facebook no publicó el Reel: {fin}")
+    return video_id, f"https://www.facebook.com/reel/{video_id}"
+
+
 def publicar_si_toca(est):
     turno = turno_actual(est)
     if not turno:
@@ -166,7 +193,15 @@ def publicar_si_toca(est):
     est["videos"][vid].update(estado="publicado", media_id=media_id, link=link, publicado=ahora().isoformat())
     est["publicaciones"].append({"fecha": ahora().date().isoformat(), "turno": turno, "video": vid,
                                  "media_id": media_id})
-    tg_mensaje(f"🚀 ¡Publicado!\n{g['titulo']}\n{link}\n\n👉 Abre el Reel y confirma que tenga la etiqueta 'Info de IA'.")
+    tg_mensaje(f"🚀 ¡Publicado en Instagram!\n{g['titulo']}\n{link}\n\n👉 Abre el Reel y confirma que tenga la etiqueta 'Info de IA'.")
+    # Facebook: si falla, no afecta a Instagram (ya está publicado); solo avisa.
+    try:
+        fb_id, fb_link = publicar_facebook(COLA / f"{vid}.mp4", caption_de(g))
+        est["videos"][vid].update(fb_id=fb_id, fb_link=fb_link)
+        tg_mensaje(f"📘 También publicado en Facebook:\n{fb_link}")
+    except Exception as e:
+        tg_mensaje(f"⚠️ Instagram OK, pero no pude publicar en Facebook.\nError: {str(e)[:600]}")
+        print("Error Facebook:", e)
 
 
 def vincular_chat(est):
