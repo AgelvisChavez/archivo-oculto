@@ -47,6 +47,8 @@ Crea `contenido/guiones/AAAA-MM-DD-slug.json` con el mismo formato que
 ### Gráficos de cada escena (estilo "expediente", OBLIGATORIO)
 Cada escena lleva, además de `texto` y `prompt`, campos para los gráficos animados.
 Ejemplo completo: `contenido/ejemplos/vuelo-19-motion.json`.
+- `publicar_desde` (opcional, en la raíz): fecha `AAAA-MM-DD`. El publicador no lo sube antes de ese día y sube
+  como máximo un video programado por día (ideal para aniversarios). Sin este campo, se publica en el próximo horario libre.
 - `caso` (en la raíz del guion, no en la escena): número de expediente de 3 cifras que sale en la cabecera
   ("ARCHIVO OCULTO · 019") y en cada panel. Usa uno distinto por video (ej. el siguiente al último usado).
 - `resaltar`: 1-3 palabras de esa frase que salen en NARANJA en los subtítulos (las de más impacto).

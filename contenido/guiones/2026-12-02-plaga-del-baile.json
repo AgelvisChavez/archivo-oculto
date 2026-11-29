@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-02-plaga-del-baile",
+  "caso": "022",
+  "publicar_desde": "2026-12-02",
+  "titulo": "La plaga del baile de 1518: bailaron durante días y no podían parar",
+  "categoria": "historia increíble",
+  "voz": "es-MX-JorgeNeural",
+  "escenas": [
+    {
+      "texto": "En 1518, una ciudad entera vio a su gente bailar durante días… sin poder detenerse. Y las autoridades lo empeoraron.",
+      "prompt": "medieval european town square at dusk, many blurred silhouettes of people dancing frantically, torchlight, motion blur, cinematic, eerie",
+      "ov": "contador",
+      "titulo": "caso_022 · jul 1518",
+      "num": 400,
+      "label": "PERSONAS BAILANDO",
+      "extra": "ESTIMACIÓN MÁXIMA",
+      "t_cuenta": 0.6,
+      "sticker": "NO PODÍAN PARAR",
+      "resaltar": [
+        "días",
+        "empeoraron"
+      ]
+    },
+    {
+      "texto": "Estrasburgo, julio. Una mujer salió a la calle y empezó a bailar. Sola. Sin música.",
+      "prompt": "silhouette of a medieval woman dancing alone in a narrow cobblestone street, dawn light, long shadow, cinematic, haunting",
+      "ov": "expediente",
+      "titulo": "cronica.txt",
+      "lineas": [
+        "FECHA ....... JULIO 1518",
+        "CIUDAD ...... ESTRASBURGO",
+        "PACIENTE 0 .. FRAU TROFFEA"
+      ],
+      "resaltar": [
+        "sola",
+        "música"
+      ]
+    },
+    {
+      "texto": "Bailó durante días. En una semana, más de treinta personas se le unieron.",
+      "prompt": "group of medieval townspeople silhouettes dancing in a circle, exhausted, dust in the air, sunset, cinematic",
+      "ov": "reloj",
+      "titulo": "propagacion",
+      "hora": "7 DÍAS",
+      "label": "MÁS DE 30 BAILANDO",
+      "resaltar": [
+        "semana",
+        "treinta"
+      ]
+    },
+    {
+      "texto": "Los médicos dijeron que era sangre caliente… y que la cura era bailar más.",
+      "prompt": "old medieval medical manuscript with diagrams, candle light, ink and parchment, cinematic close up",
+      "ov": "sello",
+      "titulo": "diagnostico.pdf",
+      "sello": "RECETA: BAILAR",
+      "t_sello": 1.6,
+      "resaltar": [
+        "cura",
+        "más"
+      ]
+    },
+    {
+      "texto": "Así que construyeron un escenario y contrataron músicos.",
+      "prompt": "medieval wooden stage in a town square with musicians silhouettes playing drums and pipes, crowd dancing, torches, cinematic",
+      "ov": "expediente",
+      "titulo": "medidas.txt",
+      "lineas": [
+        "MEDIDA 1 .... ESCENARIO",
+        "MEDIDA 2 .... MÚSICOS",
+        "RESULTADO ... MÁS BAILARINES"
+      ],
+      "sticker": "ERROR",
+      "sticker_rojo": true,
+      "t_sticker": 0.7,
+      "resaltar": [
+        "escenario",
+        "músicos"
+      ]
+    },
+    {
+      "texto": "Algunas crónicas hablan de muertos por agotamiento. Los historiadores aún lo discuten.",
+      "prompt": "pair of worn out old leather shoes on cobblestones, dramatic low light, melancholic, cinematic, no people",
+      "ov": "brujula",
+      "titulo": "cronicas",
+      "label": "CIFRAS EN DISPUTA",
+      "resaltar": [
+        "agotamiento",
+        "discuten"
+      ]
+    },
+    {
+      "texto": "¿Un hongo en el pan? Poco probable. La teoría más aceptada: histeria colectiva, después de años de hambre y enfermedades.",
+      "prompt": "loaf of old rye bread on a rustic table next to a candle, dark background, cinematic still life",
+      "ov": "veredicto",
+      "titulo": "analisis",
+      "lineas": [
+        [
+          "HONGO EN EL PAN",
+          false
+        ],
+        [
+          "HISTERIA COLECTIVA",
+          true
+        ],
+        [
+          "MALDICIÓN",
+          false
+        ]
+      ],
+      "resaltar": [
+        "histeria",
+        "hambre"
+      ]
+    },
+    {
+      "texto": "Y no fue la única vez: en Europa hubo otras epidemias de baile.",
+      "prompt": "old european map on parchment with several red marks, candle light, cinematic, historical",
+      "ov": "reloj",
+      "titulo": "antecedentes",
+      "hora": "1374",
+      "label": "OTRA EPIDEMIA DE BAILE",
+      "resaltar": [
+        "otras",
+        "Europa"
+      ]
+    },
+    {
+      "texto": "¿Tú crees que fue la mente… o algo más? Te leo en los comentarios.",
+      "prompt": "empty medieval town square at night with a single torch and confetti-like dust in the air, mysterious, cinematic",
+      "ov": "cta",
+      "comentario": "Fue el pan, no la mente",
+      "resaltar": [
+        "mente",
+        "comentarios"
+      ]
+    }
+  ],
+  "descripcion": "Julio de 1518, Estrasburgo: una mujer (Frau Troffea, según la mayoría de crónicas) empezó a bailar en la calle y en semanas se le unieron decenas, quizá cientos de personas. Las autoridades creyeron que la cura era seguir bailando. La teoría más aceptada, del historiador John Waller, es una enfermedad psicógena masiva tras años de hambre y enfermedades.\n\n✅ Hechos verificados (Britannica, National Geographic, Public Domain Review).\n⚠️ El número de bailarines (50-400) y de muertes es incierto y discutido por los historiadores.\n\n🤖 Imágenes y voz creadas con IA. Recreación ilustrativa, no son imágenes reales.",
+  "hashtags": [
+    "#plagadelbaile",
+    "#historiareal",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#misterio",
+    "#edadmedia",
+    "#sabiasque"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Britannica – Dancing plague of 1518",
+      "url": "https://www.britannica.com/event/dancing-plague-of-1518"
+    },
+    {
+      "nombre": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+    },
+    {
+      "nombre": "Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+    }
+  ],
+  "verificacion": {
+    "confirmado": [
+      "Julio 1518, Estrasburgo",
+      "Frau Troffea primera bailarina según 4 de 6 crónicas",
+      "~34 en una semana",
+      "Autoridades contrataron músicos y escenario",
+      "Otras epidemias de baile en Europa (1374)"
+    ],
+    "hipotesis_o_leyenda": [
+      "Cifra total 50-400",
+      "Muertes discutidas",
+      "Histeria colectiva (Waller) más aceptada; cornezuelo poco probable"
+    ]
+  }
+}

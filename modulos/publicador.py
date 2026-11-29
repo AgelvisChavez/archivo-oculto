@@ -30,7 +30,8 @@ def enviar_nuevos(est):
         if vid in est["videos"] or not mp4.exists():
             continue
         g = json.loads(guion.read_text(encoding="utf-8"))
-        tg_video(mp4, f"🎬 NUEVO REEL PARA APROBAR\n{g['titulo']}")
+        fecha = f"\n📅 Programado para el {g['publicar_desde']}" if g.get("publicar_desde") else ""
+        tg_video(mp4, f"🎬 NUEVO REEL PARA APROBAR\n{g['titulo']}{fecha}")
         fuentes = "\n".join(f"• {f['nombre']}: {f['url']}" for f in g.get("fuentes", []))
         dudoso = "\n".join(f"• {x}" for x in g.get("verificacion", {}).get("hipotesis_o_leyenda", []))
         texto = (f"📝 TEXTO DEL POST:\n{caption_de(g)}\n\n🔎 FUENTES:\n{fuentes}\n\n"
@@ -180,10 +181,26 @@ def publicar_si_toca(est):
     turno = turno_actual(est)
     if not turno:
         return
-    aprobados = sorted((v.get("aprobado", ""), k) for k, v in est["videos"].items() if v["estado"] == "aprobado")
-    if not aprobados:
+    hoy = ahora().date().isoformat()
+    candidatos = []
+    for k, v in est["videos"].items():
+        if v["estado"] != "aprobado" or not (COLA / f"{k}.json").exists():
+            continue
+        gk = json.loads((COLA / f"{k}.json").read_text(encoding="utf-8"))
+        desde = gk.get("publicar_desde", "")
+        if desde and desde > hoy:
+            continue  # programado para otro día (p. ej. aniversario)
+        # primero los que tienen fecha (los de la semana planificada), luego por orden de aprobación
+        candidatos.append((0 if desde else 1, desde, v.get("aprobado", ""), k))
+    if not candidatos:
         return
-    vid = aprobados[0][1]
+    if any(p.get("fecha") == hoy and p.get("programado") for p in est["publicaciones"]):
+        # ya salió hoy el video programado: solo se publican extras sin fecha
+        candidatos = [c for c in candidatos if c[0] == 1]
+        if not candidatos:
+            return
+    candidatos.sort()
+    vid = candidatos[0][3]
     g = json.loads((COLA / f"{vid}.json").read_text(encoding="utf-8"))
     print("Publicando", vid, "en turno", turno)
     try:
@@ -194,7 +211,7 @@ def publicar_si_toca(est):
         raise
     est["videos"][vid].update(estado="publicado", media_id=media_id, link=link, publicado=ahora().isoformat())
     est["publicaciones"].append({"fecha": ahora().date().isoformat(), "turno": turno, "video": vid,
-                                 "media_id": media_id})
+                                 "media_id": media_id, "programado": bool(g.get("publicar_desde"))})
     tg_mensaje(f"🚀 ¡Publicado en Instagram!\n{g['titulo']}\n{link}\n\n👉 Abre el Reel y confirma que tenga la etiqueta 'Info de IA'.")
     # Facebook: si falla, no afecta a Instagram (ya está publicado); solo avisa.
     try:
