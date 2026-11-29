@@ -65,7 +65,8 @@ Ejemplo completo: `contenido/ejemplos/vuelo-19-motion.json`.
     `lugares`: 3 nombres para dibujar un triángulo; sin `lugares` sale un documento con renglones tachados.
   - `veredicto`: `titulo`, `lineas`: `[["TEXTO", true/false], …]` (✓ naranja / ✗ rojo). Ideal para separar
     lo confirmado de la leyenda.
-  - `cta`: solo en la ÚLTIMA escena (pregunta final + caja de comentario). `comentario`: respuesta de
+  - `cta`: solo en la ÚLTIMA escena (pregunta final + caja de comentario). `pregunta`: la pregunta en pantalla en
+    2 líneas cortas (máx. 14 caracteres cada una) y debe coincidir con lo que dice la voz, ej. `["¿UNA OLA", "O ALGO MÁS?"]`. `comentario`: respuesta de
     ejemplo que se escribe sola en la caja (máx. 30 caracteres, que invite a opinar distinto).
 - `sticker` (opcional, en 3-4 escenas): 1-3 palabras en mayúsculas ("JAMÁS VOLVIERON", "NI UN RESTO").
   `sticker_rojo: true` para el momento más fuerte. `t_sticker` (0-1) = en qué parte de la escena aparece.

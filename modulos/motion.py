@@ -333,9 +333,14 @@ def dibujar(fr, d, e, tl, dur):
                     d.line([(mx - 28, my + 28), (mx + 28, my - 28)], fill=ROJO, width=12)
     elif tipo == "cta":
         k = ease(tl / 0.4)
-        d.text((W / 2, 470 - (1 - k) * 60), "¿QUÉ CREES", font=F("titulo", 150), fill=BL, anchor="mm",
+        # la pregunta en pantalla debe coincidir con la que dice la voz (campo "pregunta": 2 líneas)
+        l1, l2 = (e.get("pregunta") or ["¿QUÉ CREES", "QUE PASÓ?"])[:2]
+        tam = 150
+        while tam > 90 and max(d.textlength(l, font=F("titulo", tam)) for l in (l1, l2)) > 940:
+            tam -= 10
+        d.text((W / 2, 470 - (1 - k) * 60), l1, font=F("titulo", tam), fill=BL, anchor="mm",
                stroke_width=6, stroke_fill=(0, 0, 0))
-        d.text((W / 2, 630 - (1 - k) * 60), "QUE PASÓ?", font=F("titulo", 150), fill=NAR, anchor="mm",
+        d.text((W / 2, 630 - (1 - k) * 60), l2, font=F("titulo", tam), fill=NAR, anchor="mm",
                stroke_width=6, stroke_fill=(0, 0, 0))
         y = 790
         d.rounded_rectangle([110, y, 970, y + 120], 60, fill=(245, 245, 245))
