@@ -28,6 +28,8 @@ def main():
     token = os.environ["META_TOKEN"]
     ig = os.environ.get("IG_USER_ID") or obtener_ig_id(token)
     est = leer_estado()
+    if not os.environ.get("TELEGRAM_CHAT_ID") and est.get("telegram_chat_id"):
+        os.environ["TELEGRAM_CHAT_ID"] = str(est["telegram_chat_id"])
     cuenta = requests.get(f"{API}/{ig}", params={"fields": "followers_count,media_count", "access_token": token},
                           timeout=60).json()
     filas = []

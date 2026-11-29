@@ -151,11 +151,34 @@ def publicar_si_toca(est):
     tg_mensaje(f"🚀 ¡Publicado!\n{g['titulo']}\n{link}\n\n👉 Abre el Reel y confirma que tenga la etiqueta 'Info de IA'.")
 
 
+def vincular_chat(est):
+    """Si no hay TELEGRAM_CHAT_ID, el primer '/start' que reciba el bot queda como dueño (una sola vez)."""
+    if os.environ.get("TELEGRAM_CHAT_ID"):
+        return True
+    if est.get("telegram_chat_id"):
+        os.environ["TELEGRAM_CHAT_ID"] = str(est["telegram_chat_id"])
+        return True
+    for u in tg_actualizaciones(est.get("telegram_offset", 0)):
+        est["telegram_offset"] = u["update_id"] + 1
+        m = u.get("message") or {}
+        if m.get("chat", {}).get("type") == "private" and m.get("text", "").startswith("/start"):
+            est["telegram_chat_id"] = m["chat"]["id"]
+            os.environ["TELEGRAM_CHAT_ID"] = str(m["chat"]["id"])
+            tg_mensaje("👋 ¡Hola! Soy el bot de Archivo Oculto. Aquí te llegarán los Reels para aprobar "
+                       "con ✅ Publicar o ❌ Descartar. Nadie más puede controlarme.")
+            return True
+    print("Esperando que el dueño toque 'Iniciar' en el bot de Telegram.")
+    return False
+
+
 def main():
-    if not os.environ.get("TELEGRAM_TOKEN") or not os.environ.get("TELEGRAM_CHAT_ID"):
-        print("Falta configurar TELEGRAM_TOKEN / TELEGRAM_CHAT_ID en los Secrets de GitHub. Nada que hacer.")
+    if not os.environ.get("TELEGRAM_TOKEN"):
+        print("Falta configurar TELEGRAM_TOKEN en los Secrets de GitHub. Nada que hacer.")
         return
     est = leer_estado()
+    if not vincular_chat(est):
+        guardar_estado(est)
+        return
     try:
         enviar_nuevos(est)
         leer_botones(est)
