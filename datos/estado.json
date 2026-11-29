@@ -8,9 +8,37 @@
       "media_id": "17958316332292809",
       "link": "https://www.instagram.com/reel/DgTvItxgL_M/",
       "publicado": "2026-11-28T20:17:36.945824-06:00"
+    },
+    "2026-11-30-paso-dyatlov": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:06.758359-06:00"
+    },
+    "2026-12-01-hombre-de-somerton": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:12.962089-06:00"
+    },
+    "2026-12-02-plaga-del-baile": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:17.938848-06:00"
+    },
+    "2026-12-03-faro-flannan": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:22.229940-06:00"
+    },
+    "2026-12-04-mary-celeste": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:26.369280-06:00"
+    },
+    "2026-12-05-milagro-de-los-andes": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:30.578330-06:00"
+    },
+    "2026-12-06-explosion-de-halifax": {
+      "estado": "esperando_aprobacion",
+      "enviado": "2026-11-29T06:51:34.939354-06:00"
     }
   },
-  "telegram_offset": 999130570,
+  "telegram_offset": 999130571,
   "publicaciones": [
     {
       "fecha": "2026-11-28",
