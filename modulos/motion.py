@@ -15,13 +15,13 @@ import edge_tts
 import imageio_ffmpeg
 import numpy as np
 import requests
-from PIL import Image, ImageDraw, ImageEnhance, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 RAIZ = Path(__file__).resolve().parent.parent
 W, H, FPS, SR = 1080, 1920, 30, 44100
 NAR, ROJO, BL, GRIS = (255, 122, 26), (230, 45, 45), (255, 255, 255), (170, 170, 175)
-SOBRE = 1.15  # margen para el movimiento de cámara
+SOBRE = 1.09  # margen para el movimiento de cámara (poco: cada % de zoom agranda y ablanda la imagen)
 
 
 # ---------------- utilidades ----------------
@@ -81,8 +81,28 @@ def voz(texto, nombre_voz, mp3):
 ESTILO = ", vertical 9:16, cinematic photography, dramatic lighting, dark moody, high detail, no text, no watermark"
 
 
+def imagen_fal(prompt, ruta):
+    """Flux (fal.ai) a resolución completa: mucho más nítida que la gratis (576x1024). ≈ $0.008 por imagen."""
+    import os
+    for i in range(3):
+        try:
+            r = requests.post("https://fal.run/fal-ai/flux/schnell", headers={"Authorization": f"Key {os.environ['FAL_KEY']}"},
+                              json={"prompt": prompt + ESTILO, "image_size": {"width": 1248, "height": 2208},
+                                    "num_inference_steps": 4}, timeout=150)
+            r.raise_for_status()
+            ruta.write_bytes(requests.get(r.json()["images"][0]["url"], timeout=90).content)
+            (ruta.parent / (ruta.stem + ".fal")).touch()  # marca: esta imagen no tiene marca de agua que recortar
+            return True
+        except Exception as e:
+            print("  reintento imagen fal:", e); time.sleep(5)
+    return False
+
+
 def imagen(prompt, ruta, semilla):
+    import os
     bw, bh = int(W * SOBRE), int(H * SOBRE)
+    if not ruta.exists() and os.environ.get("FAL_KEY"):
+        imagen_fal(prompt, ruta)
     if not ruta.exists():
         url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt + ESTILO) +
                f"?width=1080&height=1920&nologo=true&seed={semilla}")
@@ -97,11 +117,15 @@ def imagen(prompt, ruta, semilla):
                 print("  reintento imagen:", e)
     if ruta.exists():
         im = Image.open(ruta).convert("RGB")
-        im = im.crop((0, 0, im.width, int(im.height * 0.9)))  # quita marca de agua inferior
+        if not (ruta.parent / (ruta.stem + ".fal")).exists():
+            im = im.crop((0, 0, im.width, int(im.height * 0.94)))  # quita marca de agua inferior (gratis)
     else:  # respaldo: degradado oscuro (los gráficos siguen funcionando)
         im = Image.linear_gradient("L").resize((64, 64)).convert("RGB")
     esc = max(bw / im.width, bh / im.height)
+    pequeña = esc > 1.3
     im = im.resize((math.ceil(im.width * esc), math.ceil(im.height * esc)), Image.LANCZOS)
+    if pequeña:  # imagen agrandada (servicio gratis): recupera bordes para que no se vea borrosa
+        im = im.filter(ImageFilter.UnsharpMask(radius=2.2, percent=85, threshold=2))
     x, y = (im.width - bw) // 2, (im.height - bh) // 2
     im = im.crop((x, y, x + bw, y + bh))
     return gradear(im)
@@ -637,13 +661,13 @@ def crear(ruta_guion):
     salida = salida_dir / f"{g['id']}.mp4"
     proc = subprocess.Popen([FF, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                              "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium",
-                             # tope de 5 Mbps (~40 MB por minuto): GitHub rechaza >100 MB, Telegram >50 MB, y el
-                             # grano disparaba el peso. Instagram recomprime igual a menos bitrate.
-                             "-crf", "20", "-maxrate", "5M", "-bufsize", "10M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                             # 9 Mbps (~70 MB por minuto): buena fuente para que Instagram recomprima bien y bajo
+                             # el límite de 100 MB de GitHub. A Telegram se le manda una vista previa (comun.tg_video).
+                             "-crf", "18", "-maxrate", "9M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
                              "-movflags", "+faststart", str(salida)], stdin=subprocess.PIPE)
     viñeta, granos = capa_viñeta(), capas_grano()
     negro = Image.new("RGB", (W, H)); blanco = Image.new("RGB", (W, H), BL)
-    m_grano = Image.new("L", (W, H), 16)
+    m_grano = Image.new("L", (W, H), 10)  # grano sutil: textura de película sin ensuciar
     nframes = int(total * FPS)
     lado_sticker = 1
     for f in range(nframes):
@@ -653,8 +677,8 @@ def crear(ruta_guion):
         # fondo con movimiento + golpe de zoom al entrar
         bg = fondos[n]; bw, bh = bg.size
         k = tl / dur
-        z = [1 + 0.12 * k, 1.12 - 0.12 * k, 1.06, 1.06][n % 4]
-        z *= 1 + 0.08 * (1 - ease(tl / 0.25))
+        z = [1 + 0.06 * k, 1.06 - 0.06 * k, 1.03, 1.03][n % 4]
+        z *= 1 + 0.04 * (1 - ease(tl / 0.25))
         # pulso visual con cada latido de la música (capa "ambiental", casi imperceptible)
         ib = np.searchsorted(beats, t, side="right") - 1
         pulso = math.exp(-(t - beats[ib]) / 0.15) if ib >= 0 else 0.0

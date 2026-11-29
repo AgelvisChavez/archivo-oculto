@@ -36,6 +36,7 @@ def enviar_nuevos(est):
         dudoso = "\n".join(f"• {x}" for x in g.get("verificacion", {}).get("hipotesis_o_leyenda", []))
         texto = (f"📝 TEXTO DEL POST:\n{caption_de(g)}\n\n🔎 FUENTES:\n{fuentes}\n\n"
                  f"⚠️ NO CONFIRMADO (el guion lo aclara):\n{dudoso or '—'}\n\n"
+                 "ℹ️ El bot revisa los botones cada 30-60 min: tu ✅ queda guardado aunque no responda al instante.\n"
                  "Recuerda: al publicarse, revisa que tenga la etiqueta 'Info de IA'.")
         tg_mensaje(texto, [[{"text": "✅ Publicar", "callback_data": f"ok|{vid}"},
                             {"text": "❌ Descartar", "callback_data": f"no|{vid}"}]])
@@ -46,28 +47,46 @@ def enviar_nuevos(est):
 
 
 # ---------- 2. leer botones ----------
+def _seguro(fn, *a):
+    """Las respuestas a Telegram son cortesía: si fallan (p. ej. 'query is too old', porque el bot revisa cada
+    ~30-60 min y Telegram da los botones por vencidos), la aprobación igual debe quedar guardada."""
+    try:
+        fn(*a)
+    except Exception as e:
+        print("  aviso Telegram (no grave):", str(e)[:200])
+
+
 def leer_botones(est):
-    for u in tg_actualizaciones(est.get("telegram_offset", 0)):
+    actualizaciones = tg_actualizaciones(est.get("telegram_offset", 0))
+    print(f"Telegram: {len(actualizaciones)} actualizaciones nuevas")
+    for u in actualizaciones:
         est["telegram_offset"] = u["update_id"] + 1
         cb = u.get("callback_query")
         if not cb:
             continue
         if str(cb["from"]["id"]) != str(os.environ["TELEGRAM_CHAT_ID"]):
+            print("  botón ignorado: no es del dueño", cb["from"]["id"])
             continue  # solo tú puedes aprobar
         accion, vid = cb["data"].split("|", 1)
         v = est["videos"].get(vid)
+        print("  botón", accion, vid, "estado actual:", v and v["estado"])
         if not v or v["estado"] not in ("esperando_aprobacion", "aprobado"):
-            tg_responder_boton(cb["id"], "Este video ya fue procesado.")
+            _seguro(tg_responder_boton, cb["id"], "Este video ya fue procesado.")
             continue
         msg = cb["message"]
         if accion == "ok":
             v["estado"] = "aprobado"; v["aprobado"] = ahora().isoformat()
-            tg_responder_boton(cb["id"], "✅ Aprobado. Se publicará en el próximo horario.")
-            tg_editar_botones(msg["chat"]["id"], msg["message_id"], msg.get("text", "") + "\n\n✅ APROBADO – en cola")
+            desde = ""
+            if (COLA / f"{vid}.json").exists():
+                desde = json.loads((COLA / f"{vid}.json").read_text(encoding="utf-8")).get("publicar_desde", "")
+            cuando = f"el {desde} en el primer horario" if desde and desde > ahora().date().isoformat() else "en el próximo horario"
+            _seguro(tg_responder_boton, cb["id"], f"✅ Aprobado. Se publicará {cuando}.")
+            _seguro(tg_editar_botones, msg["chat"]["id"], msg["message_id"],
+                    msg.get("text", "") + f"\n\n✅ APROBADO – se publicará {cuando}")
         else:
             v["estado"] = "descartado"
-            tg_responder_boton(cb["id"], "❌ Descartado.")
-            tg_editar_botones(msg["chat"]["id"], msg["message_id"], msg.get("text", "") + "\n\n❌ DESCARTADO")
+            _seguro(tg_responder_boton, cb["id"], "❌ Descartado.")
+            _seguro(tg_editar_botones, msg["chat"]["id"], msg["message_id"], msg.get("text", "") + "\n\n❌ DESCARTADO")
 
 
 # ---------- 3. publicar ----------
