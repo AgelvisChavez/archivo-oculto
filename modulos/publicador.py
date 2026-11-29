@@ -84,21 +84,39 @@ def turno_actual(est):
     return None
 
 
+def url_publica(ruta_mp4):
+    """URL pública del video en la rama cola-videos (el repo es público). Instagram lo descarga de ahí."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo:
+        return None
+    return f"https://raw.githubusercontent.com/{repo}/cola-videos/{Path(ruta_mp4).name}"
+
+
+def crear_contenedor(ruta_mp4, caption, token, ig):
+    base = {"media_type": "REELS", "caption": caption, "share_to_feed": "true", "access_token": token}
+    # a) método principal: Instagram descarga el video desde GitHub
+    url = url_publica(ruta_mp4)
+    if url:
+        r = requests.post(f"{API}/{ig}/media", data={**base, "video_url": url}, timeout=60).json()
+        if "id" in r:
+            return r["id"]
+        print("video_url falló, pruebo subida directa:", r)
+    # b) respaldo: subida directa del archivo
+    r = requests.post(f"{API}/{ig}/media", data={**base, "upload_type": "resumable"}, timeout=60).json()
+    if "id" not in r:
+        raise RuntimeError(f"Error creando contenedor: {r}")
+    datos = Path(ruta_mp4).read_bytes()
+    up = requests.post(r["uri"], headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                          "file_size": str(len(datos))}, data=datos, timeout=600)
+    if up.status_code >= 300:
+        raise RuntimeError(f"Error subiendo video: {up.text}")
+    return r["id"]
+
+
 def publicar_reel(ruta_mp4, caption):
     token = os.environ["META_TOKEN"]
     ig = os.environ.get("IG_USER_ID") or obtener_ig_id(token)
-    # a) crear contenedor con subida directa del archivo (no necesita alojar el video en otro lado)
-    r = requests.post(f"{API}/{ig}/media", data={"media_type": "REELS", "upload_type": "resumable",
-                                                 "caption": caption, "share_to_feed": "true",
-                                                 "access_token": token}, timeout=60).json()
-    if "id" not in r:
-        raise RuntimeError(f"Error creando contenedor: {r}")
-    cont, uri = r["id"], r["uri"]
-    datos = Path(ruta_mp4).read_bytes()
-    up = requests.post(uri, headers={"Authorization": f"OAuth {token}", "offset": "0",
-                                     "file_size": str(len(datos))}, data=datos, timeout=600)
-    if up.status_code >= 300:
-        raise RuntimeError(f"Error subiendo video: {up.text}")
+    cont = crear_contenedor(ruta_mp4, caption, token, ig)
     # b) esperar que Instagram procese el video
     for _ in range(40):
         s = requests.get(f"{API}/{cont}", params={"fields": "status_code,status", "access_token": token},
