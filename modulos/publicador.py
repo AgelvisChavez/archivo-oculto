@@ -59,6 +59,9 @@ def _seguro(fn, *a):
 def leer_botones(est):
     actualizaciones = tg_actualizaciones(est.get("telegram_offset", 0))
     print(f"Telegram: {len(actualizaciones)} actualizaciones nuevas")
+    # diagnóstico visible en el repo: qué recibió el bot en la última revisión
+    est["ultima_revision"] = {"hora": ahora().isoformat(timespec="seconds"), "actualizaciones": len(actualizaciones),
+                              "botones": [(u.get("callback_query") or {}).get("data") for u in actualizaciones]}
     for u in actualizaciones:
         est["telegram_offset"] = u["update_id"] + 1
         cb = u.get("callback_query")
