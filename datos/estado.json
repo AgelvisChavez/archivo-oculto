@@ -16,10 +16,15 @@
       "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
     },
     "2026-12-01-hombre-de-somerton": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:12.962089-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "17967102540254190",
+      "link": "https://www.instagram.com/reel/DgaTtODTOOL/",
+      "publicado": "2026-12-01T09:32:39.568483-06:00",
+      "fb_id": "1085877504510443",
+      "fb_link": "https://www.facebook.com/reel/1085877504510443"
     },
     "2026-12-02-plaga-del-baile": {
       "estado": "aprobado",
@@ -59,11 +64,19 @@
       "turno": "19:30",
       "video": "2026-11-28-vuelo-19",
       "media_id": "17958316332292809"
+    },
+    {
+      "fecha": "2026-12-01",
+      "turno": "07:00",
+      "video": "2026-12-01-hombre-de-somerton",
+      "hora": "2026-12-01T09:32:39-06:00",
+      "media_id": "17967102540254190",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-11-30T19:10:31-06:00",
+    "hora": "2026-12-01T09:31:37-06:00",
     "actualizaciones": 0,
     "botones": []
   }
