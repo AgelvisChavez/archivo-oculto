@@ -94,17 +94,22 @@ def leer_botones(est):
 
 # ---------- 3. publicar ----------
 def turno_actual(est):
-    """Devuelve el horario (ej. '12:30') si estamos dentro de su ventana de 90 min y aún no se usó hoy."""
+    """Devuelve el horario más reciente que ya empezó hoy y no se usó (ej. '12:30').
+    GitHub a veces se salta ejecuciones programadas durante horas: por eso un horario perdido se recupera
+    en la siguiente ejecución del día (sin ventana fija), dejando al menos 2 h entre publicaciones."""
     n = ahora(); hoy = n.date().isoformat()
-    usados = [p["turno"] for p in est["publicaciones"] if p["fecha"] == hoy]
+    de_hoy = [p for p in est["publicaciones"] if p["fecha"] == hoy]
+    usados = [p["turno"] for p in de_hoy]
     if len(usados) >= CONFIG["max_reels_por_dia"]:
         return None
+    if any(p.get("hora") and n - datetime.fromisoformat(p["hora"]) < timedelta(hours=2) for p in de_hoy):
+        return None
+    pendiente = None
     for h in CONFIG["horarios_publicacion"]:
         hh, mm = map(int, h.split(":"))
-        inicio = n.replace(hour=hh, minute=mm, second=0, microsecond=0)
-        if inicio <= n < inicio + timedelta(minutes=90) and h not in usados:
-            return h
-    return None
+        if n.replace(hour=hh, minute=mm, second=0, microsecond=0) <= n and h not in usados:
+            pendiente = h  # el último horario ya alcanzado y sin usar
+    return pendiente
 
 
 def url_publica(ruta_mp4):
@@ -212,13 +217,14 @@ def publicar_si_toca(est):
         desde = gk.get("publicar_desde", "")
         if desde and desde > hoy:
             continue  # programado para otro día (p. ej. aniversario)
-        # primero los que tienen fecha (los de la semana planificada), luego por orden de aprobación
-        candidatos.append((0 if desde else 1, desde, v.get("aprobado", ""), k))
+        # orden: 0 = el programado para HOY (aniversarios), 1 = atrasados, 2 = sin fecha (por orden de aprobación)
+        prioridad = 0 if desde == hoy else 1 if desde else 2
+        candidatos.append((prioridad, desde, v.get("aprobado", ""), k))
     if not candidatos:
         return
     if any(p.get("fecha") == hoy and p.get("programado") for p in est["publicaciones"]):
-        # ya salió hoy el video programado: solo se publican extras sin fecha
-        candidatos = [c for c in candidatos if c[0] == 1]
+        # ya salió hoy el programado del día: quedan atrasados y extras sin fecha
+        candidatos = [c for c in candidatos if c[0] != 0]
         if not candidatos:
             return
     candidatos.sort()
@@ -233,7 +239,8 @@ def publicar_si_toca(est):
         raise
     est["videos"][vid].update(estado="publicado", media_id=media_id, link=link, publicado=ahora().isoformat())
     est["publicaciones"].append({"fecha": ahora().date().isoformat(), "turno": turno, "video": vid,
-                                 "media_id": media_id, "programado": bool(g.get("publicar_desde"))})
+                                 "hora": ahora().isoformat(timespec="seconds"), "media_id": media_id,
+                                 "programado": g.get("publicar_desde") == ahora().date().isoformat()})
     tg_mensaje(f"🚀 ¡Publicado en Instagram!\n{g['titulo']}\n{link}\n\n👉 Abre el Reel y confirma que tenga la etiqueta 'Info de IA'.")
     # Facebook: si falla, no afecta a Instagram (ya está publicado); solo avisa.
     try:
