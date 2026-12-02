@@ -27,10 +27,15 @@
       "fb_link": "https://www.facebook.com/reel/1085877504510443"
     },
     "2026-12-02-plaga-del-baile": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:17.938848-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "18136568350794957",
+      "link": "https://www.instagram.com/reel/Dgc0nFARD46/",
+      "publicado": "2026-12-02T08:58:35.982853-06:00",
+      "fb_id": "1854579455665212",
+      "fb_link": "https://www.facebook.com/reel/1854579455665212"
     },
     "2026-12-03-faro-flannan": {
       "estado": "aprobado",
@@ -72,11 +77,19 @@
       "hora": "2026-12-01T09:32:39-06:00",
       "media_id": "17967102540254190",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-02",
+      "turno": "07:00",
+      "video": "2026-12-02-plaga-del-baile",
+      "hora": "2026-12-02T08:58:35-06:00",
+      "media_id": "18136568350794957",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-01T11:53:09-06:00",
+    "hora": "2026-12-02T08:57:38-06:00",
     "actualizaciones": 0,
     "botones": []
   }
