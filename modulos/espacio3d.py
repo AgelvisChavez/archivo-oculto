@@ -101,10 +101,11 @@ def render_escena(i, esc, dur, carpeta, rapido):
 
 def clip(carpeta_frames, dur, salida):
     """PNG -> clip 1080x1920 con brillo (bloom), viñeta y grano fino; fundido corto de entrada."""
-    vf = (f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.6,split[a][b];"
+    # el brillo se mezcla en RGB (en YUV tiñe todo de morado)
+    vf = (f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.6,format=gbrp,split[a][b];"
           "[b]curves=all='0/0 0.55/0 1/1',gblur=sigma=28[g];"
           "[a][g]blend=all_mode=screen:all_opacity=0.65,"
-          "vignette=PI/5,noise=alls=5:allf=t,"
+          "vignette=PI/5,"
           f"fade=t=in:st=0:d=0.12,format=yuv420p")
     sh([FF, "-y", "-v", "error", "-framerate", str(FPS), "-i", str(carpeta_frames / "f_%04d.png"),
         "-filter_complex", vf, "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
@@ -181,7 +182,8 @@ def crear(ruta_guion, rapido=False):
         f"[0:v]ass='{ass_f}':fontsdir='{fuentes}'[v];"
         "[2:a]volume=0.55[m];[1:a][m]amix=inputs=2:normalize=0:duration=first,"
         "loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+        "-maxrate", "12M", "-bufsize", "24M",
         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-movflags", "+faststart",
         "-t", f"{total:.3f}", str(salida_final)])
     print("Listo:", salida_final)
