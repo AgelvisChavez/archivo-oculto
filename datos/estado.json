@@ -10,10 +10,15 @@
       "publicado": "2026-11-28T20:17:36.945824-06:00"
     },
     "2026-11-30-paso-dyatlov": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:06.758359-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "18353470219269227",
+      "link": "https://www.instagram.com/reel/Dgc5Le1S35R/",
+      "publicado": "2026-12-02T09:38:35.735881-06:00",
+      "fb_id": "1147262077689709",
+      "fb_link": "https://www.facebook.com/reel/1147262077689709"
     },
     "2026-12-01-hombre-de-somerton": {
       "estado": "publicado",
@@ -85,11 +90,19 @@
       "hora": "2026-12-02T08:58:35-06:00",
       "media_id": "18136568350794957",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-02",
+      "turno": "12:30",
+      "video": "2026-11-30-paso-dyatlov",
+      "hora": "2026-12-02T09:38:35-06:00",
+      "media_id": "18353470219269227",
+      "programado": false
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-02T09:35:02-06:00",
+    "hora": "2026-12-02T09:36:46-06:00",
     "actualizaciones": 0,
     "botones": []
   }
