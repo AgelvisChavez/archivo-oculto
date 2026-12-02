@@ -1,89 +1,76 @@
-# Proceso diario del "cerebro" (módulos 1, 2 y 3)
+# Proceso diario del "cerebro" (formato 3D de ciencia y espacio)
 
 Este archivo son las instrucciones que sigue Claude cada día (tarea programada) para crear los Reels.
-Cuenta: **Archivo Oculto**, historias reales e impactantes en español latino.
+Tema único de la cuenta: **ciencia y espacio** contado a partir de lo que es **viral ESTA semana**,
+en español latino, con **animación 3D hecha en Blender** (nada de imágenes IA).
+El formato anterior (misterios con imágenes IA, `modulos/motion.py`) queda solo como archivo.
 
 ## Preparación
 ```bash
-pip install -q -r requirements.txt
+pip install -q -r requirements.txt          # incluye bpy (Blender como módulo de Python)
 export SSL_CERT_FILE=/root/.ccr/ca-bundle.crt   # solo en servidores de Claude
 git fetch origin cola-videos || true
 ```
 Lee `datos/metricas.json` (si existe) y `datos/estado.json`, y la lista de guiones ya hechos
-en `contenido/guiones/` para **no repetir historias**.
+en `contenido/guiones/` para **no repetir temas**.
 
-## Módulo 1 – Buscador de tendencias
-1. Busca en la web qué historias/formatos están funcionando ESTA semana en Reels, TikTok y YouTube Shorts
-   (misterios, desapariciones, historia increíble, rescates, descubrimientos, casos inexplicables, curiosidades).
-   Revisa también efemérides: aniversarios de casos en los próximos 7 días (se viralizan más).
-2. Si hay métricas, prioriza las categorías con más vistas, compartidos y retención; evita las que fallaron.
-3. Elige **3 historias candidatas** y escribe en `contenido/ideas/AAAA-MM-DD.md`: título, categoría,
-   por qué puede ser viral (gancho, emoción, curiosidad, aniversario, tendencia) y nota 1-10.
+## Módulo 1 – Buscador de lo viral
+1. Busca en la web lo que MÁS se está comentando en los últimos 7 días sobre ciencia, espacio,
+   tecnología espacial, astronomía, planeta Tierra, cuerpo humano y descubrimientos:
+   noticias de NASA/ESA/SpaceX, "trending" de TikTok/Instagram/X/YouTube, Google Trends (México, EE. UU.
+   latino, Colombia, Argentina), y eventos de los próximos días (eclipses, lluvias de meteoros,
+   superlunas, lanzamientos, asteroides que pasan cerca).
+2. Prioriza: (a) noticia real con gancho enorme y de esta semana, (b) evento que la gente va a buscar
+   en los próximos días, (c) "¿qué pasaría si…?" ligado a algo que está sonando.
+   Descarta: rumores sin fuente, noticias de más de 3 semanas, temas que ya hicimos.
+3. Si hay métricas, prioriza lo que tuvo más vistas, compartidos y retención.
+4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatas: título, por qué es viral AHORA
+   (con el link que lo demuestra), qué tomas 3D usaría, y nota 1-10.
 
-## Módulo 2 – Investigador / verificador
-Para las `videos_por_dia_a_crear` mejores (ver `config.json`):
-- Mínimo **2 fuentes confiables** independientes (organismos oficiales, archivos, museos, prensa seria,
-  enciclopedias). Guarda los enlaces. Si no hay 2 fuentes, **descarta** la historia.
-- Separa lo **confirmado** de lo que es **leyenda, hipótesis o no probado**.
+## Módulo 2 – Verificador
+- Mínimo **2 fuentes confiables** (NASA, ESA, universidades, revistas científicas, prensa seria).
+  Guárdalas en el campo `fuentes` del guion. Sin 2 fuentes, se descarta.
+- Cada número del guion y de los textos 3D tiene que estar en esas fuentes.
+- Si algo es hipótesis o no está confirmado, el guion lo dice ("los científicos creen…").
 
 ## Módulo 3 – Guionista
-Crea `contenido/guiones/AAAA-MM-DD-slug.json` con el mismo formato que
-`contenido/guiones/2026-11-28-vuelo-19.json`. Reglas:
-- 35 a 55 segundos de voz (≈ 95-140 palabras), 8 a 11 escenas. Más corto = más gente lo ve
-  completo, y Instagram empuja los Reels que se ven hasta el final.
-- **Gancho brutal** en la primera frase, que se entienda en menos de 2 segundos (dato concreto +
-  misterio). Nada de introducciones ("Hoy te voy a contar…"): el video arranca en el hecho.
-- **Bucle abierto** en las primeras 3 escenas: una promesa que solo se cumple al final
-  ("pero lo más extraño llegó después…", "y el informe oficial dijo algo que nadie esperaba").
-- Frases cortas, suspenso creciente, **giro final**, y cierra con **una pregunta** para comentarios
-  que tenga dos bandos (que la gente discuta), no una pregunta de sí/no.
-- Si se puede, que la última frase enlace con la primera, para que el video se repita solo sin que se note.
-- Si algo no está confirmado, el guion lo dice en voz ("según la leyenda…", "nunca se probó…").
-- Título, descripción (con "🤖 Imágenes y voz creadas con IA") y 5 a 10 hashtags en español.
-- Prompts de imagen en inglés, cinematográficos. **Nunca** caras de personas reales identificables:
-  usar siluetas, de espaldas, manos, objetos, lugares. Nada gráfico ni violento explícito.
-- Nada de noticias falsas, difamación ni acusaciones a personas vivas.
+Crea `contenido/guiones/AAAA-MM-DD-slug.json` igual que el ejemplo
+`contenido/guiones/2026-12-02-voyager-dia-luz.json` (`"formato": "3d"`). Reglas:
+- 35 a 55 segundos de voz (≈ 95-140 palabras), 8 a 11 escenas, una frase por escena.
+- **Gancho brutal** en la primera frase: el dato más loco, que se entienda en 2 segundos.
+  Nada de "Hoy te voy a contar…".
+- **Bucle abierto** en las primeras 3 escenas ("pero lo más loco es lo que pasa después…").
+- Frases cortas, ritmo rápido, un dato que sorprende cada 4-5 segundos, giro al final y cierre con
+  una pregunta de dos bandos para que comenten.
+- Números escritos como se dicen ("veinticuatro horas") para que la voz los lea bien.
+- Título, descripción (con "🤖 Animación 3D y voz creadas con IA") y 5 a 10 hashtags.
+- Nada de noticias falsas ni alarmismo ("la Tierra va a explotar"): impactante pero cierto.
 
-### Gráficos de cada escena (estilo "expediente", OBLIGATORIO)
-Cada escena lleva, además de `texto` y `prompt`, campos para los gráficos animados.
-Ejemplo completo: `contenido/ejemplos/vuelo-19-motion.json`.
-- `publicar_desde` (opcional, en la raíz): fecha `AAAA-MM-DD`. El publicador no lo sube antes de ese día y sube
-  como máximo un video programado por día (ideal para aniversarios). Sin este campo, se publica en el próximo horario libre.
-- `caso` (en la raíz del guion, no en la escena): número de expediente de 3 cifras que sale en la cabecera
-  ("ARCHIVO OCULTO · 019") y en cada panel. Usa uno distinto por video (ej. el siguiente al último usado).
-- `resaltar`: 1-3 palabras de esa frase que salen en NARANJA en los subtítulos (las de más impacto).
-- `ov`: el panel animado de la escena. Alterna tipos; no repitas el mismo dos escenas seguidas.
-  - `contador`: `titulo`, `num` (número), `label`, opcional `extra` (texto rojo), `t_cuenta` (seg. que tarda en subir).
-    **Úsalo en la escena 1** con el dato más impactante (`t_cuenta: 0.6`) para el gancho.
-  - `expediente`: `titulo` (ej. "expediente.txt"), `lineas` (2-4 líneas cortas tipo ficha, máx. 28 caracteres).
-  - `reloj`: `titulo`, `hora` (ej. "19:30" o un año "1945"), `label`.
-  - `combustible`: `titulo` (barra que se vacía + señal que se pierde; para "se acaba el tiempo/aire/señal").
-  - `brujula`: `titulo`, `label` (aguja descontrolada; para desorientación).
-  - `mapa`: `titulo`, `origen` (punto de partida), opcional `supuesto` (dónde se creía que estaba),
-    `destino` (texto del punto final, ej. "¿AQUÍ?"). Etiquetas cortas, máx. 16 caracteres.
-  - `sello`: `titulo`, `sello` (ej. "CAUSA DESCONOCIDA", "CASO CERRADO"), `t_sello` (seg.). Opcional
-    `lugares`: 3 nombres para dibujar un triángulo; sin `lugares` sale un documento con renglones tachados.
-  - `veredicto`: `titulo`, `lineas`: `[["TEXTO", true/false], …]` (✓ naranja / ✗ rojo). Ideal para separar
-    lo confirmado de la leyenda.
-  - `cta`: solo en la ÚLTIMA escena (pregunta final + caja de comentario). `pregunta`: la pregunta en pantalla en
-    2 líneas cortas (máx. 14 caracteres cada una) y debe coincidir con lo que dice la voz, ej. `["¿UNA OLA", "O ALGO MÁS?"]`. `comentario`: respuesta de
-    ejemplo que se escribe sola en la caja (máx. 30 caracteres, que invite a opinar distinto).
-- `sticker` (opcional, en 3-4 escenas): 1-3 palabras en mayúsculas ("JAMÁS VOLVIERON", "NI UN RESTO").
-  `sticker_rojo: true` para el momento más fuerte. `t_sticker` (0-1) = en qué parte de la escena aparece.
-  Mientras el sticker está en pantalla, se ocultan los subtítulos que repiten sus palabras (no salen dos veces).
-- Estilo visual (lo aplica el código, no hay que tocarlo): gradación de color común a todas las imágenes,
-  paneles tipo ficha de archivo, un solo destello (en el sello), rebotes suaves y stickers fuera de la zona
-  derecha donde Instagram pone sus botones.
-- Todo número que aparezca en un gráfico debe estar verificado igual que el guion.
+### Toma 3D de cada escena (campo `toma`, OBLIGATORIO)
+Las tomas están en `modulos/escenas3d.py`. Alterna tipos; no repitas el mismo dos escenas seguidas.
+- `planeta`: `cuerpo` tierra|marte|luna|jupiter|neptuno|sol, `acercar` true/false.
+- `sonda`: nave espacial con antena. `luz` 0-1 (baja = "se está apagando").
+- `viaje_luz`: destello que viaja entre la Tierra (abajo) y una nave (arriba). `sentido` ida|vuelta,
+  `etiqueta` texto 3D naranja corto ("24 HORAS").
+- `escala`: `objetos` apilados de abajo a arriba (sol, tierra, marte, luna, jupiter, neptuno, sonda) y
+  `etiquetas`; la cámara se aleja y revela la distancia.
+- `texto`: número o frase corta en 3D metálico (`texto`, máx. ~10 caracteres) y `sub` en naranja.
+  Úsalo en la escena 1 o 2 con el dato del gancho.
+- `disco`: disco dorado girando (mensajes, señales, grabaciones).
+- `asteroide`: roca que pasa junto a un planeta, o choca con `impacto: true`.
+- `agujero`: agujero negro con disco de acreción.
+- `estrellas`: campo de estrellas con nebulosa (cierre / pregunta final).
+- `resaltar`: 1-3 palabras de la frase que salen en naranja en los subtítulos.
+Si un tema necesita un objeto que no existe (cohete, satélite, volcán…), agrégalo como toma nueva en
+`modulos/escenas3d.py`, pruébalo con un fotograma y documenta sus campos aquí.
 
 ## Módulo 4 – Crear el video
 ```bash
-python -m modulos.motion contenido/guiones/<id>.json
+python -m modulos.espacio3d contenido/guiones/<id>.json --rapido   # borrador rápido (~5 min) para revisar ritmo
+python -m modulos.espacio3d contenido/guiones/<id>.json            # final (~25-30 min en la nube)
 ```
-(El estilo anterior, solo imágenes, sigue disponible con `python -m modulos.visual`.)
-Revisa 3-4 fotogramas (ffmpeg) para comprobar que las imágenes y los gráficos se ven bien y que ningún
-texto se sale de la pantalla; si una imagen es mala, borra `contenido/trabajo/<id>/img_XX.jpg`,
-mejora el prompt y vuelve a correr.
+Revisa 4-5 fotogramas (ffmpeg) del final: que cada toma se vea, que nada quede cortado y que los
+subtítulos no tapen lo importante. Las escenas ya renderizadas se reutilizan si no cambian.
 
 ## Entregar a la cola de aprobación
 1. En `main`: commit de los guiones e ideas (los videos NO van en main).

@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-02-voyager-dia-luz",
+  "formato": "3d",
+  "titulo": "El Voyager 1 acaba de llegar a 1 día luz de la Tierra 🚀",
+  "categoria": "espacio",
+  "voz": "es-MX-JorgeNeural",
+  "fuentes": [
+    "https://www.nasa.gov/?p=1066602",
+    "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/",
+    "https://svs.gsfc.nasa.gov/15120"
+  ],
+  "escenas": [
+    {
+      "texto": "Una nave que salió de la Tierra en 1977 acaba de lograr algo que ninguna otra nave ha hecho jamás.",
+      "toma": {"tipo": "sonda"},
+      "resaltar": ["1977", "jamás"]
+    },
+    {
+      "texto": "El Voyager 1 ya está a un día luz de nosotros.",
+      "toma": {"tipo": "texto", "texto": "1 DÍA LUZ", "sub": "VOYAGER 1"},
+      "resaltar": ["día", "luz"]
+    },
+    {
+      "texto": "La luz, lo más rápido que existe, tarda veinticuatro horas completas en llegar hasta ella.",
+      "toma": {"tipo": "viaje_luz", "sentido": "ida", "etiqueta": "24 HORAS"},
+      "resaltar": ["veinticuatro", "horas"]
+    },
+    {
+      "texto": "Son casi veintiséis mil millones de kilómetros.",
+      "toma": {"tipo": "escala", "objetos": ["sol", "tierra", "sonda"], "etiquetas": ["SOL", "TIERRA", "VOYAGER 1"]},
+      "resaltar": ["veintiséis", "mil", "millones"]
+    },
+    {
+      "texto": "Si hoy la NASA le manda una orden, la respuesta llega hasta pasado mañana.",
+      "toma": {"tipo": "viaje_luz", "sentido": "vuelta", "etiqueta": "48 HORAS"},
+      "resaltar": ["pasado", "mañana"]
+    },
+    {
+      "texto": "Lleva más de cuarenta y nueve años viajando, con un disco de oro que guarda sonidos de nuestro planeta.",
+      "toma": {"tipo": "disco"},
+      "resaltar": ["disco", "oro"]
+    },
+    {
+      "texto": "Por si alguien, algún día, lo encuentra.",
+      "toma": {"tipo": "planeta", "cuerpo": "tierra", "acercar": false},
+      "resaltar": ["alguien"]
+    },
+    {
+      "texto": "Casi todos sus instrumentos ya están apagados. Y aun así, sigue avanzando.",
+      "toma": {"tipo": "sonda", "luz": 0.25},
+      "resaltar": ["apagados", "avanzando"]
+    },
+    {
+      "texto": "Su gemela, el Voyager 2, llegará a esta marca hasta 2035.",
+      "toma": {"tipo": "texto", "texto": "2035", "sub": "VOYAGER 2"},
+      "resaltar": ["2035"]
+    },
+    {
+      "texto": "¿Crees que alguien encontrará ese disco, o se perderá para siempre?",
+      "toma": {"tipo": "estrellas"},
+      "resaltar": ["disco", "siempre"]
+    }
+  ],
+  "descripcion": "El Voyager 1 llegó a un día luz de la Tierra: su señal tarda 24 horas en llegarnos. Lanzado en 1977, sigue viajando con su disco de oro. Datos de la NASA. 🤖 Animación 3D y voz creadas con IA.",
+  "hashtags": ["#voyager1", "#nasa", "#espacio", "#astronomia", "#ciencia", "#universo", "#datoscuriosos", "#sabiasque"]
+}
