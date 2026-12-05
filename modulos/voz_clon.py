@@ -47,7 +47,7 @@ def main(ruta):
             print(f"  frase {i + 1}: parecido {parecido:.2f}", flush=True)
             if mejor is None or parecido > mejor[0]:
                 mejor = (parecido, w, pal)
-            if parecido >= 0.9:
+            if parecido >= 0.8:  # Whisper escribe números como cifras, así que nunca da 1.0 con ellos
                 break
         parecido, w, pal = mejor
         ta.save(fr["salida"], w, tts.sr)
