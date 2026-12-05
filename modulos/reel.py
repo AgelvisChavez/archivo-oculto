@@ -22,7 +22,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 REEL = RAIZ / "reel"
 SR = 44100
 FPS = 30
-PAUSA = 0.22        # silencio entre escenas
+PAUSA = 0.4         # silencio entre escenas (respiro para el espectador)
 COLA_FINAL = 1.8    # el cierre se queda un poco más en pantalla
 FF = shutil.which("ffmpeg") or "ffmpeg"
 

@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, C, CabeceraClave, formatoNumero, Grano, MONO, Oscuro, Papel, SANS, SERIF, suave, useEntrada } from "./tema";
 import { FIGURAS, Persona, Pterosaurio } from "./figuras";
-import { EscenaCerebro, EscenaOnda } from "./ciencia";
+import { EscenaCerebro, EscenaLavadora, EscenaOnda } from "./ciencia";
 
 export type Palabra = { t: number; d: number; w: string; clave: boolean };
 export type Escena = {
@@ -538,6 +538,7 @@ export const ESCENAS: Record<string, React.FC<EP>> = {
   cta: EscenaCta,
   cerebro: EscenaCerebro,
   onda: EscenaOnda,
+  lavadora: EscenaLavadora,
 };
 
 export const ESCENAS_OSCURAS = new Set(["titulo", "explicacion"]);

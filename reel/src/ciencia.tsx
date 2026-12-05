@@ -1,7 +1,7 @@
 // Escenas de ciencia: cerebro con "lavado" de líquido y trazos tipo EEG.
 import React from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
-import { C, CabeceraClave, MONO, Papel, SANS } from "./tema";
+import { Acentos, C, CabeceraClave, MONO, Papel, SANS } from "./tema";
 import { EP, Sticker, Titular } from "./escenas";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -32,7 +32,7 @@ const PARTICULAS = Array.from({ length: 46 }).map((_, i) => {
   return { x: 205 + Math.cos(a) * r * 125, y: 135 + Math.sin(a) * r * 70, s: 3 + random(`ps${i}`) * 3.5, d: random(`pd${i}`) };
 });
 
-const Cerebro: React.FC<{ ancho: number; periodo?: number; limpiar?: boolean }> = ({ ancho, periodo = 2.2, limpiar = true }) => {
+const Cerebro: React.FC<{ ancho: number; periodo?: number; limpiar?: boolean; conOla?: boolean }> = ({ ancho, periodo = 2.2, limpiar = true, conOla = true }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = f / fps;
@@ -62,7 +62,7 @@ const Cerebro: React.FC<{ ancho: number; periodo?: number; limpiar?: boolean }> 
       <path d={CEREBELO} fill="#fff" stroke={C.tinta} strokeWidth={5} strokeLinejoin="round" />
       <path d={CONTORNO} fill="#fff" stroke={C.tinta} strokeWidth={6} strokeLinejoin="round" />
       <g clipPath={`url(#${id})`}>
-        <path d={ola(frente)} fill="url(#olaG)" />
+        {conOla ? <path d={ola(frente)} fill="url(#olaG)" /> : null}
         {PARTICULAS.map((p, i) => {
           // la partícula sale arrastrada cuando el frente la alcanza y reaparece en el siguiente ciclo
           const paso = limpiar ? interpolate(frente - p.x, [0, 120], [0, 1], clamp) : 0;
@@ -206,6 +206,126 @@ export const EscenaOnda: React.FC<EP> = ({ e, totalClaves }) => {
         </svg>
         <div style={{ fontFamily: MONO, fontWeight: 500, fontSize: 22, color: C.gris }}>ESQUEMA ILUSTRATIVO</div>
       </Tarjeta>
+    </AbsoluteFill>
+  );
+};
+
+// Gancho: lavadora de carga frontal con el cerebro dando vueltas adentro
+const Lavadora: React.FC<{ texto?: string }> = ({ texto = "CICLO · NOCHE" }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  const W = 720, H = 860, cx = 360, cy = 505, R = 220;
+  const giro = t * 260 + Math.sin(t * 3) * 25; // el tambor gira con tirones
+  const sacudida = Math.sin(t * 38) * 3 + (random(`lv${Math.floor(f / 2)}`) - 0.5) * 2;
+  const nivel = cy + 40 + Math.sin(t * 4) * 10; // altura del agua
+  const agua = (() => {
+    let d = `M${cx - R - 20} ${H}`;
+    for (let x = cx - R - 20; x <= cx + R + 20; x += 12) {
+      const y = nivel + Math.sin(x / 40 + t * 7) * 14 + Math.sin(x / 17 - t * 5) * 5 + ((x - cx) / R) * Math.sin(t * 3) * 40;
+      d += ` L${x} ${y.toFixed(1)}`;
+    }
+    return d + ` L${cx + R + 20} ${H} Z`;
+  })();
+  const burbujas = Array.from({ length: 26 }).map((_, i) => {
+    const vel = 0.6 + random(`bv${i}`) * 0.8;
+    const fase = (t * vel + random(`bf${i}`)) % 1;
+    const x = cx - R + random(`bx${i}`) * 2 * R + Math.sin(t * 4 + i) * 8;
+    const y = cy + R - fase * R * 1.9;
+    return { x, y, r: 5 + random(`br${i}`) * 12, op: interpolate(fase, [0, 0.15, 0.8, 1], [0, 0.9, 0.7, 0]) };
+  });
+  const segundos = Math.max(0, 8 * 3600 - Math.floor(t * 60 * 7));
+  const reloj = `${Math.floor(segundos / 3600)}:${String(Math.floor((segundos % 3600) / 60)).padStart(2, "0")}`;
+  return (
+    <div style={{ width: W, height: H, position: "relative", translate: `${sacudida}px 0px` }}>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <defs>
+          <clipPath id="tambor">
+            <circle cx={cx} cy={cy} r={R} />
+          </clipPath>
+          <radialGradient id="vidrio" cx="0.35" cy="0.3" r="0.9">
+            <stop offset="0" stopColor="#ffffff" stopOpacity="0.55" />
+            <stop offset="0.5" stopColor={C.rojo} stopOpacity="0.08" />
+            <stop offset="1" stopColor={C.oscuro} stopOpacity="0.35" />
+          </radialGradient>
+        </defs>
+        {/* cuerpo */}
+        <rect x={6} y={6} width={W - 12} height={H - 12} rx={54} fill="#fff" stroke={C.tinta} strokeWidth={8} />
+        <line x1={6} y1={170} x2={W - 6} y2={170} stroke={C.tinta} strokeWidth={6} />
+        {/* panel */}
+        <rect x={50} y={50} width={390} height={76} rx={14} fill={C.oscuro} />
+        <text x={74} y={99} fontFamily={MONO} fontWeight={700} fontSize={27} fill="#7d8cff">{texto}</text>
+        <text x={418} y={99} textAnchor="end" fontFamily={MONO} fontWeight={700} fontSize={27} fill="#fff">{reloj}</text>
+        <circle cx={590} cy={88} r={44} fill="#fff" stroke={C.tinta} strokeWidth={7} />
+        <line x1={590} y1={88} x2={590 + Math.cos(t * 2) * 30} y2={88 + Math.sin(t * 2) * 30} stroke={C.rojo} strokeWidth={8} strokeLinecap="round" />
+        <circle cx={480} cy={88} r={13} fill={C.rojo} opacity={Math.floor(t * 2) % 2 ? 1 : 0.35} />
+        {/* tambor */}
+        <circle cx={cx} cy={cy} r={R + 48} fill="#e4e7ee" stroke={C.tinta} strokeWidth={8} />
+        <circle cx={cx} cy={cy} r={R} fill={C.tarjeta} />
+        <g clipPath="url(#tambor)">
+          {Array.from({ length: 10 }).map((_, i) => (
+            <line
+              key={i}
+              x1={cx}
+              y1={cy}
+              x2={cx + Math.cos((giro / 180) * Math.PI + (i * Math.PI) / 5) * R}
+              y2={cy + Math.sin((giro / 180) * Math.PI + (i * Math.PI) / 5) * R}
+              stroke="#ffffff10"
+              strokeWidth={30}
+            />
+          ))}
+          <path d={agua} fill={C.rojo} opacity={0.55} />
+        </g>
+      </svg>
+      {/* el cerebro gira dentro del tambor */}
+      <div
+        style={{
+          position: "absolute",
+          left: cx - 170,
+          top: cy - 128 + Math.sin(t * 5) * 18,
+          width: 340,
+          height: 255,
+          rotate: `${giro}deg`,
+          clipPath: "circle(100%)",
+        }}
+      >
+        <Cerebro ancho={340} conOla={false} limpiar={false} />
+      </div>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+        <defs>
+          <clipPath id="tambor2">
+            <circle cx={cx} cy={cy} r={R} />
+          </clipPath>
+        </defs>
+        <g clipPath="url(#tambor2)">
+          <path d={agua} fill={C.rojo} opacity={0.28} />
+          {burbujas.map((b, i) => (
+            <circle key={i} cx={b.x} cy={b.y} r={b.r} fill="none" stroke="#fff" strokeWidth={3} opacity={b.op} />
+          ))}
+        </g>
+        <circle cx={cx} cy={cy} r={R} fill="url(#vidrio)" stroke={C.tinta} strokeWidth={10} />
+        <path d={`M${cx - 150} ${cy - 120} A ${R - 40} ${R - 40} 0 0 1 ${cx - 40} ${cy - 175}`} stroke="#fff" strokeWidth={14} strokeLinecap="round" fill="none" opacity={0.7} />
+        <rect x={cx + R + 20} y={cy - 60} width={22} height={120} rx={11} fill={C.tinta} />
+      </svg>
+    </div>
+  );
+};
+
+export const EscenaLavadora: React.FC<EP> = ({ e }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  // el gancho tiene que verse completo desde el primer cuadro (portada del reel)
+  const golpe = interpolate(f, [0, 0.35 * fps], [1.08, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
+  return (
+    <AbsoluteFill>
+      <Papel />
+      <div style={{ position: "absolute", top: 150, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 92, lineHeight: 1.04, letterSpacing: "-0.035em", color: C.tinta, scale: golpe }}>
+        <Acentos texto={e.titulo} />
+      </div>
+      <div style={{ position: "absolute", top: 410, left: 180, scale: 0.98, transformOrigin: "top center" }}>
+        <Lavadora texto={e.pantalla} />
+      </div>
+      {e.sticker ? <Sticker texto={e.sticker} desde={Math.min(1.4, e.dur * 0.4)} x={620} y={1200} giro={-6} rojo /> : null}
     </AbsoluteFill>
   );
 };
