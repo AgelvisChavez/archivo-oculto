@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-11-flamencos-rosados",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "titulo": "Los flamencos nacen grises 🦩",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    {
+      "nombre": "nationalgeographic.com",
+      "url": "https://www.nationalgeographic.com/animals/birds/facts/flamingos"
+    },
+    {
+      "nombre": "nationalzoo.si.edu",
+      "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink"
+    },
+    {
+      "nombre": "audubon.org",
+      "url": "https://www.audubon.org/news/why-are-flamingos-pink"
+    }
+  ],
+  "descripcion": "Los flamencos nacen grises: el rosa viene de los carotenoides de las algas y camarones que comen. Fuentes: National Geographic, Smithsonian's National Zoo. 🤖 Animación y voz creadas con IA. 📷 Fotos: gwar · CC-BY; Donald Davesne · CC-BY (iNaturalist).",
+  "hashtags": [
+    "#flamencos",
+    "#animales",
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque"
+  ],
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "portada_ms": 1500,
+  "publicar_desde": "2026-12-09"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-10-arboles-estrellas",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "titulo": "Hay más árboles que estrellas 🌳✨",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    {
+      "nombre": "nature.com",
+      "url": "https://www.nature.com/articles/nature14967"
+    },
+    {
+      "nombre": "news.yale.edu",
+      "url": "https://news.yale.edu/2015/09/02/seeing-forest-and-trees-all-3-trillion-them"
+    },
+    {
+      "nombre": "science.nasa.gov",
+      "url": "https://science.nasa.gov/resource/how-many-stars-are-in-the-milky-way/"
+    }
+  ],
+  "descripcion": "Hay unos 3 billones de árboles en la Tierra y como mucho 400 mil millones de estrellas en la Vía Láctea. Fuentes: Nature (2015), NASA. 🤖 Animación y voz creadas con IA. 📷 Fotos: Dean Hester · CC-BY (iNaturalist).",
+  "hashtags": [
+    "#arboles",
+    "#estrellas",
+    "#ciencia",
+    "#datoscuriosos",
+    "#naturaleza"
+  ],
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "portada_ms": 1500,
+  "publicar_desde": "2026-12-08"
+}
