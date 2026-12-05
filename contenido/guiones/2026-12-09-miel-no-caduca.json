@@ -64,13 +64,10 @@
         "agua",
         "oxigenada"
       ],
-      "tipo": "icono",
-      "icono": "🐝",
+      "tipo": "foto",
       "titulo": "Las abejas le ponen *escudo*",
-      "chips": [
-        "Ácida",
-        "Agua oxigenada"
-      ]
+      "foto": "fotos/abeja.jpg",
+      "credito": "Foto: Albertus Horn · CC-BY · iNaturalist"
     },
     {
       "texto": "Eso sí, ojo: si le entra agua, se puede fermentar. Y nunca se le da a bebés de menos de un año.",
@@ -122,7 +119,7 @@
       ]
     }
   ],
-  "descripcion": "La miel puede durar miles de años: poca agua, acidez y una enzima de las abejas. Ojo: nunca a bebés menores de 1 año. Fuentes: Smithsonian, CDC. 🤖 Animación y voz creadas con IA.",
+  "descripcion": "La miel puede durar miles de años: poca agua, acidez y una enzima de las abejas. Ojo: nunca a bebés menores de 1 año. Fuentes: Smithsonian, CDC. 🤖 Animación y voz creadas con IA. 📷 Fotos: Albertus Horn · CC-BY (iNaturalist).",
   "hashtags": [
     "#miel",
     "#ciencia",

@@ -25,10 +25,11 @@
         "árboles",
         "estrellas"
       ],
-      "tipo": "icono",
-      "icono": "🌳",
+      "tipo": "foto",
       "titulo": "Más *árboles* que estrellas",
-      "sticker": "Y no por *poco*"
+      "sticker": "Y no por *poco*",
+      "foto": "fotos/secuoya.jpg",
+      "credito": "Foto: Dean Hester · CC-BY · iNaturalist"
     },
     {
       "texto": "En 2015, un estudio en la revista Nature los contó: hay unos tres billones de árboles.",
@@ -120,7 +121,7 @@
       ]
     }
   ],
-  "descripcion": "Hay unos 3 billones de árboles en la Tierra y como mucho 400 mil millones de estrellas en la Vía Láctea. Fuentes: Nature (2015), NASA. 🤖 Animación y voz creadas con IA.",
+  "descripcion": "Hay unos 3 billones de árboles en la Tierra y como mucho 400 mil millones de estrellas en la Vía Láctea. Fuentes: Nature (2015), NASA. 🤖 Animación y voz creadas con IA. 📷 Fotos: Dean Hester · CC-BY (iNaturalist).",
   "hashtags": [
     "#arboles",
     "#estrellas",

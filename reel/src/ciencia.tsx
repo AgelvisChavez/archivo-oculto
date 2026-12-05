@@ -1,6 +1,6 @@
 // Escenas de ciencia: cerebro con "lavado" de líquido y trazos tipo EEG.
 import React from "react";
-import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, C, CabeceraClave, MONO, Papel, SANS } from "./tema";
 import { EP, Sticker, Titular } from "./escenas";
 
@@ -394,6 +394,49 @@ export const EscenaIcono: React.FC<EP> = ({ e }) => {
           })}
         </div>
       ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// Escena con foto real (licencia libre): tarjeta grande con zoom lento, título, sticker y crédito
+export const EscenaFoto: React.FC<EP> = ({ e }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const primera = e.inicio === 0;
+  const en = primera ? 1 : interpolate(f, [0, 0.45 * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
+  const zoom = interpolate(f, [0, e.dur * fps], [1.0, 1.12], clamp);
+  const golpe = interpolate(f, [0, 0.35 * fps], [primera ? 1.06 : 1, 1], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
+  return (
+    <AbsoluteFill>
+      <Papel />
+      <div style={{ position: "absolute", top: 150, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: e.tamTitulo ?? 88, lineHeight: 1.04, letterSpacing: "-0.035em", color: C.tinta, scale: golpe }}>
+        <Acentos texto={e.titulo} />
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          top: 400,
+          left: 100,
+          width: 880,
+          height: 800,
+          borderRadius: 36,
+          overflow: "hidden",
+          border: "10px solid #fff",
+          boxShadow: "0 30px 70px rgba(0,0,0,0.25)",
+          opacity: en,
+          translate: `0px ${(1 - en) * 50}px`,
+          rotate: `${e.giro ?? -1.5}deg`,
+          background: C.tarjeta,
+        }}
+      >
+        <Img src={staticFile(e.foto)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: e.encuadre ?? "center", scale: zoom }} />
+      </div>
+      {e.credito ? (
+        <div style={{ position: "absolute", top: 1222, left: 100, right: 100, textAlign: "center", fontFamily: MONO, fontWeight: 500, fontSize: 20, color: C.gris, opacity: en }}>
+          {e.credito}
+        </div>
+      ) : null}
+      {e.sticker ? <Sticker texto={e.sticker} desde={Math.min(1.2, e.dur * 0.35)} x={e.stickerX ?? 560} y={1090} giro={-5} rojo /> : null}
     </AbsoluteFill>
   );
 };

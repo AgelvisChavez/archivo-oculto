@@ -26,10 +26,11 @@
         "corazones",
         "azul"
       ],
-      "tipo": "icono",
-      "icono": "🐙",
+      "tipo": "foto",
       "titulo": "El pulpo tiene *3 corazones*",
-      "sticker": "Sangre *azul*"
+      "sticker": "Sangre *azul*",
+      "foto": "fotos/pulpo.jpg",
+      "credito": "Foto: Don Loarie · CC-BY · iNaturalist"
     },
     {
       "texto": "Dos de esos corazones solo bombean sangre a las branquias, para que agarre oxígeno.",
@@ -107,7 +108,7 @@
       ]
     }
   ],
-  "descripcion": "El pulpo tiene tres corazones, sangre azul por el cobre, y su corazón principal se detiene cuando nada. Fuente: Smithsonian Ocean. 🤖 Animación y voz creadas con IA.",
+  "descripcion": "El pulpo tiene tres corazones, sangre azul por el cobre, y su corazón principal se detiene cuando nada. Fuente: Smithsonian Ocean. 🤖 Animación y voz creadas con IA. 📷 Fotos: Don Loarie · CC-BY (iNaturalist).",
   "hashtags": [
     "#pulpo",
     "#animales",

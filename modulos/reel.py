@@ -223,7 +223,7 @@ def crear(ruta_guion):
     salida = RAIZ / "contenido/videos" / f"{vid}.mp4"; salida.parent.mkdir(parents=True, exist_ok=True)
     npx = "npx.cmd" if os.name == "nt" else "npx"
     r = subprocess.run([npx, "remotion", "render", "Reel", str(salida), f"--props={ruta_props}",
-                        "--codec=h264", "--crf=18", "--audio-bitrate=192k", "--log=error"], cwd=REEL)
+                        "--codec=h264", "--crf=18", "--audio-bitrate=192k", "--timeout=120000", "--log=error"], cwd=REEL)
     if r.returncode != 0:
         raise RuntimeError("Falló el render de Remotion")
     print("Listo:", salida)

@@ -25,10 +25,11 @@
         "sobrevivió",
         "espacio"
       ],
-      "tipo": "icono",
-      "icono": "🚀",
+      "tipo": "foto",
       "titulo": "Sobrevivió al *espacio*",
-      "sticker": "Sin *traje*"
+      "sticker": "Sin *traje*",
+      "foto": "fotos/tardigrado.jpg",
+      "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist"
     },
     {
       "texto": "Se llama tardígrado, o también oso de agua. Es más chiquito que un grano de sal.",
@@ -93,13 +94,10 @@
         "bolita",
         "apagan"
       ],
-      "tipo": "icono",
-      "icono": "💧",
+      "tipo": "foto",
       "titulo": "Se hacen *bolita*",
-      "chips": [
-        "Sin agua",
-        "Casi apagados"
-      ]
+      "foto": "fotos/tardigrado-2.jpg",
+      "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist"
     },
     {
       "tipo": "cta",
@@ -125,7 +123,7 @@
       ]
     }
   ],
-  "descripcion": "Los tardígrados (osos de agua) sobrevivieron 10 días expuestos al espacio en 2007. Fuente: Current Biology, ESA. 🤖 Animación y voz creadas con IA.",
+  "descripcion": "Los tardígrados (osos de agua) sobrevivieron 10 días expuestos al espacio en 2007. Fuente: Current Biology, ESA. 🤖 Animación y voz creadas con IA. 📷 Fotos: Jan Ebr & Ivana Ebrová · CC-BY (iNaturalist).",
   "hashtags": [
     "#tardigrado",
     "#espacio",

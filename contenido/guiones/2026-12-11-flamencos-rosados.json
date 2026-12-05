@@ -26,10 +26,11 @@
         "nacen",
         "grises"
       ],
-      "tipo": "icono",
-      "icono": "🦩",
+      "tipo": "foto",
       "titulo": "Los flamencos *no nacen* rosados",
-      "sticker": "Nacen *grises*"
+      "sticker": "Nacen *grises*",
+      "foto": "fotos/flamenco.jpg",
+      "credito": "Foto: gwar · CC-BY · iNaturalist"
     },
     {
       "texto": "Sus crías salen grises o blanquitas, y así se quedan un buen tiempo.",
@@ -37,10 +38,11 @@
         "grises",
         "blanquitas"
       ],
-      "tipo": "titulo",
-      "pre": "Al nacer son…",
-      "titulo": "*grises*",
-      "sub": "o blanquitos"
+      "tipo": "foto",
+      "titulo": "Al nacer son *grises*",
+      "sticker": "La *cría*",
+      "foto": "fotos/flamenco-cria.jpg",
+      "credito": "Foto: Donald Davesne · CC-BY · iNaturalist"
     },
     {
       "texto": "¿Entonces de dónde sale el rosa? De lo que comen: algas y camaroncitos llenos de carotenoides.",
@@ -120,7 +122,7 @@
       ]
     }
   ],
-  "descripcion": "Los flamencos nacen grises: el rosa viene de los carotenoides de las algas y camarones que comen. Fuentes: National Geographic, Smithsonian's National Zoo. 🤖 Animación y voz creadas con IA.",
+  "descripcion": "Los flamencos nacen grises: el rosa viene de los carotenoides de las algas y camarones que comen. Fuentes: National Geographic, Smithsonian's National Zoo. 🤖 Animación y voz creadas con IA. 📷 Fotos: gwar · CC-BY; Donald Davesne · CC-BY (iNaturalist).",
   "hashtags": [
     "#flamencos",
     "#animales",
