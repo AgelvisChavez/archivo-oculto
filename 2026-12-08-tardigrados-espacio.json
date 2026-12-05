@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-08-tardigrados-espacio",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "titulo": "El animal que sobrevivió al espacio 🚀",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    {
+      "nombre": "doi.org",
+      "url": "https://doi.org/10.1016/j.cub.2008.06.048"
+    },
+    {
+      "nombre": "nature.com",
+      "url": "https://www.nature.com/articles/news.2008.1087"
+    },
+    {
+      "nombre": "esa.int",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+    }
+  ],
+  "descripcion": "Los tardígrados (osos de agua) sobrevivieron 10 días expuestos al espacio en 2007. Fuente: Current Biology, ESA. 🤖 Animación y voz creadas con IA. 📷 Fotos: Jan Ebr & Ivana Ebrová · CC-BY (iNaturalist).",
+  "hashtags": [
+    "#tardigrado",
+    "#espacio",
+    "#ciencia",
+    "#datoscuriosos",
+    "#animales"
+  ],
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "portada_ms": 1500,
+  "publicar_desde": "2026-12-07"
+}
