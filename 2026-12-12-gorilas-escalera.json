@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-12-gorilas-escalera",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "categoria": "ciencia y datos curiosos",
+  "titulo": "Dos gorilas hicieron una escalera con su cuerpo 🦍",
+  "fuentes": [
+    {
+      "nombre": "sciencedaily.com",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+    },
+    {
+      "nombre": "doi.org",
+      "url": "https://doi.org/10.1007/s10329-026-01297-6"
+    }
+  ],
+  "descripcion": "Dos gorilas hermanas del Safari de Ramat Gan (Israel) formaron una 'escalera viviente' para alcanzar ramas a 4,5 m. Estudio de la Universidad de Tel Aviv en la revista Primates (2026). 📷 Fotos ilustrativas: Tony King · CC-BY · iNaturalist; Romain Boisseau · CC-BY-SA · iNaturalist. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#gorilas",
+    "#animales",
+    "#ciencia",
+    "#datoscuriosos",
+    "#viral"
+  ],
+  "portada_ms": 1500,
+  "publicar_desde": "2026-12-06"
+}
