@@ -6,3 +6,4 @@ __pycache__/
 .voz-env/
 voces/*.wav
 voces/*.m4a
+.enh-env/

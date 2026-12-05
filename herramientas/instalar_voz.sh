@@ -6,4 +6,7 @@ cd "$(dirname "$0")/.."
 uv venv -q -p 3.11 .voz-env
 VIRTUAL_ENV=.voz-env uv pip install -q --index-strategy unsafe-best-match \
   --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts faster-whisper "setuptools<70"
+uv venv -q -p 3.11 .enh-env
+VIRTUAL_ENV=.enh-env uv pip install -q --index-strategy unsafe-best-match \
+  --extra-index-url https://download.pytorch.org/whl/cpu resemble-enhance
 echo "voz: instalado"

@@ -115,6 +115,7 @@
     "#datoscuriosos",
     "#sabiasque"
   ],
-  "tempo": 1.0,
-  "pausa": 0.25
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true
 }

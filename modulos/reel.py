@@ -64,12 +64,21 @@ def voz(texto, nombre, vel, mp3):
     raise RuntimeError("No se pudo generar la voz")
 
 
-def _python_voz():
-    for c in (os.environ.get("VOZ_PY"), RAIZ / ".voz-env/bin/python", RAIZ.parent / "voz-env/bin/python",
-              RAIZ / ".voz-env/Scripts/python.exe"):
-        if c and Path(c).exists():
+def _python_env(nombre):
+    for c in (RAIZ / f".{nombre}/bin/python", RAIZ.parent / f"{nombre}/bin/python", RAIZ / f".{nombre}/Scripts/python.exe"):
+        if Path(c).exists():
             return str(c)
-    raise RuntimeError("Falta el entorno de voz clonada (ver herramientas/instalar_voz.sh)")
+    raise RuntimeError(f"Falta el entorno {nombre} (ver herramientas/instalar_voz.sh)")
+
+
+def _python_voz():
+    return os.environ.get("VOZ_PY") or _python_env("voz-env")
+
+
+def _filtrar(pcm, filtro):
+    r = subprocess.run([FF, "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", filtro,
+                        "-f", "f32le", "-"], input=pcm.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(r, dtype=np.float32).copy()
 
 
 def acelerar(pal, pcm, tempo):
@@ -98,10 +107,21 @@ def voces_clonadas(g, trabajo):
     else:
         ruta.write_text(nuevo, encoding="utf-8")
         subprocess.run([_python_voz(), "-m", "modulos.voz_clon", str(ruta)], cwd=RAIZ, check=True)
+    audios = [fr["salida"] for fr in frases]
+    if g.get("limpiar_voz"):
+        # quita el ruido de fondo de cada frase con IA y luego deja silencio real en las pausas
+        limpias = [a.replace(".wav", "_limpia.wav") for a in audios]
+        pares = [x for a, b in zip(audios, limpias) if not (hecho and Path(b).exists()) for x in (a, b)]
+        if pares:
+            subprocess.run([_python_env("enh-env"), "-m", "modulos.limpiar_voz", *pares], cwd=RAIZ, check=True)
+        audios = limpias
     res = []
-    for fr in frases:
+    for fr, a in zip(frases, audios):
         pal = json.loads(Path(fr["salida"] + ".json").read_text(encoding="utf-8"))
-        res.append(_recortar(pal, _pcm(fr["salida"])))
+        pcm = _pcm(a)
+        if g.get("limpiar_voz"):
+            pcm = _filtrar(pcm, "highpass=f=80,agate=threshold=0.02:ratio=4:attack=5:release=120")
+        res.append(_recortar(pal, pcm))
     return res
 
 
