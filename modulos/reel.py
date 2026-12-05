@@ -72,6 +72,17 @@ def _python_voz():
     raise RuntimeError("Falta el entorno de voz clonada (ver herramientas/instalar_voz.sh)")
 
 
+def acelerar(pal, pcm, tempo):
+    """Acelera la voz (ffmpeg atempo, conserva el tono) y escala los tiempos de las palabras."""
+    if abs(tempo - 1) < 1e-3:
+        return pal, pcm
+    r = subprocess.run([FF, "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                        "-af", f"atempo={tempo}", "-f", "f32le", "-"], input=pcm.astype(np.float32).tobytes(),
+                       capture_output=True, check=True).stdout
+    pal = [{**p, "t": p["t"] / tempo, "d": p["d"] / tempo} for p in pal]
+    return pal, np.frombuffer(r, dtype=np.float32).copy()
+
+
 def voces_clonadas(g, trabajo):
     """Genera todas las frases de una vez con la voz clonada (el modelo se carga una sola vez)."""
     cfg = g["voz_clon"]
@@ -79,8 +90,14 @@ def voces_clonadas(g, trabajo):
     tareas = {"referencia": str(RAIZ / cfg["referencia"]), "exageracion": cfg.get("exageracion", 0.7),
               "cfg": cfg.get("cfg", 0.35), "temperatura": cfg.get("temperatura", 0.8), "frases": frases}
     ruta = trabajo / "tareas_voz.json"
-    ruta.write_text(json.dumps(tareas, ensure_ascii=False), encoding="utf-8")
-    subprocess.run([_python_voz(), "-m", "modulos.voz_clon", str(ruta)], cwd=RAIZ, check=True)
+    nuevo = json.dumps(tareas, ensure_ascii=False)
+    hecho = ruta.exists() and ruta.read_text(encoding="utf-8") == nuevo and all(
+        Path(fr["salida"] + ".json").exists() for fr in frases)
+    if hecho:
+        print("   (voz ya generada, se reutiliza)")
+    else:
+        ruta.write_text(nuevo, encoding="utf-8")
+        subprocess.run([_python_voz(), "-m", "modulos.voz_clon", str(ruta)], cwd=RAIZ, check=True)
     res = []
     for fr in frases:
         pal = json.loads(Path(fr["salida"] + ".json").read_text(encoding="utf-8"))
@@ -151,7 +168,8 @@ def crear(ruta_guion):
     clon = voces_clonadas(g, trabajo) if g.get("voz_clon") else None
     for i, e in enumerate(g["escenas"]):
         pal, pcm = clon[i] if clon else voz(e["texto"], nombre_voz, vel, trabajo / f"voz_{i:02d}.mp3")
-        cola = COLA_FINAL if i == len(g["escenas"]) - 1 else PAUSA
+        pal, pcm = acelerar(pal, pcm, g.get("tempo", 1.0))
+        cola = COLA_FINAL if i == len(g["escenas"]) - 1 else g.get("pausa", PAUSA)
         dur = round((len(pcm) / SR + cola) * FPS) / FPS
         claves = {norm(w) for w in e.get("resaltar", [])}
         for p in pal:

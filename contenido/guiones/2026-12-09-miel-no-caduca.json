@@ -129,5 +129,7 @@
     "#datoscuriosos",
     "#sabiasque",
     "#comida"
-  ]
+  ],
+  "tempo": 1.2,
+  "pausa": 0.25
 }

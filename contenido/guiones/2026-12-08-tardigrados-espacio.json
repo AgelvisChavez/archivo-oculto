@@ -132,5 +132,7 @@
     "#ciencia",
     "#datoscuriosos",
     "#animales"
-  ]
+  ],
+  "tempo": 1.2,
+  "pausa": 0.25
 }
