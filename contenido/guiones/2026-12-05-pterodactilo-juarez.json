@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-05-pterodactilo-juarez",
+  "formato": "reel",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "titulo": "¿Un pterodáctilo en Ciudad Juárez? Esto dice la ciencia 🦖",
+  "categoria": "ciencia viral",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+14%",
+  "fuentes": [
+    "https://vanguardia.com.mx/noticias/mexico/no-te-dejes-enganar-es-falso-el-video-que-muestra-a-un-pterodactilo-sobrevolando-ciudad-juarez-GN24921645",
+    "https://www.informador.mx/mexico/podria-haber-un-pterodactilo-en-ciudad-juarez-paleontologo-lo-explica-20261115-0062.html",
+    "https://mexe.mx/pterodactilo-ciudad-juarez-video-viral/",
+    "https://www.britannica.com/animal/Quetzalcoatlus",
+    "https://www.livescience.com/24071-pterodactyl-pteranodon-flying-dinosaurs.html"
+  ],
+  "escenas": [
+    {
+      "texto": "Un video de un segundo y medio tiene a medio México creyendo que hay un pterodáctilo volando en Ciudad Juárez.",
+      "resaltar": ["pterodáctilo", "Juárez"],
+      "tipo": "camara",
+      "titulo": "¿Un *pterodáctilo* en Ciudad Juárez?",
+      "figura": "pterosaurio",
+      "sticker": "1,5 *segundos*"
+    },
+    {
+      "texto": "Pero la ciencia tiene tres problemas con eso.",
+      "resaltar": ["tres", "problemas"],
+      "tipo": "titulo",
+      "pre": "La ciencia tiene",
+      "titulo": "*3 problemas*",
+      "sub": "con ese video"
+    },
+    {
+      "texto": "Uno: los pterosaurios se extinguieron hace sesenta y seis millones de años, con el mismo asteroide que cayó en Yucatán.",
+      "resaltar": ["sesenta", "seis", "millones", "asteroide"],
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "La *fecha*",
+      "numero": 66000000,
+      "etiqueta": "años *extintos*",
+      "linea": ["ASTEROIDE · YUCATÁN", "HOY"]
+    },
+    {
+      "texto": "Dos: el pterodáctilo de verdad medía apenas un metro de ala a ala. El gigante era el Quetzalcóatlus: ¡hasta once metros, como una avioneta!",
+      "resaltar": ["un", "metro", "once", "metros"],
+      "tipo": "comparar",
+      "clave": 2,
+      "subtitulo": "El *tamaño*",
+      "items": [
+        {"nombre": "Pterodáctilo", "metros": 1, "figura": "pterosaurio"},
+        {"nombre": "Persona", "metros": 1.7, "figura": "persona"},
+        {"nombre": "*Quetzalcóatlus*", "metros": 11, "figura": "pterosaurio"}
+      ]
+    },
+    {
+      "texto": "Tres: EFE Verifica revisó el video y concluyó que no muestra un pterodáctilo. Y Protección Civil lo llamó entretenimiento digital.",
+      "resaltar": ["no", "muestra", "entretenimiento", "digital"],
+      "tipo": "veredicto",
+      "clave": 3,
+      "subtitulo": "La *prueba*",
+      "filas": [
+        {"fuente": "EFE Verifica", "texto": "«No muestra un *pterodáctilo*»"},
+        {"fuente": "Protección Civil Juárez", "texto": "«Entretenimiento *digital*»"}
+      ],
+      "sello": "FALSO",
+      "tSello": 0.7
+    },
+    {
+      "texto": "Lo más probable: un ave grande, deformada por una cámara nocturna de mala calidad.",
+      "resaltar": ["ave", "grande"],
+      "tipo": "explicacion",
+      "titulo": "Lo más *probable*",
+      "figura": "pterosaurio",
+      "cambioA": "ave",
+      "chips": ["Poca luz", "Cámara nocturna", "Ave grande"]
+    },
+    {
+      "texto": "¿Y tú qué crees que era? Comenta: ave, inteligencia artificial o pterodáctilo.",
+      "resaltar": ["ave", "inteligencia", "artificial", "pterodáctilo"],
+      "tipo": "cta",
+      "titulo": "¿Tú qué *crees*?",
+      "opciones": [
+        {"emoji": "🐦", "texto": "Un *ave*"},
+        {"emoji": "🤖", "texto": "Hecho con *IA*"},
+        {"emoji": "🦖", "texto": "Pterodáctilo *real*"}
+      ],
+      "comentario": "Para mí fue un ave 🐦"
+    }
+  ],
+  "descripcion": "Un video de segundo y medio puso a México a hablar de un pterodáctilo en Ciudad Juárez. Esto dice la ciencia (EFE Verifica, Protección Civil, Smithsonian). 🤖 Animación y voz creadas con IA.",
+  "hashtags": ["#pterodactilo", "#ciudadjuarez", "#ciencia", "#dinosaurios", "#viral", "#datoscuriosos", "#sabiasque", "#mexico"]
+}

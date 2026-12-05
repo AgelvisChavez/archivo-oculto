@@ -1,0 +1,162 @@
+"""Reel estilo editorial (motion graphics 2D con Remotion).
+
+Por cada escena del guion genera la voz (edge-tts) con tiempos por palabra, mide su duración,
+arma el audio completo (voz + música de fondo + whooshes en los cortes) y renderiza el video con
+el proyecto Remotion de la carpeta reel/.
+
+Uso:  python -m modulos.reel contenido/guiones/<id>.json
+"""
+import asyncio, json, os, shutil, ssl, subprocess, sys, time, wave
+from pathlib import Path
+
+import edge_tts
+import edge_tts.communicate as _etc
+import numpy as np
+
+from modulos.motion import norm
+
+if os.environ.get("SSL_CERT_FILE") and Path(os.environ["SSL_CERT_FILE"]).exists():
+    _etc._SSL_CTX = ssl.create_default_context(cafile=os.environ["SSL_CERT_FILE"])
+
+RAIZ = Path(__file__).resolve().parent.parent
+REEL = RAIZ / "reel"
+SR = 44100
+FPS = 30
+PAUSA = 0.22        # silencio entre escenas
+COLA_FINAL = 1.8    # el cierre se queda un poco más en pantalla
+FF = shutil.which("ffmpeg") or "ffmpeg"
+
+
+async def _voz(texto, voz, vel, mp3):
+    com = edge_tts.Communicate(texto, voz, rate=vel, boundary="WordBoundary")
+    pal = []
+    with open(mp3, "wb") as f:
+        async for c in com.stream():
+            if c["type"] == "audio":
+                f.write(c["data"])
+            elif c["type"] == "WordBoundary":
+                pal.append({"t": c["offset"] / 1e7, "d": c["duration"] / 1e7, "w": c["text"]})
+    return pal
+
+
+def voz(texto, nombre, vel, mp3):
+    for i in range(4):
+        try:
+            pal = asyncio.run(_voz(texto, nombre, vel, mp3))
+            pcm = subprocess.run([FF, "-v", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                                 capture_output=True, check=True).stdout
+            pcm = np.frombuffer(pcm, dtype=np.float32).copy()
+            son = np.flatnonzero(np.abs(pcm) > 0.03 * np.abs(pcm).max())
+            ini = max(0, int(son[0]) - int(0.02 * SR)) if len(son) else 0
+            fin = min(len(pcm), int(son[-1]) + int(0.08 * SR)) if len(son) else len(pcm)
+            pal = [{**p, "t": max(0.0, p["t"] - ini / SR)} for p in pal]
+            return pal, pcm[ini:fin]
+        except Exception as e:
+            print("  reintento voz:", e); time.sleep(3)
+    raise RuntimeError("No se pudo generar la voz")
+
+
+# ---------------- música y efectos (sintetizados aquí: sin derechos de nadie) ----------------
+def musica(dur, bpm=104, semilla=1):
+    n = int(dur * SR); t = np.arange(n) / SR
+    beat = 60 / bpm
+    m = np.zeros(n, np.float32)
+    rng = np.random.default_rng(semilla)
+    # bombo suave en cada tiempo
+    kl = int(0.18 * SR); kt = np.arange(kl) / SR
+    kick = np.sin(2 * np.pi * (55 + 90 * np.exp(-kt * 30)) * kt) * np.exp(-kt * 14)
+    # hi-hat corto en contratiempos
+    hl = int(0.04 * SR)
+    hat = rng.standard_normal(hl) * np.exp(-np.arange(hl) / SR * 120)
+    hat = np.diff(hat, prepend=0)
+    k = 0
+    while k * beat < dur:
+        a = int(k * beat * SR)
+        m[a:a + kl] += (kick[: n - a] * 0.55).astype(np.float32)
+        b = int((k + 0.5) * beat * SR)
+        if b < n:
+            m[b:b + hl] += (hat[: n - b] * 0.12).astype(np.float32)
+        k += 1
+    # pad de acordes (Am - F - C - G), cambia cada 4 tiempos
+    acordes = [[220, 261.6, 329.6], [174.6, 220, 261.6], [130.8, 196, 261.6], [196, 246.9, 293.7]]
+    comp = 4 * beat
+    for i in range(int(dur / comp) + 1):
+        a, b = int(i * comp * SR), min(n, int((i + 1) * comp * SR))
+        if a >= n:
+            break
+        tt = t[a:b] - t[a]
+        env = np.minimum(1, tt / 0.3) * np.minimum(1, (comp - tt) / 0.3)
+        s = sum(np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt) for f in acordes[i % 4])
+        m[a:b] += (s * env * 0.035).astype(np.float32)
+    fade = np.minimum(1, np.minimum(t / 0.5, (dur - t) / 1.5))
+    return (m * fade).astype(np.float32)
+
+
+def whoosh(dur=0.32, semilla=2):
+    n = int(dur * SR)
+    r = np.random.default_rng(semilla).standard_normal(n)
+    r = np.convolve(r, np.ones(25) / 25, mode="same")
+    env = np.sin(np.linspace(0, np.pi, n)) ** 3
+    return (r * env * 0.55).astype(np.float32)
+
+
+def guardar_wav(ruta, x):
+    x = np.clip(x, -1, 1)
+    with wave.open(str(ruta), "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
+        f.writeframes((x * 32767).astype(np.int16).tobytes())
+
+
+def crear(ruta_guion):
+    g = json.loads(Path(ruta_guion).read_text(encoding="utf-8"))
+    vid = g["id"]
+    trabajo = RAIZ / "contenido/trabajo" / vid; trabajo.mkdir(parents=True, exist_ok=True)
+    pub = REEL / "public" / vid; pub.mkdir(parents=True, exist_ok=True)
+    nombre_voz, vel = g.get("voz", "es-MX-JorgeNeural"), g.get("velocidad", "+12%")
+
+    print("1/3 Voz")
+    escenas, pcms, t = [], [], 0.0
+    for i, e in enumerate(g["escenas"]):
+        pal, pcm = voz(e["texto"], nombre_voz, vel, trabajo / f"voz_{i:02d}.mp3")
+        cola = COLA_FINAL if i == len(g["escenas"]) - 1 else PAUSA
+        dur = round((len(pcm) / SR + cola) * FPS) / FPS
+        claves = {norm(w) for w in e.get("resaltar", [])}
+        for p in pal:
+            p["clave"] = norm(p["w"]) in claves
+        datos = {k: v for k, v in e.items() if k not in ("texto", "resaltar")}
+        escenas.append({**datos, "inicio": round(t, 4), "dur": dur, "palabras": pal})
+        pcms.append(pcm); t += dur
+    total = round(t, 4)
+    print(f"   {len(escenas)} escenas, {total:.1f} s")
+
+    print("2/3 Audio")
+    n = int((total + 0.2) * SR)
+    pista = np.zeros(n, np.float32)
+    for i, e in enumerate(escenas):
+        a = int(e["inicio"] * SR)
+        pista[a:a + len(pcms[i])] += pcms[i][: n - a] * 0.95
+        if i:
+            w = whoosh(semilla=i); b = max(0, a - len(w) // 2)
+            pista[b:b + len(w)] += w[: n - b] * 0.5
+    pista += musica(n / SR)[:n] * 0.6
+    pista /= max(1.0, float(np.abs(pista).max()) / 0.95)
+    guardar_wav(pub / "audio.wav", pista)
+
+    props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"),
+             "audio": f"{vid}/audio.wav", "total": total, "escenas": escenas}
+    ruta_props = trabajo / "props.json"
+    ruta_props.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    print("3/3 Render (Remotion)")
+    salida = RAIZ / "contenido/videos" / f"{vid}.mp4"; salida.parent.mkdir(parents=True, exist_ok=True)
+    npx = "npx.cmd" if os.name == "nt" else "npx"
+    r = subprocess.run([npx, "remotion", "render", "Reel", str(salida), f"--props={ruta_props}",
+                        "--codec=h264", "--crf=18", "--audio-bitrate=192k", "--log=error"], cwd=REEL)
+    if r.returncode != 0:
+        raise RuntimeError("Falló el render de Remotion")
+    print("Listo:", salida)
+    return salida
+
+
+if __name__ == "__main__":
+    crear(sys.argv[1])
