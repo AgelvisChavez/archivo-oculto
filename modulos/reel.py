@@ -39,21 +39,53 @@ async def _voz(texto, voz, vel, mp3):
     return pal
 
 
+def _pcm(ruta):
+    pcm = subprocess.run([FF, "-v", "error", "-i", str(ruta), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(pcm, dtype=np.float32).copy()
+
+
+def _recortar(pal, pcm):
+    """Quita el silencio del principio y del final y corrige los tiempos de las palabras."""
+    son = np.flatnonzero(np.abs(pcm) > 0.03 * np.abs(pcm).max())
+    ini = max(0, int(son[0]) - int(0.02 * SR)) if len(son) else 0
+    fin = min(len(pcm), int(son[-1]) + int(0.08 * SR)) if len(son) else len(pcm)
+    pal = [{**p, "t": max(0.0, p["t"] - ini / SR)} for p in pal]
+    return pal, pcm[ini:fin]
+
+
 def voz(texto, nombre, vel, mp3):
     for i in range(4):
         try:
             pal = asyncio.run(_voz(texto, nombre, vel, mp3))
-            pcm = subprocess.run([FF, "-v", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
-                                 capture_output=True, check=True).stdout
-            pcm = np.frombuffer(pcm, dtype=np.float32).copy()
-            son = np.flatnonzero(np.abs(pcm) > 0.03 * np.abs(pcm).max())
-            ini = max(0, int(son[0]) - int(0.02 * SR)) if len(son) else 0
-            fin = min(len(pcm), int(son[-1]) + int(0.08 * SR)) if len(son) else len(pcm)
-            pal = [{**p, "t": max(0.0, p["t"] - ini / SR)} for p in pal]
-            return pal, pcm[ini:fin]
+            return _recortar(pal, _pcm(mp3))
         except Exception as e:
             print("  reintento voz:", e); time.sleep(3)
     raise RuntimeError("No se pudo generar la voz")
+
+
+def _python_voz():
+    for c in (os.environ.get("VOZ_PY"), RAIZ / ".voz-env/bin/python", RAIZ.parent / "voz-env/bin/python",
+              RAIZ / ".voz-env/Scripts/python.exe"):
+        if c and Path(c).exists():
+            return str(c)
+    raise RuntimeError("Falta el entorno de voz clonada (ver herramientas/instalar_voz.sh)")
+
+
+def voces_clonadas(g, trabajo):
+    """Genera todas las frases de una vez con la voz clonada (el modelo se carga una sola vez)."""
+    cfg = g["voz_clon"]
+    frases = [{"texto": e["texto"], "salida": str(trabajo / f"voz_{i:02d}.wav")} for i, e in enumerate(g["escenas"])]
+    tareas = {"referencia": str(RAIZ / cfg["referencia"]), "exageracion": cfg.get("exageracion", 0.7),
+              "cfg": cfg.get("cfg", 0.35), "temperatura": cfg.get("temperatura", 0.8), "frases": frases}
+    ruta = trabajo / "tareas_voz.json"
+    ruta.write_text(json.dumps(tareas, ensure_ascii=False), encoding="utf-8")
+    subprocess.run([_python_voz(), "-m", "modulos.voz_clon", str(ruta)], cwd=RAIZ, check=True)
+    res = []
+    for fr in frases:
+        pal = json.loads(Path(fr["salida"] + ".json").read_text(encoding="utf-8"))
+        res.append(_recortar(pal, _pcm(fr["salida"])))
+    return res
 
 
 # ---------------- música y efectos (sintetizados aquí: sin derechos de nadie) ----------------
@@ -116,8 +148,9 @@ def crear(ruta_guion):
 
     print("1/3 Voz")
     escenas, pcms, t = [], [], 0.0
+    clon = voces_clonadas(g, trabajo) if g.get("voz_clon") else None
     for i, e in enumerate(g["escenas"]):
-        pal, pcm = voz(e["texto"], nombre_voz, vel, trabajo / f"voz_{i:02d}.mp3")
+        pal, pcm = clon[i] if clon else voz(e["texto"], nombre_voz, vel, trabajo / f"voz_{i:02d}.mp3")
         cola = COLA_FINAL if i == len(g["escenas"]) - 1 else PAUSA
         dur = round((len(pcm) / SR + cola) * FPS) / FPS
         claves = {norm(w) for w in e.get("resaltar", [])}

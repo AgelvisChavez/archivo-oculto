@@ -3,3 +3,4 @@ contenido/trabajo/
 contenido/videos/
 __pycache__/
 *.pyc
+.voz-env/

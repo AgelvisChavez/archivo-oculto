@@ -16,7 +16,7 @@
   ],
   "escenas": [
     {
-      "texto": "Tu cerebro se lava al dormir. Y no es una forma de hablar.",
+      "texto": "Oye, ¿sabes qué? ¡Tu cerebro se lava mientras duermes! Y no, no es broma.",
       "resaltar": [
         "lava",
         "dormir"
@@ -27,7 +27,7 @@
       "sticker": "No es *metáfora*"
     },
     {
-      "texto": "En 2013 lo vieron en ratones: al dormir, el espacio entre sus neuronas creció un sesenta por ciento.",
+      "texto": "En 2013 vieron algo rarísimo en ratones dormidos: ¡el espacio entre sus neuronas crecía un sesenta por ciento!",
       "resaltar": [
         "sesenta",
         "por",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "texto": "Por ese espacio corre líquido y arrastra la basura del día, como la beta amiloide, ligada al alzhéimer.",
+      "texto": "¿Y para qué? Para que entre líquido y se lleve toda la basura del día, como la beta amiloide, la proteína ligada al alzhéimer.",
       "resaltar": [
         "basura",
         "alzhéimer"
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "texto": "En 2019 lo filmaron en personas: en el sueño profundo, una ola de líquido entra al cerebro cada veinte segundos.",
+      "texto": "Pero lo mejor: en 2019 lo filmaron en personas. ¡En el sueño profundo, una ola de líquido entra al cerebro cada veinte segundos!",
       "resaltar": [
         "ola",
         "veinte",
@@ -76,11 +76,10 @@
       ]
     },
     {
-      "texto": "Y lo nuevo: en el MIT, un ruido rosa de cincuenta milisegundos, al ritmo del sueño profundo, hizo esas olas más fuertes.",
+      "texto": "Y ahora lo más loco: en el MIT pusieron un ruidito de cincuenta milisegundos, justo al ritmo del sueño profundo... ¡y las olas se hicieron más fuertes!",
       "resaltar": [
         "cincuenta",
         "milisegundos",
-        "más",
         "fuertes"
       ],
       "tipo": "onda",
@@ -88,7 +87,7 @@
       "subtitulo": "Un *sonido* · 2026"
     },
     {
-      "texto": "Pero ojo: lo probaron en solo catorce personas. Y dejar ruido rosa toda la noche no es lo mismo.",
+      "texto": "Eso sí, ojo: solo lo probaron en catorce personas. Así que no, dejar ruido rosa toda la noche no es lo mismo.",
       "resaltar": [
         "catorce",
         "personas",
@@ -113,7 +112,7 @@
       "tSello": 0.68
     },
     {
-      "texto": "Así que desvelarte le quita tiempo de limpieza a tu cerebro. ¿Tú cuántas horas duermes?",
+      "texto": "O sea, cada vez que te desvelas, le quitas tiempo de lavado a tu cerebro. ¿Tú cuántas horas duermes? Te leo.",
       "resaltar": [
         "cuántas",
         "horas"
@@ -146,5 +145,10 @@
     "#sabiasque",
     "#neurociencia",
     "#dormir"
-  ]
+  ],
+  "voz_clon": {
+    "referencia": "voces/prueba-temporal.wav",
+    "exageracion": 0.7,
+    "cfg": 0.35
+  }
 }
