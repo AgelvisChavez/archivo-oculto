@@ -97,6 +97,18 @@
     "2026-12-09-miel-no-caduca": {
       "estado": "aprobado",
       "enviado": "2026-12-05T12:40:44.323354-06:00"
+    },
+    "2026-12-10-arboles-estrellas": {
+      "estado": "aprobado",
+      "enviado": "2026-12-05T13:10:17.180888-06:00"
+    },
+    "2026-12-11-flamencos-rosados": {
+      "estado": "aprobado",
+      "enviado": "2026-12-05T13:10:21.945701-06:00"
+    },
+    "2026-12-12-gorilas-escalera": {
+      "estado": "aprobado",
+      "enviado": "2026-12-05T13:10:27.777693-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -166,7 +178,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-05T12:40:45-06:00",
+    "hora": "2026-12-05T13:10:28-06:00",
     "actualizaciones": 0,
     "botones": []
   }
