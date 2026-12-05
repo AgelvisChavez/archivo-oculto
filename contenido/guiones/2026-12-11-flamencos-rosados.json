@@ -7,7 +7,7 @@
   "velocidad": "+0%",
   "solo_voz": true,
   "voz_clon": {
-    "referencia": "voces/mi-voz-limpia.wav",
+    "referencia": "voces/mi-voz-2-limpia.wav",
     "exageracion": 0.8,
     "cfg": 0.3
   },
@@ -128,6 +128,7 @@
     "#datoscuriosos",
     "#sabiasque"
   ],
-  "tempo": 1.2,
-  "pausa": 0.25
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true
 }
