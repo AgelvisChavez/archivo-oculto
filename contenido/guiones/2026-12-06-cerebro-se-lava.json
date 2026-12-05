@@ -147,7 +147,7 @@
     "#dormir"
   ],
   "voz_clon": {
-    "referencia": "voces/prueba-temporal.wav",
+    "referencia": "voces/mi-voz.wav",
     "exageracion": 0.7,
     "cfg": 0.35
   }

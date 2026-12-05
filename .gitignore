@@ -4,3 +4,5 @@ contenido/videos/
 __pycache__/
 *.pyc
 .voz-env/
+voces/*.wav
+voces/*.m4a
