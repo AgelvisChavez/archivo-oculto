@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-11-flamencos-rosados",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "titulo": "Los flamencos nacen grises 🦩",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    "https://www.nationalgeographic.com/animals/birds/facts/flamingos",
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink",
+    "https://www.audubon.org/news/why-are-flamingos-pink"
+  ],
+  "escenas": [
+    {
+      "texto": "¡Los flamencos no nacen rosados! Nacen grises.",
+      "resaltar": [
+        "no",
+        "nacen",
+        "grises"
+      ],
+      "tipo": "icono",
+      "icono": "🦩",
+      "titulo": "Los flamencos *no nacen* rosados",
+      "sticker": "Nacen *grises*"
+    },
+    {
+      "texto": "Sus crías salen grises o blanquitas, y así se quedan un buen tiempo.",
+      "resaltar": [
+        "grises",
+        "blanquitas"
+      ],
+      "tipo": "titulo",
+      "pre": "Al nacer son…",
+      "titulo": "*grises*",
+      "sub": "o blanquitos"
+    },
+    {
+      "texto": "¿Entonces de dónde sale el rosa? De lo que comen: algas y camaroncitos llenos de carotenoides.",
+      "resaltar": [
+        "comen",
+        "carotenoides"
+      ],
+      "tipo": "icono",
+      "icono": "🦐",
+      "titulo": "Es lo que *comen*",
+      "chips": [
+        "Algas",
+        "Camarones",
+        "Carotenoides"
+      ]
+    },
+    {
+      "texto": "Son pigmentos parecidos a los que hacen naranja a la zanahoria. Su cuerpo los convierte en color para sus plumas.",
+      "resaltar": [
+        "zanahoria",
+        "plumas"
+      ],
+      "tipo": "icono",
+      "icono": "🥕",
+      "titulo": "Como la *zanahoria*",
+      "chips": [
+        "Pigmento",
+        "Plumas rosadas"
+      ]
+    },
+    {
+      "texto": "Y si dejan de comerlos, sus plumas nuevas salen pálidas. Por eso en los zoológicos les agregan esos pigmentos a la comida.",
+      "resaltar": [
+        "pálidas",
+        "zoológicos"
+      ],
+      "tipo": "veredicto",
+      "titulo": "Eres lo que *comes*",
+      "cabecera": "COMPROBADO",
+      "filas": [
+        {
+          "fuente": "Sin carotenoides",
+          "texto": "Plumas *pálidas*",
+          "icono": "!"
+        },
+        {
+          "fuente": "En los zoológicos",
+          "texto": "Les dan *pigmentos*",
+          "icono": "✓"
+        }
+      ],
+      "sello": "REAL",
+      "tSello": 0.7
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿De qué color *serías*?",
+      "opciones": [
+        {
+          "emoji": "🍕",
+          "texto": "*Naranja* pizza"
+        },
+        {
+          "emoji": "🥑",
+          "texto": "*Verde* aguacate"
+        },
+        {
+          "emoji": "🍫",
+          "texto": "*Café* chocolate"
+        }
+      ],
+      "comentario": "Yo sería color taco 🌮",
+      "texto": "O sea, eres lo que comes. Literal. ¿Tú de qué color serías? Te leo.",
+      "resaltar": [
+        "qué",
+        "color"
+      ]
+    }
+  ],
+  "descripcion": "Los flamencos nacen grises: el rosa viene de los carotenoides de las algas y camarones que comen. Fuentes: National Geographic, Smithsonian's National Zoo. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#flamencos",
+    "#animales",
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque"
+  ]
+}

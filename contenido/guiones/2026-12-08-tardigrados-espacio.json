@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-08-tardigrados-espacio",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "titulo": "El animal que sobrevivió al espacio 🚀",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    "https://doi.org/10.1016/j.cub.2008.06.048",
+    "https://www.nature.com/articles/news.2008.1087",
+    "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+  ],
+  "escenas": [
+    {
+      "texto": "¡Hay un animal que sobrevivió al espacio sin traje! Y mide menos de un milímetro.",
+      "resaltar": [
+        "sobrevivió",
+        "espacio"
+      ],
+      "tipo": "icono",
+      "icono": "🚀",
+      "titulo": "Sobrevivió al *espacio*",
+      "sticker": "Sin *traje*"
+    },
+    {
+      "texto": "Se llama tardígrado, o también oso de agua. Es más chiquito que un grano de sal.",
+      "resaltar": [
+        "tardígrado",
+        "oso",
+        "de",
+        "agua"
+      ],
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "El *oso de agua*",
+      "numero": 1,
+      "prefijo": "<",
+      "sufijo": " mm",
+      "etiqueta": "mide el *tardígrado*"
+    },
+    {
+      "texto": "En 2007 los mandaron al espacio, afuera de la nave, durante diez días.",
+      "resaltar": [
+        "diez",
+        "días"
+      ],
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "La *misión* · 2007",
+      "numero": 10,
+      "etiqueta": "días en el *espacio abierto*",
+      "linea": [
+        "DESPEGUE",
+        "REGRESO"
+      ]
+    },
+    {
+      "texto": "Sin aire, con frío extremo y radiación del Sol… y aun así, varios sobrevivieron y hasta tuvieron crías.",
+      "resaltar": [
+        "sobrevivieron",
+        "crías"
+      ],
+      "tipo": "veredicto",
+      "clave": 3,
+      "subtitulo": "El *resultado*",
+      "cabecera": "LO QUE PASÓ",
+      "filas": [
+        {
+          "fuente": "Vacío del espacio",
+          "texto": "*Sobrevivieron*",
+          "icono": "✓"
+        },
+        {
+          "fuente": "Radiación del Sol",
+          "texto": "Algunos *resistieron*",
+          "icono": "✓"
+        }
+      ],
+      "sello": "VIVOS",
+      "tSello": 0.7
+    },
+    {
+      "texto": "¿El truco? Se secan, se hacen bolita y casi apagan su cuerpo, hasta que vuelve el agua.",
+      "resaltar": [
+        "bolita",
+        "apagan"
+      ],
+      "tipo": "icono",
+      "icono": "💧",
+      "titulo": "Se hacen *bolita*",
+      "chips": [
+        "Sin agua",
+        "Casi apagados"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Lo *conocías*?",
+      "opciones": [
+        {
+          "emoji": "🙋",
+          "texto": "Ya lo *sabía*"
+        },
+        {
+          "emoji": "🤯",
+          "texto": "Me *voló la cabeza*"
+        },
+        {
+          "emoji": "🔬",
+          "texto": "Quiero *verlo*"
+        }
+      ],
+      "comentario": "No sabía que existía 🤯",
+      "texto": "Un animalito así de chiquito aguanta más que nosotros. ¿Tú lo conocías? Te leo.",
+      "resaltar": [
+        "conocías"
+      ]
+    }
+  ],
+  "descripcion": "Los tardígrados (osos de agua) sobrevivieron 10 días expuestos al espacio en 2007. Fuente: Current Biology, ESA. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#tardigrado",
+    "#espacio",
+    "#ciencia",
+    "#datoscuriosos",
+    "#animales"
+  ]
+}

@@ -329,3 +329,71 @@ export const EscenaLavadora: React.FC<EP> = ({ e }) => {
     </AbsoluteFill>
   );
 };
+
+// Escena genérica: un ícono (emoji) grande flotando con ondas de color, título, sticker y chips
+export const EscenaIcono: React.FC<EP> = ({ e }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  const golpe = interpolate(f, [0, 0.35 * fps], [e.inicio === 0 ? 1.08 : 0.6, 1], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
+  const chips: string[] = e.chips ?? [];
+  return (
+    <AbsoluteFill>
+      <Papel />
+      <div style={{ position: "absolute", top: 150, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: e.tamTitulo ?? 92, lineHeight: 1.04, letterSpacing: "-0.035em", color: C.tinta }}>
+        <Acentos texto={e.titulo} />
+      </div>
+      <div style={{ position: "absolute", top: 820, left: 540, width: 0, height: 0 }}>
+        {[0, 1, 2].map((k) => {
+          const fase = ((t * 0.6 + k / 3) % 1);
+          return (
+            <div
+              key={k}
+              style={{
+                position: "absolute",
+                left: -260,
+                top: -260,
+                width: 520,
+                height: 520,
+                borderRadius: 260,
+                border: `6px solid ${C.rojo}`,
+                opacity: (1 - fase) * 0.5,
+                scale: 0.6 + fase * 0.8,
+              }}
+            />
+          );
+        })}
+        <div style={{ position: "absolute", left: -230, top: -230, width: 460, height: 460, borderRadius: 230, background: "#fff", boxShadow: "0 30px 70px rgba(0,0,0,0.15)", scale: golpe }} />
+        <div
+          style={{
+            position: "absolute",
+            left: -200,
+            top: -215 + Math.sin(t * 2.2) * 14,
+            width: 400,
+            textAlign: "center",
+            fontSize: 300,
+            lineHeight: 1.2,
+            rotate: `${Math.sin(t * 1.7) * 6}deg`,
+            scale: golpe,
+          }}
+        >
+          {e.icono}
+        </div>
+      </div>
+      {e.sticker ? <Sticker texto={e.sticker} desde={Math.min(1.2, e.dur * 0.35)} x={e.stickerX ?? 600} y={1110} giro={-5} rojo /> : null}
+      {chips.length ? (
+        <div style={{ position: "absolute", top: 1150, left: 0, right: 0, display: "flex", gap: 18, justifyContent: "center", flexWrap: "wrap", padding: "0 80px" }}>
+          {chips.map((c, i) => {
+            const a = interpolate(f, [(0.6 + i * 0.5) * fps, (0.95 + i * 0.5) * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
+            const ultimo = i === chips.length - 1;
+            return (
+              <div key={i} style={{ scale: a, background: ultimo ? C.rojo : "#fff", border: `3px solid ${ultimo ? C.rojo : C.tinta}`, color: ultimo ? "#fff" : C.tinta, fontFamily: SANS, fontWeight: 800, fontSize: 38, padding: "12px 26px", borderRadius: 40 }}>
+                {c}
+              </div>
+            );
+          })}
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};

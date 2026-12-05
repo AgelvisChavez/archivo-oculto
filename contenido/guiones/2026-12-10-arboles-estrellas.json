@@ -1,0 +1,131 @@
+{
+  "id": "2026-12-10-arboles-estrellas",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "titulo": "Hay más árboles que estrellas 🌳✨",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    "https://www.nature.com/articles/nature14967",
+    "https://news.yale.edu/2015/09/02/seeing-forest-and-trees-all-3-trillion-them",
+    "https://science.nasa.gov/resource/how-many-stars-are-in-the-milky-way/"
+  ],
+  "escenas": [
+    {
+      "texto": "¡En la Tierra hay más árboles que estrellas en nuestra galaxia! Y no por poquito.",
+      "resaltar": [
+        "árboles",
+        "estrellas"
+      ],
+      "tipo": "icono",
+      "icono": "🌳",
+      "titulo": "Más *árboles* que estrellas",
+      "sticker": "Y no por *poco*"
+    },
+    {
+      "texto": "En 2015, un estudio en la revista Nature los contó: hay unos tres billones de árboles.",
+      "resaltar": [
+        "tres",
+        "billones"
+      ],
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "Los *árboles*",
+      "numero": 3,
+      "sufijo": " billones",
+      "etiqueta": "de *árboles* en la Tierra"
+    },
+    {
+      "texto": "Y la Vía Láctea tiene, como mucho, unos cuatrocientos mil millones de estrellas.",
+      "resaltar": [
+        "cuatrocientos",
+        "mil",
+        "millones"
+      ],
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "Las *estrellas*",
+      "numero": 400,
+      "sufijo": " mil mill.",
+      "tamNumero": 130,
+      "etiqueta": "de estrellas, *como mucho*"
+    },
+    {
+      "texto": "O sea: por cada estrella de nuestra galaxia, hay por lo menos siete árboles.",
+      "resaltar": [
+        "siete",
+        "árboles"
+      ],
+      "tipo": "titulo",
+      "pre": "Por cada estrella…",
+      "titulo": "*7 árboles*",
+      "sub": "como mínimo"
+    },
+    {
+      "texto": "Pero ojo: cada año se pierden unos quince mil millones. Y desde que empezó la agricultura, perdimos casi la mitad.",
+      "resaltar": [
+        "quince",
+        "mil",
+        "millones",
+        "mitad"
+      ],
+      "tipo": "veredicto",
+      "titulo": "Pero *ojo*",
+      "cabecera": "LO QUE ESTAMOS PERDIENDO",
+      "filas": [
+        {
+          "fuente": "Cada año",
+          "texto": "*15 mil millones* menos",
+          "icono": "!"
+        },
+        {
+          "fuente": "Desde la agricultura",
+          "texto": "Casi la *mitad*",
+          "icono": "✕"
+        }
+      ],
+      "sello": "OJO",
+      "tSello": 0.7
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Cuántos has *plantado*?",
+      "opciones": [
+        {
+          "emoji": "🌱",
+          "texto": "*Ninguno*"
+        },
+        {
+          "emoji": "🌳",
+          "texto": "De *1 a 5*"
+        },
+        {
+          "emoji": "🌲",
+          "texto": "*Más* de 5"
+        }
+      ],
+      "comentario": "Ninguno… pero este año sí 🌱",
+      "texto": "¿Y tú, cuántos árboles has plantado en tu vida? Te leo.",
+      "resaltar": [
+        "cuántos",
+        "árboles"
+      ]
+    }
+  ],
+  "descripcion": "Hay unos 3 billones de árboles en la Tierra y como mucho 400 mil millones de estrellas en la Vía Láctea. Fuentes: Nature (2015), NASA. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#arboles",
+    "#estrellas",
+    "#ciencia",
+    "#datoscuriosos",
+    "#naturaleza"
+  ]
+}

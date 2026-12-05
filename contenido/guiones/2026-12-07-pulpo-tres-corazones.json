@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-07-pulpo-tres-corazones",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "titulo": "El pulpo tiene 3 corazones 🐙💙",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    "https://ocean.si.edu/ocean-life/invertebrates/octopus",
+    "https://www.livescience.com/why-octopus-have-three-hearts.html",
+    "https://www.nationalgeographic.com/animals/invertebrates/facts/octopus"
+  ],
+  "escenas": [
+    {
+      "texto": "¡El pulpo tiene tres corazones! Sí, tres. Y encima, su sangre es azul.",
+      "resaltar": [
+        "tres",
+        "corazones",
+        "azul"
+      ],
+      "tipo": "icono",
+      "icono": "🐙",
+      "titulo": "El pulpo tiene *3 corazones*",
+      "sticker": "Sangre *azul*"
+    },
+    {
+      "texto": "Dos de esos corazones solo bombean sangre a las branquias, para que agarre oxígeno.",
+      "resaltar": [
+        "branquias",
+        "oxígeno"
+      ],
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "Para *respirar*",
+      "numero": 2,
+      "etiqueta": "corazones para las *branquias*"
+    },
+    {
+      "texto": "Y el tercero la manda a todo el cuerpo. ¿Y lo azul? Su sangre usa cobre en vez de hierro. Por eso no es roja.",
+      "resaltar": [
+        "cobre",
+        "hierro"
+      ],
+      "tipo": "icono",
+      "icono": "💙",
+      "titulo": "Sangre con *cobre*",
+      "chips": [
+        "Sin hierro",
+        "Cobre"
+      ]
+    },
+    {
+      "texto": "Pero lo más loco: cuando el pulpo nada, su corazón principal deja de latir.",
+      "resaltar": [
+        "deja",
+        "de",
+        "latir"
+      ],
+      "tipo": "titulo",
+      "pre": "Cuando nada…",
+      "titulo": "su corazón *se detiene*",
+      "sub": "el principal"
+    },
+    {
+      "texto": "Por eso casi siempre prefiere arrastrarse en vez de nadar. Nadar lo deja agotado.",
+      "resaltar": [
+        "arrastrarse",
+        "agotado"
+      ],
+      "tipo": "icono",
+      "icono": "🪸",
+      "titulo": "Prefiere *arrastrarse*",
+      "chips": [
+        "Nadar lo agota"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Qué animal es más *raro*?",
+      "opciones": [
+        {
+          "emoji": "🐙",
+          "texto": "El *pulpo*"
+        },
+        {
+          "emoji": "🦒",
+          "texto": "La *jirafa*"
+        },
+        {
+          "emoji": "🐌",
+          "texto": "El *caracol*"
+        }
+      ],
+      "comentario": "El pulpo, sin duda 🐙",
+      "texto": "Tres corazones y sangre azul… ¿Qué animal te parece más raro? Te leo.",
+      "resaltar": [
+        "más",
+        "raro"
+      ]
+    }
+  ],
+  "descripcion": "El pulpo tiene tres corazones, sangre azul por el cobre, y su corazón principal se detiene cuando nada. Fuente: Smithsonian Ocean. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#pulpo",
+    "#animales",
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque"
+  ]
+}

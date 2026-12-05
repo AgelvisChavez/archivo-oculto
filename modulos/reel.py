@@ -168,10 +168,11 @@ def crear(ruta_guion):
     for i, e in enumerate(escenas):
         a = int(e["inicio"] * SR)
         pista[a:a + len(pcms[i])] += pcms[i][: n - a] * 0.95
-        if i:
+        if i and not g.get("solo_voz"):
             w = whoosh(semilla=i); b = max(0, a - len(w) // 2)
             pista[b:b + len(w)] += w[: n - b] * 0.5
-    pista += musica(n / SR)[:n] * 0.6
+    if not g.get("solo_voz"):
+        pista += musica(n / SR)[:n] * 0.6
     pista /= max(1.0, float(np.abs(pista).max()) / 0.95)
     guardar_wav(pub / "audio.wav", pista)
 

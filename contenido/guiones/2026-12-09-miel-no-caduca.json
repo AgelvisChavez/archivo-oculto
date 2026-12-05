@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-09-miel-no-caduca",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "titulo": "La miel no caduca 🍯",
+  "categoria": "ciencia y datos curiosos",
+  "fuentes": [
+    "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/",
+    "https://www.cdc.gov/botulism/about/index.html"
+  ],
+  "escenas": [
+    {
+      "texto": "¡La miel casi no se echa a perder! Y hay pruebas de miles de años.",
+      "resaltar": [
+        "miel",
+        "miles"
+      ],
+      "tipo": "icono",
+      "icono": "🍯",
+      "titulo": "La miel *no caduca*",
+      "sticker": "Miles de *años*"
+    },
+    {
+      "texto": "Arqueólogos han encontrado miel en tumbas del antiguo Egipto… y seguía conservada.",
+      "resaltar": [
+        "Egipto",
+        "conservada"
+      ],
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "Las *tumbas*",
+      "numero": 3000,
+      "prefijo": "~",
+      "etiqueta": "años en una *tumba egipcia*"
+    },
+    {
+      "texto": "¿El secreto? Tiene muy poquita agua, alrededor de un diecisiete por ciento. Así las bacterias no pueden vivir.",
+      "resaltar": [
+        "diecisiete",
+        "por",
+        "ciento",
+        "bacterias"
+      ],
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "Poca *agua*",
+      "numero": 17,
+      "sufijo": "%",
+      "etiqueta": "de agua, *nada más*"
+    },
+    {
+      "texto": "Además es ácida, y las abejas le ponen una enzima que produce agua oxigenada. Un escudo natural.",
+      "resaltar": [
+        "ácida",
+        "agua",
+        "oxigenada"
+      ],
+      "tipo": "icono",
+      "icono": "🐝",
+      "titulo": "Las abejas le ponen *escudo*",
+      "chips": [
+        "Ácida",
+        "Agua oxigenada"
+      ]
+    },
+    {
+      "texto": "Eso sí, ojo: si le entra agua, se puede fermentar. Y nunca se le da a bebés de menos de un año.",
+      "resaltar": [
+        "fermentar",
+        "nunca",
+        "bebés"
+      ],
+      "tipo": "veredicto",
+      "titulo": "Pero *ojo*",
+      "cabecera": "CUIDADO",
+      "filas": [
+        {
+          "fuente": "Si le entra humedad",
+          "texto": "Se puede *fermentar*",
+          "icono": "!"
+        },
+        {
+          "fuente": "Bebés menores de 1 año",
+          "texto": "*Nunca* miel",
+          "icono": "✕"
+        }
+      ],
+      "sello": "OJO",
+      "tSello": 0.7
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Tienes miel en *casa*?",
+      "opciones": [
+        {
+          "emoji": "🍯",
+          "texto": "Sí, *nueva*"
+        },
+        {
+          "emoji": "🏺",
+          "texto": "Sí, *de años*"
+        },
+        {
+          "emoji": "🙅",
+          "texto": "*No* tengo"
+        }
+      ],
+      "comentario": "La mía tiene como 3 años 😅",
+      "texto": "¿Tú tienes miel en tu casa? ¿Cuánto tiempo lleva ahí? Te leo.",
+      "resaltar": [
+        "miel",
+        "tiempo"
+      ]
+    }
+  ],
+  "descripcion": "La miel puede durar miles de años: poca agua, acidez y una enzima de las abejas. Ojo: nunca a bebés menores de 1 año. Fuentes: Smithsonian, CDC. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#miel",
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#comida"
+  ]
+}
