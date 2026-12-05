@@ -65,10 +65,15 @@
       "fb_link": "https://www.facebook.com/reel/1675513797433565"
     },
     "2026-12-05-milagro-de-los-andes": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:30.578330-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "17965127499271387",
+      "link": "https://www.instagram.com/reel/DgkWseGzfgf/",
+      "publicado": "2026-12-05T07:11:09.985941-06:00",
+      "fb_id": "1252566497521503",
+      "fb_link": "https://www.facebook.com/reel/1252566497521503"
     },
     "2026-12-06-explosion-de-halifax": {
       "estado": "aprobado",
@@ -124,11 +129,19 @@
       "hora": "2026-12-04T07:11:09-06:00",
       "media_id": "18075893936784283",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-05",
+      "turno": "07:00",
+      "video": "2026-12-05-milagro-de-los-andes",
+      "hora": "2026-12-05T07:11:09-06:00",
+      "media_id": "17965127499271387",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-05T06:40:09-06:00",
+    "hora": "2026-12-05T07:10:08-06:00",
     "actualizaciones": 0,
     "botones": []
   }
