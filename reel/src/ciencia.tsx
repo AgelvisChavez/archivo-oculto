@@ -440,3 +440,58 @@ export const EscenaFoto: React.FC<EP> = ({ e }) => {
     </AbsoluteFill>
   );
 };
+
+// Decisión del espectador: dos opciones grandes, una "se elige" con un toque y queda marcada
+export const EscenaEleccion: React.FC<EP> = ({ e }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const opciones: { emoji: string; texto: string }[] = e.opciones ?? [];
+  const tElegir = (e.tElegir ?? 0.65) * e.dur;
+  const marca = interpolate(f, [tElegir * fps, (tElegir + 0.3) * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
+  const reloj = Math.max(0, Math.ceil(tElegir - f / fps));
+  return (
+    <AbsoluteFill>
+      <Papel />
+      <div style={{ position: "absolute", top: 190, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 88, lineHeight: 1.04, letterSpacing: "-0.035em", color: C.tinta }}>
+        <Acentos texto={e.titulo} />
+      </div>
+      <div style={{ position: "absolute", top: 430, width: "100%", textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 34, color: marca > 0 ? C.rojo : C.gris }}>
+        {marca > 0 ? "✓ ELEGISTE" : `ELIGE · ${reloj}s`}
+      </div>
+      <div style={{ position: "absolute", top: 510, left: 110, right: 110, display: "flex", flexDirection: "column", gap: 40 }}>
+        {opciones.map((o, i) => {
+          const a = interpolate(f, [(0.2 + i * 0.3) * fps, (0.55 + i * 0.3) * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
+          const elegida = i === (e.elegida ?? 0);
+          const activa = elegida ? marca : 0;
+          const apagada = !elegida ? marca : 0;
+          return (
+            <div
+              key={i}
+              style={{
+                opacity: a * (1 - apagada * 0.6),
+                translate: `${(1 - a) * (i % 2 ? 80 : -80)}px 0px`,
+                scale: 1 + activa * 0.05,
+                display: "flex",
+                alignItems: "center",
+                gap: 30,
+                background: activa > 0.5 ? C.rojo : "#fff",
+                color: activa > 0.5 ? "#fff" : C.tinta,
+                borderRadius: 30,
+                padding: "42px 44px",
+                border: `4px solid ${activa > 0.5 ? C.rojo : C.tinta}`,
+                boxShadow: "0 20px 50px rgba(0,0,0,0.15)",
+                position: "relative",
+              }}
+            >
+              <div style={{ fontFamily: MONO, fontWeight: 800, fontSize: 40, opacity: 0.6 }}>{String.fromCharCode(65 + i)}</div>
+              <div style={{ fontSize: 84 }}>{o.emoji}</div>
+              <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 56, letterSpacing: "-0.02em" }}>
+                <Acentos texto={o.texto} colorAcento={activa > 0.5 ? "#fff" : C.rojo} />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};

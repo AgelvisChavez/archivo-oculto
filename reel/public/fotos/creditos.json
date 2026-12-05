@@ -43,5 +43,20 @@
   "credito": "Foto: Romain Boisseau · CC-BY-SA · iNaturalist",
   "fuente": "https://www.inaturalist.org/observations/333743125",
   "licencia": "cc-by-sa"
+ },
+ "marte-jezero.jpg": {
+  "credito": "Foto: NASA/JPL-Caltech/ASU/MSSS · Perseverance",
+  "fuente": "https://images.nasa.gov/details/PIA24921",
+  "licencia": "dominio público (NASA)"
+ },
+ "marte-hielo.jpg": {
+  "credito": "Foto: NASA/JPL-Caltech/Univ. of Arizona/Texas A&M · Phoenix",
+  "fuente": "https://images.nasa.gov/details/PIA10910",
+  "licencia": "dominio público (NASA)"
+ },
+ "marte-rover.jpg": {
+  "credito": "Foto: NASA/JPL-Caltech/MSSS/ASU · Perseverance",
+  "fuente": "https://images.nasa.gov/details/PIA24264",
+  "licencia": "dominio público (NASA)"
  }
 }

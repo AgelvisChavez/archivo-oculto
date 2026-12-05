@@ -1,0 +1,182 @@
+{
+  "id": "2026-12-13-sobrevive-marte",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "SOBREVIVE EN MARTE",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-2-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "titulo": "Despiertas solo en Marte. ¿Sobrevives? 🔴",
+  "categoria": "ciencia interactiva",
+  "fuentes": [
+    "https://science.nasa.gov/mars/facts/",
+    "https://www.nasa.gov/missions/phoenix/nasa-spacecraft-confirms-martian-water-mission-extended/",
+    "https://science.nasa.gov/mars/",
+    "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Water_on_Mars"
+  ],
+  "escenas": [
+    {
+      "tipo": "foto",
+      "foto": "fotos/marte-jezero.jpg",
+      "credito": "Foto: NASA/JPL-Caltech/ASU/MSSS · Perseverance",
+      "hud": {
+        "oxigeno": 100,
+        "temp": "?"
+      },
+      "titulo": "Despiertas solo en *Marte*",
+      "sticker": "O₂ para *2 días*",
+      "stickerX": 520,
+      "texto": "Despiertas solo en Marte. Tu nave está rota… y tu oxígeno dura dos días. ¿Sobrevives?",
+      "resaltar": [
+        "Marte",
+        "dos",
+        "días"
+      ],
+      "encuadre": "center"
+    },
+    {
+      "tipo": "numero",
+      "hud": {
+        "oxigeno": 90,
+        "temp": "−60 °C"
+      },
+      "titulo": "Problema 1: el *frío*",
+      "numero": -60,
+      "sufijo": "°",
+      "etiqueta": "grados, en promedio, *afuera*",
+      "texto": "Primer problema: afuera hace, en promedio, sesenta grados bajo cero.",
+      "resaltar": [
+        "sesenta",
+        "grados",
+        "bajo",
+        "cero"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "hud": {
+        "oxigeno": 80,
+        "temp": "−60 °C"
+      },
+      "titulo": "Problema 2: el *aire*",
+      "numero": 1,
+      "prefijo": "<",
+      "sufijo": "%",
+      "etiqueta": "de la presión de *la Tierra*",
+      "texto": "Y el aire es tan delgado que tiene menos del uno por ciento de la presión de la Tierra. Sin traje, los líquidos de tu cuerpo empezarían a hervir.",
+      "resaltar": [
+        "uno",
+        "por",
+        "ciento",
+        "hervir"
+      ]
+    },
+    {
+      "tipo": "eleccion",
+      "hud": {
+        "oxigeno": 70,
+        "temp": "−60 °C"
+      },
+      "titulo": "¿Qué haces *primero*?",
+      "opciones": [
+        {
+          "emoji": "💧",
+          "texto": "Buscar *agua*"
+        },
+        {
+          "emoji": "📻",
+          "texto": "Arreglar la *radio*"
+        }
+      ],
+      "elegida": 0,
+      "tElegir": 0.7,
+      "texto": "Tienes que elegir rápido: ¿buscas agua… o intentas arreglar la radio?",
+      "resaltar": [
+        "agua",
+        "radio"
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/marte-hielo.jpg",
+      "credito": "Foto: NASA/JPL-Caltech/Univ. of Arizona/Texas A&M · Phoenix",
+      "hud": {
+        "oxigeno": 55,
+        "temp": "−60 °C",
+        "extra": "HIELO"
+      },
+      "titulo": "Sí hay agua… *congelada*",
+      "sticker": "Hielo *real*",
+      "stickerX": 600,
+      "texto": "Buscas agua. ¡Y sí hay! Pero congelada, escondida bajo el suelo. Esta foto es hielo real de Marte.",
+      "resaltar": [
+        "congelada",
+        "hielo",
+        "real"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "hud": {
+        "oxigeno": 40,
+        "temp": "−60 °C",
+        "extra": "HIELO"
+      },
+      "pre": "Al aire libre, el agua…",
+      "titulo": "*no dura*",
+      "sub": "se evapora o se congela",
+      "texto": "Pero ojo: si la derrites al aire libre, con tan poca presión, se evapora o se vuelve a congelar casi de inmediato.",
+      "resaltar": [
+        "evapora",
+        "congelar"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "hud": {
+        "oxigeno": 25,
+        "temp": "−60 °C",
+        "extra": "0 L"
+      },
+      "titulo": "¿Qué haces *ahora*?",
+      "opciones": [
+        {
+          "emoji": "🏠",
+          "texto": "REFUGIO"
+        },
+        {
+          "emoji": "📻",
+          "texto": "RADIO"
+        },
+        {
+          "emoji": "🚶",
+          "texto": "CAMINAR"
+        }
+      ],
+      "comentario": "RADIO 📻",
+      "texto": "Te queda oxígeno para un día. ¿Qué haces ahora? Comenta una sola palabra: refugio, radio o caminar.",
+      "resaltar": [
+        "una",
+        "sola",
+        "palabra"
+      ]
+    }
+  ],
+  "descripcion": "Despiertas solo en Marte con oxígeno para 2 días. Todo lo que pasa en el video es ciencia real: −60 °C de promedio, menos del 1% de la presión de la Tierra y hielo bajo el suelo (fotos reales de la NASA: Perseverance y Phoenix). Comenta UNA palabra: REFUGIO, RADIO o CAMINAR. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#marte",
+    "#espacio",
+    "#ciencia",
+    "#nasa",
+    "#sobrevivir",
+    "#datoscuriosos"
+  ]
+}

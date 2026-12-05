@@ -104,6 +104,41 @@ const Progreso: React.FC<{ escenas: Escena[]; total: number; oscuro: boolean }> 
   );
 };
 
+
+// Marcador tipo videojuego (oxígeno, temperatura...) que cambia con cada escena
+type Hud = { oxigeno: number; temp?: string; extra?: string };
+const Marcador: React.FC<{ escenas: Escena[]; titulo: string }> = ({ escenas, titulo }) => {
+  const f = useCurrentFrame();
+  const t = f / FPS;
+  let idx = 0;
+  escenas.forEach((e, i) => { if (t >= e.inicio) idx = i; });
+  const hudDe = (i: number): Hud | undefined => { for (let k = i; k >= 0; k--) if (escenas[k].hud) return escenas[k].hud; return undefined; };
+  const ahora = hudDe(idx);
+  if (!ahora) return null;
+  const antes = idx > 0 ? hudDe(idx - 1) ?? ahora : ahora;
+  const ini = escenas[idx].inicio;
+  const ox = interpolate(t, [ini + 0.2, ini + 1.2], [antes.oxigeno, ahora.oxigeno], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const critico = ox <= 30;
+  const parpadeo = critico && Math.floor(f / 10) % 2 === 0 ? 0.45 : 1;
+  const chip: React.CSSProperties = { background: C.oscuro, color: "#fff", borderRadius: 16, padding: "12px 20px", fontFamily: MONO, fontWeight: 700, fontSize: 30, display: "flex", flexDirection: "column", gap: 6 };
+  const etiq: React.CSSProperties = { fontSize: 19, opacity: 0.6, letterSpacing: "0.08em" };
+  return (
+    <div style={{ position: "absolute", top: 40, left: 60, right: 60, display: "flex", gap: 14, alignItems: "stretch" }}>
+      <div style={{ ...chip, flex: 1.6 }}>
+        <div style={etiq}>{titulo}</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+          <span style={{ color: critico ? "#ff5a5a" : "#fff", opacity: parpadeo }}>O₂ {Math.round(ox)}%</span>
+          <div style={{ flex: 1, height: 10, background: "#ffffff22", borderRadius: 5, overflow: "hidden" }}>
+            <div style={{ width: `${ox}%`, height: "100%", background: critico ? "#ff5a5a" : C.rojo, opacity: parpadeo }} />
+          </div>
+        </div>
+      </div>
+      {ahora.temp ? (<div style={chip}><div style={etiq}>TEMPERATURA</div><div>{ahora.temp}</div></div>) : null}
+      {ahora.extra ? (<div style={chip}><div style={etiq}>AGUA</div><div>{ahora.extra}</div></div>) : null}
+    </div>
+  );
+};
+
 export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, paleta }) => {
   usarPaleta(paleta);
   const f = useCurrentFrame();
@@ -125,8 +160,10 @@ export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, pal
           </Sequence>
         );
       })}
+      {escenas.some((e) => e.hud) ? <Marcador escenas={escenas} titulo={etiqueta} /> : null}
       <div
         style={{
+          display: escenas.some((e) => e.hud) ? "none" : undefined,
           position: "absolute",
           top: 80,
           left: 80,
