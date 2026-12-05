@@ -11,23 +11,25 @@
     "exageracion": 0.8,
     "cfg": 0.3
   },
-  "titulo": "El animal que sobrevivió al espacio 🚀",
+  "titulo": "Este animal podría vivir 1.000 años en Marte 🔴",
   "categoria": "ciencia y datos curiosos",
   "fuentes": [
-    "https://doi.org/10.1016/j.cub.2008.06.048",
-    "https://www.nature.com/articles/news.2008.1087",
-    "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space"
+    "https://www.psu.edu/news/research/story/water-bears-reveal-potential-adapting-protecting-martian-resources",
+    "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+    "https://www.sci.news/biology/mars-tardigrades-15238.html",
+    "https://doi.org/10.1016/j.cub.2008.06.048"
   ],
   "escenas": [
     {
-      "texto": "¡Hay un animal que sobrevivió al espacio sin traje! Y mide menos de un milímetro.",
+      "texto": "¡Este animalito podría sobrevivir más de mil años en Marte! Y es noticia de esta semana.",
       "resaltar": [
-        "sobrevivió",
-        "espacio"
+        "mil",
+        "años",
+        "Marte"
       ],
       "tipo": "foto",
-      "titulo": "Sobrevivió al *espacio*",
-      "sticker": "Sin *traje*",
+      "titulo": "Podría vivir en *Marte*",
+      "sticker": "+1.000 *años*",
       "foto": "fotos/tardigrado.jpg",
       "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist"
     },
@@ -48,10 +50,11 @@
       "etiqueta": "mide el *tardígrado*"
     },
     {
-      "texto": "En 2007 los mandaron al espacio, afuera de la nave, durante diez días.",
+      "texto": "Ya era famoso: en 2007 lo mandaron al espacio, afuera de la nave, diez días… y sobrevivió.",
       "resaltar": [
         "diez",
-        "días"
+        "días",
+        "sobrevivió"
       ],
       "tipo": "numero",
       "clave": 2,
@@ -64,32 +67,24 @@
       ]
     },
     {
-      "texto": "Sin aire, con frío extremo y radiación del Sol… y aun así, varios sobrevivieron y hasta tuvieron crías.",
-      "resaltar": [
-        "sobrevivieron",
-        "crías"
-      ],
-      "tipo": "veredicto",
+      "tipo": "numero",
       "clave": 3,
-      "subtitulo": "El *resultado*",
-      "cabecera": "LO QUE PASÓ",
-      "filas": [
-        {
-          "fuente": "Vacío del espacio",
-          "texto": "*Sobrevivieron*",
-          "icono": "✓"
-        },
-        {
-          "fuente": "Radiación del Sol",
-          "texto": "Algunos *resistieron*",
-          "icono": "✓"
-        }
+      "subtitulo": "Ahora, *Marte*",
+      "numero": 28,
+      "etiqueta": "días en un *Marte de laboratorio*",
+      "linea": [
+        "DÍA 1",
+        "DÍA 28"
       ],
-      "sello": "VIVOS",
-      "tSello": 0.7
+      "texto": "Ahora, en Penn State, lo metieron en aire y tierra como los de Marte durante cuatro semanas. ¡Y siguió vivo!",
+      "resaltar": [
+        "Marte",
+        "cuatro",
+        "semanas"
+      ]
     },
     {
-      "texto": "¿El truco? Se secan, se hacen bolita y casi apagan su cuerpo, hasta que vuelve el agua.",
+      "texto": "¿Su truco? Se seca, se hace bolita y casi apaga su cuerpo, hasta que vuelve el agua.",
       "resaltar": [
         "bolita",
         "apagan"
@@ -100,36 +95,61 @@
       "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist"
     },
     {
-      "tipo": "cta",
-      "titulo": "¿Lo *conocías*?",
-      "opciones": [
+      "tipo": "veredicto",
+      "titulo": "Pero *ojo*",
+      "cabecera": "LO QUE AÚN NO SE SABE",
+      "filas": [
         {
-          "emoji": "🙋",
-          "texto": "Ya lo *sabía*"
+          "fuente": "Lo de los 1.000 años",
+          "texto": "Es un *cálculo*",
+          "icono": "!"
         },
         {
-          "emoji": "🤯",
-          "texto": "Me *voló la cabeza*"
-        },
-        {
-          "emoji": "🔬",
-          "texto": "Quiero *verlo*"
+          "fuente": "Luz ultravioleta",
+          "texto": "Tiene que estar *protegido*",
+          "icono": "!"
         }
       ],
-      "comentario": "No sabía que existía 🤯",
-      "texto": "Un animalito así de chiquito aguanta más que nosotros. ¿Tú lo conocías? Te leo.",
+      "sello": "OJO",
+      "tSello": 0.7,
+      "texto": "Eso sí: lo de los mil años es un cálculo, y solo si está protegido de la luz ultravioleta.",
       "resaltar": [
-        "conocías"
+        "cálculo",
+        "ultravioleta"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Vida en *Marte*?",
+      "opciones": [
+        {
+          "emoji": "🚀",
+          "texto": "Sí, *pronto*"
+        },
+        {
+          "emoji": "🤔",
+          "texto": "En *mil años*"
+        },
+        {
+          "emoji": "🙅",
+          "texto": "*Nunca*"
+        }
+      ],
+      "comentario": "Los tardígrados ya van ganando 🐻",
+      "texto": "¿Tú crees que algún día habrá vida de la Tierra en Marte? Te leo.",
+      "resaltar": [
+        "vida",
+        "Marte"
       ]
     }
   ],
-  "descripcion": "Los tardígrados (osos de agua) sobrevivieron 10 días expuestos al espacio en 2007. Fuente: Current Biology, ESA. 🤖 Animación y voz creadas con IA. 📷 Fotos: Jan Ebr & Ivana Ebrová · CC-BY (iNaturalist).",
+  "descripcion": "Los tardígrados aguantaron 4 semanas en condiciones como las de Marte (Penn State, 2026) y ya habían sobrevivido 10 días en el espacio (2007). Lo de 1.000 años es una estimación, solo si están protegidos de la luz UV. 📷 Fotos: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist. 🤖 Animación y voz creadas con IA.",
   "hashtags": [
     "#tardigrado",
+    "#marte",
     "#espacio",
     "#ciencia",
-    "#datoscuriosos",
-    "#animales"
+    "#datoscuriosos"
   ],
   "tempo": 1.15,
   "pausa": 0.25,

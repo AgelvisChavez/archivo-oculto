@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-12-gorilas-escalera",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-2-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "categoria": "ciencia y datos curiosos",
+  "titulo": "Dos gorilas hicieron una escalera con su cuerpo 🦍",
+  "fuentes": [
+    "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+    "https://doi.org/10.1007/s10329-026-01297-6"
+  ],
+  "escenas": [
+    {
+      "tipo": "foto",
+      "foto": "fotos/gorila.jpg",
+      "credito": "Foto: Tony King · CC-BY · iNaturalist",
+      "texto": "¡Dos gorilas hicieron una escalera… con su propio cuerpo! Y nadie se los enseñó.",
+      "resaltar": [
+        "escalera",
+        "cuerpo"
+      ],
+      "titulo": "Una escalera *de gorilas*",
+      "sticker": "Sin *entrenamiento*"
+    },
+    {
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "El *problema*",
+      "numero": 450,
+      "sufijo": " cm",
+      "etiqueta": "de altura, con *cerca eléctrica*",
+      "texto": "En un zoológico de Israel, una cerca eléctrica no las dejaba subir al árbol. Las ramas estaban a cuatro metros y medio.",
+      "resaltar": [
+        "cerca",
+        "eléctrica",
+        "cuatro",
+        "metros"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Una se agachó…",
+      "titulo": "*y la otra subió*",
+      "sub": "en su espalda",
+      "texto": "Entonces una se puso en cuatro patas… ¡y la otra se le subió a la espalda y arrancó la rama!",
+      "resaltar": [
+        "espalda",
+        "rama"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "No fue *suerte*",
+      "numero": 3,
+      "etiqueta": "veces, sin *entrenamiento*",
+      "linea": [
+        "2021",
+        "2025"
+      ],
+      "texto": "Y no fue casualidad: lo hicieron tres veces, entre 2021 y 2025. Siempre las mismas dos hermanas.",
+      "resaltar": [
+        "tres",
+        "veces"
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/gorila-2.jpg",
+      "credito": "Foto: Romain Boisseau · CC-BY-SA · iNaturalist",
+      "titulo": "Ni siquiera se *llevan bien*",
+      "sticker": "Equipo *igual*",
+      "texto": "Lo más raro: ni siquiera se llevan bien. Casi no se acicalan y duermen separadas. Aun así, trabajaron en equipo.",
+      "resaltar": [
+        "llevan",
+        "bien",
+        "equipo"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Harías *equipo*?",
+      "opciones": [
+        {
+          "emoji": "🤝",
+          "texto": "Sí, por *comida*"
+        },
+        {
+          "emoji": "🙅",
+          "texto": "*Jamás*"
+        },
+        {
+          "emoji": "🍕",
+          "texto": "Depende de la *comida*"
+        }
+      ],
+      "comentario": "Por unos tacos, lo que sea 🌮",
+      "texto": "¿Tú harías equipo con alguien que te cae mal, si hay comida de por medio? Te leo.",
+      "resaltar": [
+        "equipo",
+        "comida"
+      ]
+    }
+  ],
+  "descripcion": "Dos gorilas hermanas del Safari de Ramat Gan (Israel) formaron una 'escalera viviente' para alcanzar ramas a 4,5 m. Estudio de la Universidad de Tel Aviv en la revista Primates (2026). 📷 Fotos ilustrativas: Tony King · CC-BY · iNaturalist; Romain Boisseau · CC-BY-SA · iNaturalist. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#gorilas",
+    "#animales",
+    "#ciencia",
+    "#datoscuriosos",
+    "#viral"
+  ]
+}
