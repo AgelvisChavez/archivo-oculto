@@ -2,12 +2,13 @@
 import React from "react";
 import { AbsoluteFill, CalculateMetadataFunction, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { C, MONO, SANS } from "./tema";
+import { C, MONO, SANS, usarPaleta } from "./tema";
 import { ESCENAS, ESCENAS_OSCURAS, Escena, Palabra } from "./escenas";
 
 export type ReelProps = {
   id: string;
   etiqueta: string;
+  paleta?: string;
   audio: string;
   total: number;
   escenas: Escena[];
@@ -103,7 +104,8 @@ const Progreso: React.FC<{ escenas: Escena[]; total: number; oscuro: boolean }> 
   );
 };
 
-export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total }) => {
+export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, paleta }) => {
+  usarPaleta(paleta);
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = f / fps;

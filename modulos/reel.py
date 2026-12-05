@@ -142,7 +142,7 @@ def crear(ruta_guion):
     pista /= max(1.0, float(np.abs(pista).max()) / 0.95)
     guardar_wav(pub / "audio.wav", pista)
 
-    props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"),
+    props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"), "paleta": g.get("paleta", "cobalto"),
              "audio": f"{vid}/audio.wav", "total": total, "escenas": escenas}
     ruta_props = trabajo / "props.json"
     ruta_props.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")

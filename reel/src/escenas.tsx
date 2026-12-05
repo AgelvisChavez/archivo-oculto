@@ -3,6 +3,7 @@ import React from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, C, CabeceraClave, formatoNumero, Grano, MONO, Oscuro, Papel, SANS, SERIF, suave, useEntrada } from "./tema";
 import { FIGURAS, Persona, Pterosaurio } from "./figuras";
+import { EscenaCerebro, EscenaOnda } from "./ciencia";
 
 export type Palabra = { t: number; d: number; w: string; clave: boolean };
 export type Escena = {
@@ -13,12 +14,12 @@ export type Escena = {
   clave?: number;
   [k: string]: any;
 };
-type EP = { e: Escena; totalClaves: number };
+export type EP = { e: Escena; totalClaves: number };
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 // ---------- piezas comunes ----------
-const Titular: React.FC<{ texto: string; tam?: number; color?: string; top?: number; desde?: number }> = ({
+export const Titular: React.FC<{ texto: string; tam?: number; color?: string; top?: number; desde?: number }> = ({
   texto,
   tam = 92,
   color = C.tinta,
@@ -49,7 +50,7 @@ const Titular: React.FC<{ texto: string; tam?: number; color?: string; top?: num
   );
 };
 
-const Sticker: React.FC<{ texto: string; desde: number; x: number; y: number; giro?: number; rojo?: boolean }> = ({
+export const Sticker: React.FC<{ texto: string; desde: number; x: number; y: number; giro?: number; rojo?: boolean }> = ({
   texto,
   desde,
   x,
@@ -228,6 +229,7 @@ export const EscenaNumero: React.FC<EP> = ({ e, totalClaves }) => {
       >
         <span style={{ color: C.rojo }}>{e.prefijo ?? ""}</span>
         {formatoNumero(cuenta)}
+        {e.sufijo ? <span style={{ color: C.rojo, fontSize: "0.6em" }}>{e.sufijo}</span> : null}
       </div>
       <div
         style={{
@@ -330,7 +332,7 @@ export const EscenaVeredicto: React.FC<EP> = ({ e, totalClaves }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const en = useEntrada(0.15, 0.6);
-  const filas: { fuente: string; texto: string }[] = e.filas;
+  const filas: { fuente: string; texto: string; icono?: string }[] = e.filas;
   const tSello = (e.tSello ?? 0.62) * e.dur;
   const sello = interpolate(f, [tSello * fps, (tSello + 0.25) * fps], [2.4, 1], { ...clamp, easing: Easing.bezier(0.5, 0, 0.75, 0) });
   const selloOp = interpolate(f, [tSello * fps, (tSello + 0.12) * fps], [0, 1], clamp);
@@ -338,6 +340,7 @@ export const EscenaVeredicto: React.FC<EP> = ({ e, totalClaves }) => {
     <AbsoluteFill>
       <Papel />
       {e.clave ? <CabeceraClave n={e.clave} total={totalClaves} subtitulo={e.subtitulo} /> : null}
+      {!e.clave && e.titulo ? <Titular texto={e.titulo} tam={96} top={230} /> : null}
       <div
         style={{
           position: "absolute",
@@ -352,7 +355,7 @@ export const EscenaVeredicto: React.FC<EP> = ({ e, totalClaves }) => {
           translate: `0px ${(1 - en) * 50}px`,
         }}
       >
-        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, color: C.gris, marginBottom: 20 }}>VERIFICACIÓN</div>
+        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 26, color: C.gris, marginBottom: 20 }}>{e.cabecera ?? "VERIFICACIÓN"}</div>
         {filas.map((fi, i) => {
           const a = interpolate(f, [(0.5 + i * 0.6) * fps, (0.9 + i * 0.6) * fps], [0, 1], { ...clamp, easing: suave });
           return (
@@ -383,11 +386,11 @@ export const EscenaVeredicto: React.FC<EP> = ({ e, totalClaves }) => {
                   justifyContent: "center",
                 }}
               >
-                ✕
+                {fi.icono ?? "✕"}
               </div>
               <div>
                 <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 40, color: C.tinta }}>{fi.fuente}</div>
-                <div style={{ fontFamily: SANS, fontWeight: 500, fontSize: 36, color: "#4a4640", marginTop: 4 }}>
+                <div style={{ fontFamily: SANS, fontWeight: 500, fontSize: 36, color: `${C.tinta}b8`, marginTop: 4 }}>
                   <Acentos texto={fi.texto} />
                 </div>
               </div>
@@ -533,6 +536,8 @@ export const ESCENAS: Record<string, React.FC<EP>> = {
   veredicto: EscenaVeredicto,
   explicacion: EscenaExplicacion,
   cta: EscenaCta,
+  cerebro: EscenaCerebro,
+  onda: EscenaOnda,
 };
 
 export const ESCENAS_OSCURAS = new Set(["titulo", "explicacion"]);

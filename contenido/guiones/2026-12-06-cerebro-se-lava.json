@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-06-cerebro-se-lava",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "titulo": "Tu cerebro se lava mientras duermes 🧠💧",
+  "categoria": "ciencia del cuerpo",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+14%",
+  "fuentes": [
+    "https://pubmed.ncbi.nlm.nih.gov/24136970/",
+    "https://www.sciencenews.org/article/sleep-allows-brain-wash-out-junk",
+    "https://www.science.org/doi/10.1126/science.aax5440",
+    "https://www.alzforum.org/news/research-news/deep-sleep-makes-waves-csf",
+    "https://news.mit.edu/2026/pink-noise-burst-may-mean-more-restorative-sleep-0909"
+  ],
+  "escenas": [
+    {
+      "texto": "Cada noche, mientras duermes, tu cerebro se lava por dentro. Literalmente.",
+      "resaltar": ["lava", "literalmente"],
+      "tipo": "cerebro",
+      "titulo": "Tu cerebro se *lava* al dormir",
+      "sticker": "Cada *noche*"
+    },
+    {
+      "texto": "En 2013 lo vieron en ratones: al dormir, el espacio entre sus neuronas creció un sesenta por ciento.",
+      "resaltar": ["sesenta", "por", "ciento"],
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "En *ratones* · 2013",
+      "numero": 60,
+      "prefijo": "+",
+      "sufijo": "%",
+      "etiqueta": "más *espacio* entre neuronas",
+      "linea": ["DESPIERTO", "DORMIDO"]
+    },
+    {
+      "texto": "Por ese espacio corre líquido y arrastra la basura del día, como la beta amiloide, ligada al alzhéimer.",
+      "resaltar": ["basura", "alzhéimer"],
+      "tipo": "cerebro",
+      "titulo": "Se lleva la *basura*",
+      "chips": ["Líquido cefalorraquídeo", "Beta-amiloide"]
+    },
+    {
+      "texto": "En 2019 lo filmaron en personas: en el sueño profundo, una ola de líquido entra al cerebro cada veinte segundos.",
+      "resaltar": ["ola", "veinte", "segundos"],
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "En *personas* · 2019",
+      "numero": 20,
+      "etiqueta": "segundos entre cada *ola*",
+      "linea": ["0 s", "OLA · 20 s"]
+    },
+    {
+      "texto": "Y lo nuevo: en el MIT, un ruido rosa de cincuenta milisegundos, al ritmo del sueño profundo, hizo esas olas más fuertes.",
+      "resaltar": ["cincuenta", "milisegundos", "más", "fuertes"],
+      "tipo": "onda",
+      "clave": 3,
+      "subtitulo": "Un *sonido* · 2026"
+    },
+    {
+      "texto": "Pero ojo: lo probaron en solo catorce personas. Y dejar ruido rosa toda la noche no es lo mismo.",
+      "resaltar": ["catorce", "personas", "no"],
+      "tipo": "veredicto",
+      "titulo": "Pero *ojo*",
+      "cabecera": "LO QUE AÚN NO SE SABE",
+      "filas": [
+        {"fuente": "Estudio del MIT", "texto": "Solo *14 personas*", "icono": "!"},
+        {"fuente": "Ruido toda la noche", "texto": "*No* es lo que probaron", "icono": "✕"}
+      ],
+      "sello": "EN ESTUDIO",
+      "tSello": 0.68
+    },
+    {
+      "texto": "Así que desvelarte le quita tiempo de limpieza a tu cerebro. ¿Tú cuántas horas duermes?",
+      "resaltar": ["cuántas", "horas"],
+      "tipo": "cta",
+      "titulo": "¿Cuántas horas *duermes*?",
+      "opciones": [
+        {"emoji": "😵", "texto": "Menos de *6*"},
+        {"emoji": "🙂", "texto": "De *6 a 8*"},
+        {"emoji": "😴", "texto": "Más de *8*"}
+      ],
+      "comentario": "Yo como 5… ya me voy a dormir 😅"
+    }
+  ],
+  "descripcion": "Mientras duermes, un líquido entra en olas a tu cerebro y se lleva desechos. Lo vieron en ratones (2013), en personas (2019) y el MIT probó un sonido que hace las olas más fuertes (2026). 🤖 Animación y voz creadas con IA.",
+  "hashtags": ["#cerebro", "#sueño", "#ciencia", "#datoscuriosos", "#sabiasque", "#neurociencia", "#dormir"]
+}

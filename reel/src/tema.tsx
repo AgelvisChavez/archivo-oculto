@@ -12,14 +12,18 @@ loadFont({ family: SANS, url: staticFile("fuentes/InterTight.woff2"), weight: "1
 loadFont({ family: SERIF, url: staticFile("fuentes/InstrumentSerif-Italic.woff2"), style: "italic", weight: "400" });
 loadFont({ family: MONO, url: staticFile("fuentes/JetBrainsMono.woff2"), weight: "100 800" });
 
-export const C = {
-  papel: "#EEE9DF",
-  tinta: "#151413",
-  rojo: "#E3202C",
-  gris: "#8A847A",
-  oscuro: "#0D0C0C",
-  tarjeta: "#1A1817",
+// Paletas: "rojo" es el color de acento de cada paleta (se llama así por la primera versión)
+export const PALETAS = {
+  papel: { papel: "#EEE9DF", tinta: "#151413", rojo: "#E3202C", gris: "#8A847A", oscuro: "#0D0C0C", tarjeta: "#1A1817", brillo: "#3a0b0e" },
+  menta: { papel: "#E6EEE8", tinta: "#0C241C", rojo: "#00A36C", gris: "#7C8C84", oscuro: "#06120D", tarjeta: "#0F1F18", brillo: "#0a3d2a" },
+  cobalto: { papel: "#EEF0F4", tinta: "#0E1220", rojo: "#2B45FF", gris: "#7F8597", oscuro: "#060818", tarjeta: "#121633", brillo: "#16207a" },
+  lavanda: { papel: "#E8E4F6", tinta: "#16122A", rojo: "#6B2DFF", gris: "#857F9C", oscuro: "#0C0918", tarjeta: "#1B1533", brillo: "#2e1870" },
+  ambar: { papel: "#E7E9EC", tinta: "#111316", rojo: "#FF5B1A", gris: "#80868F", oscuro: "#0D0E10", tarjeta: "#191B1F", brillo: "#4a1a08" },
 };
+export type NombrePaleta = keyof typeof PALETAS;
+// C es mutable: Reel la ajusta a la paleta del guion antes de dibujar las escenas
+export const C = { ...PALETAS.cobalto };
+export const usarPaleta = (nombre?: string) => Object.assign(C, PALETAS[(nombre as NombrePaleta) ?? "cobalto"] ?? PALETAS.cobalto);
 
 export const suave = Easing.bezier(0.16, 1, 0.3, 1);
 
@@ -92,7 +96,7 @@ export const Papel: React.FC = () => (
 export const Oscuro: React.FC = () => (
   <AbsoluteFill
     style={{
-      background: `radial-gradient(ellipse 90% 55% at 50% 38%, #3a0b0e 0%, ${C.oscuro} 62%)`,
+      background: `radial-gradient(ellipse 90% 55% at 50% 38%, ${C.brillo} 0%, ${C.oscuro} 62%)`,
     }}
   >
     <Grano opacidad={0.12} />
