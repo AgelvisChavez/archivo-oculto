@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-14-bomba-murcielago",
+  "formato": "reel",
+  "paleta": "papel",
+  "etiqueta": "ARMAS RARAS · HISTORIA REAL",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-2-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "categoria": "armas raras de la historia",
+  "titulo": "Estados Unidos quiso bombardear Japón con murciélagos 🦇",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Bat_bomb",
+    "https://www.nps.gov/articles/batbombsandballoons.htm",
+    "https://taskandpurpose.com/history/bat-bombs-burned-base/",
+    "https://www.airandspaceforces.com/article/1090bats/"
+  ],
+  "escenas": [
+    {
+      "tipo": "foto",
+      "foto": "fotos/murcielagos-luna.jpg",
+      "credito": "Foto: Jonathan Eisen · CC-BY · iNaturalist",
+      "texto": "¡Estados Unidos quiso bombardear Japón… con murciélagos! Y no es broma.",
+      "resaltar": ["murciélagos", "broma"],
+      "titulo": "La bomba *murciélago*",
+      "sticker": "Historia *real*"
+    },
+    {
+      "tipo": "icono",
+      "icono": "✉️",
+      "titulo": "Un *dentista*",
+      "sticker": "Año *1942*",
+      "texto": "En 1942, un dentista le escribió al presidente Roosevelt con una idea loquísima… y se la aprobaron.",
+      "resaltar": ["dentista", "Roosevelt", "aprobaron"]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/murcielago.jpg",
+      "credito": "Foto: CC0 · iNaturalist",
+      "titulo": "Dormidos *con frío*",
+      "sticker": "Bombita *pegada*",
+      "texto": "El plan: dormir murciélagos con frío… y pegarle a cada uno una bombita incendiaria con temporizador.",
+      "resaltar": ["frío", "bombita", "temporizador"]
+    },
+    {
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "Por *bomba*",
+      "numero": 1040,
+      "etiqueta": "murciélagos *dentro*",
+      "texto": "Cada bomba llevaba mil cuarenta murciélagos. Al caer, despertaban… y se escondían en los techos de las casas.",
+      "resaltar": ["mil", "cuarenta", "techos"]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/murcielago-rayosx.jpg",
+      "credito": "Foto: William J. Deml · CC-BY · iNaturalist",
+      "titulo": "Se *escaparon*",
+      "sticker": "15 de mayo *1943*",
+      "texto": "Pero en una prueba de 1943, algunos se escaparon… ¡y le prendieron fuego a su propia base militar!",
+      "resaltar": ["escaparon", "fuego", "propia"]
+    },
+    {
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "El *final*",
+      "numero": 2,
+      "sufijo": " millones",
+      "etiqueta": "de dólares *gastados*",
+      "texto": "Gastaron dos millones de dólares. Y en 1944 lo cancelaron… porque ya venía la bomba atómica.",
+      "resaltar": ["dos", "millones", "atómica"]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿El arma *más loca*?",
+      "opciones": [
+        {"emoji": "🦇", "texto": "Los *murciélagos*"},
+        {"emoji": "🤯", "texto": "Conozco una *peor*"},
+        {"emoji": "😂", "texto": "Un *dentista*, en serio"}
+      ],
+      "comentario": "¿Y el dentista qué ganaba? 😂",
+      "texto": "¿Es el arma más loca de la historia? Si conoces una más rara, escríbela aquí.",
+      "resaltar": ["loca", "rara"]
+    }
+  ],
+  "descripcion": "Proyecto X-Ray: en la Segunda Guerra Mundial, EE. UU. probó bombas con murciélagos que llevaban pequeños incendiarios. En mayo de 1943 algunos escaparon e incendiaron una base en Carlsbad (Nuevo México). Se canceló en 1944 tras gastar unos 2 millones de dólares. Fuentes: Servicio de Parques Nacionales de EE. UU., Air & Space Forces Magazine, Task & Purpose. 📷 Fotos ilustrativas: Jonathan Eisen · CC-BY; William J. Deml · CC-BY; CC0 · iNaturalist. 🤖 Animación y voz creadas con IA.",
+  "hashtags": ["#historia", "#armas", "#segundaguerramundial", "#datoscuriosos", "#viral"]
+}

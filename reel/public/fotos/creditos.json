@@ -1,62 +1,65 @@
 {
- "tardigrado.jpg": {
-  "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/340938704",
-  "licencia": "cc-by"
- },
- "tardigrado-2.jpg": {
-  "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/340938703",
-  "licencia": "cc-by"
- },
- "pulpo.jpg": {
-  "credito": "Foto: Don Loarie · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/37654081",
-  "licencia": "cc-by"
- },
- "flamenco.jpg": {
-  "credito": "Foto: gwar · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/180466740",
-  "licencia": "cc-by"
- },
- "flamenco-cria.jpg": {
-  "credito": "Foto: Donald Davesne · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/321104812",
-  "licencia": "cc-by"
- },
- "secuoya.jpg": {
-  "credito": "Foto: Dean Hester · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/259121220",
-  "licencia": "cc-by"
- },
- "abeja.jpg": {
-  "credito": "Foto: Albertus Horn · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/42785968",
-  "licencia": "cc-by"
- },
- "gorila.jpg": {
-  "credito": "Foto: Tony King · CC-BY · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/187534546",
-  "licencia": "cc-by"
- },
- "gorila-2.jpg": {
-  "credito": "Foto: Romain Boisseau · CC-BY-SA · iNaturalist",
-  "fuente": "https://www.inaturalist.org/observations/333743125",
-  "licencia": "cc-by-sa"
- },
- "marte-jezero.jpg": {
-  "credito": "Foto: NASA/JPL-Caltech/ASU/MSSS · Perseverance",
-  "fuente": "https://images.nasa.gov/details/PIA24921",
-  "licencia": "dominio público (NASA)"
- },
- "marte-hielo.jpg": {
-  "credito": "Foto: NASA/JPL-Caltech/Univ. of Arizona/Texas A&M · Phoenix",
-  "fuente": "https://images.nasa.gov/details/PIA10910",
-  "licencia": "dominio público (NASA)"
- },
- "marte-rover.jpg": {
-  "credito": "Foto: NASA/JPL-Caltech/MSSS/ASU · Perseverance",
-  "fuente": "https://images.nasa.gov/details/PIA24264",
-  "licencia": "dominio público (NASA)"
- }
+  "tardigrado.jpg": {
+    "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/340938704",
+    "licencia": "cc-by"
+  },
+  "tardigrado-2.jpg": {
+    "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/340938703",
+    "licencia": "cc-by"
+  },
+  "pulpo.jpg": {
+    "credito": "Foto: Don Loarie · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/37654081",
+    "licencia": "cc-by"
+  },
+  "flamenco.jpg": {
+    "credito": "Foto: gwar · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/180466740",
+    "licencia": "cc-by"
+  },
+  "flamenco-cria.jpg": {
+    "credito": "Foto: Donald Davesne · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/321104812",
+    "licencia": "cc-by"
+  },
+  "secuoya.jpg": {
+    "credito": "Foto: Dean Hester · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/259121220",
+    "licencia": "cc-by"
+  },
+  "abeja.jpg": {
+    "credito": "Foto: Albertus Horn · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/42785968",
+    "licencia": "cc-by"
+  },
+  "gorila.jpg": {
+    "credito": "Foto: Tony King · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/187534546",
+    "licencia": "cc-by"
+  },
+  "gorila-2.jpg": {
+    "credito": "Foto: Romain Boisseau · CC-BY-SA · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/333743125",
+    "licencia": "cc-by-sa"
+  },
+  "marte-jezero.jpg": {
+    "credito": "Foto: NASA/JPL-Caltech/ASU/MSSS · Perseverance",
+    "fuente": "https://images.nasa.gov/details/PIA24921",
+    "licencia": "dominio público (NASA)"
+  },
+  "marte-hielo.jpg": {
+    "credito": "Foto: NASA/JPL-Caltech/Univ. of Arizona/Texas A&M · Phoenix",
+    "fuente": "https://images.nasa.gov/details/PIA10910",
+    "licencia": "dominio público (NASA)"
+  },
+  "marte-rover.jpg": {
+    "credito": "Foto: NASA/JPL-Caltech/MSSS/ASU · Perseverance",
+    "fuente": "https://images.nasa.gov/details/PIA24264",
+    "licencia": "dominio público (NASA)"
+  },
+  "murcielagos-luna.jpg": "Jonathan Eisen · CC-BY · iNaturalist (obs. 44342412)",
+  "murcielago.jpg": "CC0 · iNaturalist (obs. 307637185)",
+  "murcielago-rayosx.jpg": "William J. Deml · CC-BY · iNaturalist (obs. 135277353)"
 }
