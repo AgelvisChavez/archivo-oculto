@@ -132,7 +132,7 @@ def cilindro(bm, matriz, radio, largo, lados=32, radio2=None):
     bmesh.ops.create_cone(bm, cap_ends=True, segments=lados, radius1=radio, radius2=radio if radio2 is None else radio2, depth=largo, matrix=matriz)
 
 
-def renderizar(salida, frames, muestras, uno, res=720, fps=15):
+def renderizar(salida, frames, muestras, uno, res=720, fps=15, transparente=True):
     esc = bpy.context.scene
     esc.frame_start, esc.frame_end = 0, frames - 1
     r = esc.render
@@ -140,12 +140,17 @@ def renderizar(salida, frames, muestras, uno, res=720, fps=15):
     esc.cycles.device = "CPU"
     esc.cycles.samples = muestras
     esc.cycles.use_denoising = True
-    r.film_transparent = True
-    r.resolution_x = r.resolution_y = res
+    r.film_transparent = transparente
+    r.resolution_x, r.resolution_y = (res, res) if isinstance(res, int) else res
     r.resolution_percentage = 100
     r.fps = fps
     r.image_settings.file_format = "PNG"
-    r.image_settings.color_mode = "RGBA"
+    r.image_settings.color_mode = "RGBA" if transparente else "RGB"
+    if not transparente:
+        try:
+            esc.view_settings.look = "AgX - Medium High Contrast"
+        except TypeError:
+            pass
     if uno:
         esc.frame_set(int(frames * 0.7))
         r.filepath = salida.rstrip("/") + "/prueba.png"
