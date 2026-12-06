@@ -112,8 +112,13 @@
       "enviado": "2026-12-05T13:10:21.945701-06:00"
     },
     "2026-12-12-gorilas-escalera": {
-      "estado": "aprobado",
-      "enviado": "2026-12-05T13:10:27.777693-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-05T13:10:27.777693-06:00",
+      "media_id": "18173078899415543",
+      "link": "https://www.instagram.com/reel/Dgm7fJZsy5F/",
+      "publicado": "2026-12-06T07:11:13.349286-06:00",
+      "fb_id": "1921168458865116",
+      "fb_link": "https://www.facebook.com/reel/1921168458865116"
     }
   },
   "telegram_offset": 999130571,
@@ -187,11 +192,19 @@
       "hora": "2026-12-05T19:31:19-06:00",
       "media_id": "17918930307559573",
       "programado": false
+    },
+    {
+      "fecha": "2026-12-06",
+      "turno": "07:00",
+      "video": "2026-12-12-gorilas-escalera",
+      "hora": "2026-12-06T07:11:13-06:00",
+      "media_id": "18173078899415543",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-06T06:40:09-06:00",
+    "hora": "2026-12-06T07:10:09-06:00",
     "actualizaciones": 0,
     "botones": []
   }
