@@ -1,6 +1,7 @@
 """Reel estilo editorial (motion graphics 2D con Remotion).
 
-Por cada escena del guion genera la voz (edge-tts) con tiempos por palabra, mide su duración,
+Genera la voz con tiempos por palabra. Con "motor_voz": "gemini" o "edge" todo el guion se narra de
+una sola toma y se corta en escenas; si no, se genera escena por escena (edge-tts o voz clonada). Mide la duración,
 arma el audio completo (voz + música de fondo + whooshes en los cortes) y renderiza el video con
 el proyecto Remotion de la carpeta reel/.
 
@@ -127,6 +128,56 @@ def alinear_guion(texto, pal):
     return out
 
 
+def narracion_continua(g, trabajo):
+    """Todo el guion leído de una sola vez (entonación natural, sin cortes entre escenas).
+    Devuelve (palabras con tiempos y la ortografía del guion, audio)."""
+    motor = g.get("motor_voz", "edge")
+    texto = " ".join(e["texto"] for e in g["escenas"])
+    conf = {"motor": motor, "texto": texto, "voz": g.get("voz"), "velocidad": g.get("velocidad"),
+            "modelo": g.get("modelo_voz"), "estilo": g.get("estilo_voz")}
+    ruta_conf, audio = trabajo / "toma.json", trabajo / ("toma.wav" if motor == "gemini" else "toma.mp3")
+    ruta_pal = Path(str(audio) + ".json")
+    nuevo = json.dumps(conf, ensure_ascii=False)
+    if ruta_conf.exists() and ruta_conf.read_text(encoding="utf-8") == nuevo and ruta_pal.exists():
+        print("   (voz ya generada, se reutiliza)")
+    else:
+        if motor == "gemini":
+            from modulos import voz_gemini
+            extra = {k: v for k, v in (("voz", g.get("voz")), ("modelo", g.get("modelo_voz")), ("estilo", g.get("estilo_voz"))) if v}
+            voz_gemini.narrar(texto, audio, **extra)
+            subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
+        else:
+            for i in range(4):
+                try:
+                    pal = asyncio.run(_voz(texto, g.get("voz", "es-MX-JorgeNeural"), g.get("velocidad", "+12%"), audio))
+                    break
+                except Exception as e:
+                    print("  reintento voz:", e); time.sleep(3)
+            else:
+                raise RuntimeError("No se pudo generar la voz")
+            ruta_pal.write_text(json.dumps(pal, ensure_ascii=False), encoding="utf-8")
+        ruta_conf.write_text(nuevo, encoding="utf-8")
+    pal = alinear_guion(texto, json.loads(ruta_pal.read_text(encoding="utf-8")))
+    return _recortar(pal, _pcm(audio))
+
+
+def repartir(g, pal, pcm):
+    """Corta la narración continua en escenas según dónde empieza la primera palabra de cada una."""
+    cuentas = [len(e["texto"].split()) for e in g["escenas"]]
+    ini_pal = np.cumsum([0] + cuentas)
+    total_audio = len(pcm) / SR
+    marcas = [0]
+    for i in range(1, len(cuentas)):
+        marcas.append(max(marcas[-1] + 1, round((pal[ini_pal[i]]["t"] - 0.06) * FPS)))
+    marcas.append(round((total_audio + COLA_FINAL) * FPS))
+    res = []
+    for i in range(len(cuentas)):
+        a, b = marcas[i] / FPS, marcas[i + 1] / FPS
+        palabras = [{**p, "t": round(p["t"] - a, 4)} for p in pal[ini_pal[i]:ini_pal[i + 1]]]
+        res.append((a, round(b - a, 4), palabras))
+    return res
+
+
 def voces_clonadas(g, trabajo):
     """Genera todas las frases de una vez con la voz clonada (el modelo se carga una sola vez)."""
     cfg = g["voz_clon"]
@@ -219,29 +270,44 @@ def crear(ruta_guion):
     nombre_voz, vel = g.get("voz", "es-MX-JorgeNeural"), g.get("velocidad", "+12%")
 
     print("1/3 Voz")
-    escenas, pcms, t = [], [], 0.0
-    clon = voces_clonadas(g, trabajo) if g.get("voz_clon") else None
-    for i, e in enumerate(g["escenas"]):
-        pal, pcm = clon[i] if clon else voz(e["texto"], nombre_voz, vel, trabajo / f"voz_{i:02d}.mp3")
-        pal, pcm = acelerar(pal, pcm, g.get("tempo", 1.0))
-        cola = COLA_FINAL if i == len(g["escenas"]) - 1 else g.get("pausa", PAUSA)
-        dur = round((len(pcm) / SR + cola) * FPS) / FPS
+    escenas, tramos = [], []  # tramos = [(segundo de inicio, audio)]
+
+    def preparar(e, pal):
         claves = {norm(w) for w in e.get("resaltar", [])}
         for p in pal:
             p["clave"] = norm(p["w"]) in claves
-        datos = {k: v for k, v in e.items() if k not in ("texto", "resaltar")}
-        escenas.append({**datos, "inicio": round(t, 4), "dur": dur, "palabras": pal})
-        pcms.append(pcm); t += dur
-    total = round(t, 4)
+        return {k: v for k, v in e.items() if k not in ("texto", "resaltar")}
+
+    if g.get("motor_voz") in ("gemini", "edge"):
+        # una sola toma para todo el guion
+        pal, pcm = narracion_continua(g, trabajo)
+        pal, pcm = acelerar(pal, pcm, g.get("tempo", 1.0))
+        for e, (ini, dur, pal_e) in zip(g["escenas"], repartir(g, pal, pcm)):
+            escenas.append({**preparar(e, pal_e), "inicio": round(ini, 4), "dur": dur, "palabras": pal_e})
+        tramos.append((0.0, pcm))
+        total = round(sum(e["dur"] for e in escenas), 4)
+    else:
+        t = 0.0
+        clon = voces_clonadas(g, trabajo) if g.get("voz_clon") else None
+        for i, e in enumerate(g["escenas"]):
+            pal, pcm = clon[i] if clon else voz(e["texto"], nombre_voz, vel, trabajo / f"voz_{i:02d}.mp3")
+            pal, pcm = acelerar(pal, pcm, g.get("tempo", 1.0))
+            cola = COLA_FINAL if i == len(g["escenas"]) - 1 else g.get("pausa", PAUSA)
+            dur = round((len(pcm) / SR + cola) * FPS) / FPS
+            escenas.append({**preparar(e, pal), "inicio": round(t, 4), "dur": dur, "palabras": pal})
+            tramos.append((t, pcm)); t += dur
+        total = round(t, 4)
     print(f"   {len(escenas)} escenas, {total:.1f} s")
 
     print("2/3 Audio")
     n = int((total + 0.2) * SR)
     pista = np.zeros(n, np.float32)
+    for ini, pcm in tramos:
+        a = int(ini * SR)
+        pista[a:a + len(pcm)] += pcm[: n - a] * 0.95
     for i, e in enumerate(escenas):
-        a = int(e["inicio"] * SR)
-        pista[a:a + len(pcms[i])] += pcms[i][: n - a] * 0.95
         if i and not g.get("solo_voz"):
+            a = int(e["inicio"] * SR)
             w = whoosh(semilla=i); b = max(0, a - len(w) // 2)
             pista[b:b + len(w)] += w[: n - b] * 0.5
     if not g.get("solo_voz"):

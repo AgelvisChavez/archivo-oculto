@@ -1,5 +1,8 @@
 # Proceso diario del "cerebro" (formato 3D de ciencia y espacio)
 
+> **Importante (dic. 2026):** el estilo de guion y de voz vigente está en `contenido/ESTILO.md`
+> (narración de una sola toma, ~190 palabras por minuto, guion conversacional). Manda sobre lo de abajo.
+
 Este archivo son las instrucciones que sigue Claude cada día (tarea programada) para crear los Reels.
 Tema único de la cuenta: **ciencia y espacio** contado a partir de lo que es **viral ESTA semana**,
 en español latino, con **animación 3D hecha en Blender** (nada de imágenes IA).
