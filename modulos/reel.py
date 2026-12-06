@@ -6,7 +6,7 @@ el proyecto Remotion de la carpeta reel/.
 
 Uso:  python -m modulos.reel contenido/guiones/<id>.json
 """
-import asyncio, json, os, shutil, ssl, subprocess, sys, time, wave
+import asyncio, difflib, json, os, re, unicodedata, shutil, ssl, subprocess, sys, time, wave
 from pathlib import Path
 
 import edge_tts
@@ -92,6 +92,41 @@ def acelerar(pal, pcm, tempo):
     return pal, np.frombuffer(r, dtype=np.float32).copy()
 
 
+def _norm(w):
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+
+def alinear_guion(texto, pal):
+    """Subtítulos con las palabras exactas del guion y los tiempos medidos por Whisper.
+    Whisper a veces escribe números como cifras ("1" ".040") o oye mal ("Alcael"): donde no
+    coincide, se reparte el tramo de tiempo de esas palabras entre las del guion."""
+    guion = texto.split()
+    if not pal:
+        return pal
+    a, b = [_norm(w) for w in guion], [_norm(p["w"]) for p in pal]
+    out = [None] * len(guion)
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):
+                out[i1 + k] = {**pal[j1 + k], "w": guion[i1 + k]}
+        elif op == "replace":
+            t0, t1 = pal[j1]["t"], pal[j2 - 1]["t"] + pal[j2 - 1]["d"]
+            pesos = [max(1, len(a[i])) for i in range(i1, i2)]
+            t = t0
+            for k, i in enumerate(range(i1, i2)):
+                d = (t1 - t0) * pesos[k] / sum(pesos)
+                out[i] = {"t": t, "d": d, "w": guion[i]}
+                t += d
+    # palabras del guion que Whisper no oyó: duración cero pegadas a la anterior
+    for i in range(len(out)):
+        if out[i] is None:
+            prev = out[i - 1] if i else pal[0]
+            fin = prev["t"] + prev["d"] if i else prev["t"]
+            out[i] = {"t": fin, "d": 0.0, "w": guion[i]}
+    return out
+
+
 def voces_clonadas(g, trabajo):
     """Genera todas las frases de una vez con la voz clonada (el modelo se carga una sola vez)."""
     cfg = g["voz_clon"]
@@ -117,7 +152,7 @@ def voces_clonadas(g, trabajo):
         audios = limpias
     res = []
     for fr, a in zip(frases, audios):
-        pal = json.loads(Path(fr["salida"] + ".json").read_text(encoding="utf-8"))
+        pal = alinear_guion(fr["texto"], json.loads(Path(fr["salida"] + ".json").read_text(encoding="utf-8")))
         pcm = _pcm(a)
         if g.get("limpiar_voz"):
             pcm = _filtrar(pcm, "highpass=f=80,agate=threshold=0.02:ratio=4:attack=5:release=120")
