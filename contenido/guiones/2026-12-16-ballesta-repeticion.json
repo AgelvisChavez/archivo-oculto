@@ -100,7 +100,9 @@
       "resaltar": [
         "Japón",
         "1894"
-      ]
+      ],
+      "anio": true,
+      "desde": 1700
     },
     {
       "tipo": "cta",
