@@ -1,4 +1,5 @@
 import { Composition } from "remotion";
+import { Prueba3D } from "./Prueba3D";
 import { calcularMetadatos, FPS, Reel, ReelProps } from "./Reel";
 
 const ejemplo: ReelProps = {
@@ -31,15 +32,18 @@ const ejemplo: ReelProps = {
 
 export const RemotionRoot: React.FC = () => {
   return (
-    <Composition
-      id="Reel"
-      component={Reel}
-      durationInFrames={180}
-      fps={FPS}
-      width={1080}
-      height={1920}
-      defaultProps={ejemplo}
-      calculateMetadata={calcularMetadatos}
-    />
+    <>
+      <Composition
+        id="Reel"
+        component={Reel}
+        durationInFrames={180}
+        fps={FPS}
+        width={1080}
+        height={1920}
+        defaultProps={ejemplo}
+        calculateMetadata={calcularMetadatos}
+      />
+      <Composition id="Prueba3D" component={Prueba3D} durationInFrames={90} fps={FPS} width={1080} height={1920} />
+    </>
   );
 };
