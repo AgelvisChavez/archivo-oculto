@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-15-canon-gustav",
+  "formato": "reel",
+  "paleta": "papel",
+  "etiqueta": "ARMAS RARAS · HISTORIA REAL",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-2-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "categoria": "armas raras de la historia",
+  "titulo": "El cañón más grande que se ha usado en una guerra 💥",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Schwerer_Gustav",
+    "https://nationalinterest.org/node/164940",
+    "https://interestingengineering.com/innovation/schwerer-gustav-the-biggest-cannon-during-wwii"
+  ],
+  "escenas": [
+    {
+      "tipo": "modelo3d",
+      "carpeta": "3d/gustav-escala",
+      "frames": 75,
+      "titulo": "El cañón *gigante*",
+      "sticker": "Mira a la *persona*",
+      "credito": "Recreación 3D ilustrativa",
+      "texto": "Este es el cañón más grande que se ha usado en una guerra. Fíjate en la personita roja.",
+      "resaltar": [
+        "más",
+        "grande",
+        "personita",
+        "roja"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "El *peso*",
+      "numero": 1350,
+      "sufijo": " t",
+      "etiqueta": "sobre *dos vías* de tren",
+      "texto": "Pesaba mil trescientas cincuenta toneladas. Tanto, que necesitaba dos vías de tren al mismo tiempo para moverse.",
+      "resaltar": [
+        "mil",
+        "trescientas",
+        "cincuenta",
+        "dos",
+        "vías"
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/gustav-proyectil.jpg",
+      "credito": "Foto: HawkeyeUK · CC-BY-SA · Flickr",
+      "titulo": "Una bala de *7 toneladas*",
+      "sticker": "47 km de *alcance*",
+      "encuadre": "center 30%",
+      "texto": "Sus proyectiles pesaban hasta siete toneladas… y podía disparar a cuarenta y siete kilómetros.",
+      "resaltar": [
+        "siete",
+        "toneladas",
+        "cuarenta",
+        "siete"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "Para *armarlo*",
+      "numero": 4000,
+      "etiqueta": "hombres y *5 semanas*",
+      "texto": "Para dejarlo listo hacían falta cuatro mil hombres… y cinco semanas de trabajo.",
+      "resaltar": [
+        "cuatro",
+        "mil",
+        "cinco",
+        "semanas"
+      ]
+    },
+    {
+      "tipo": "modelo3d",
+      "carpeta": "3d/gustav-dispara",
+      "frames": 75,
+      "titulo": "Lento pero *brutal*",
+      "sticker": "Sebastopol *1942*",
+      "credito": "Recreación 3D ilustrativa",
+      "texto": "En 1942 disparó en Sebastopol. Apenas un tiro cada media hora o más… y aun así destruyó un depósito de municiones bajo el mar.",
+      "resaltar": [
+        "media",
+        "hora",
+        "bajo",
+        "mar"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Lo hicieron para Francia…",
+      "titulo": "*y llegó tarde*",
+      "sub": "la Línea Maginot ya había caído",
+      "texto": "¿Lo más absurdo? Lo construyeron para atacar las fortalezas de Francia… y cuando estuvo listo, ya no hacía falta.",
+      "resaltar": [
+        "Francia",
+        "listo",
+        "falta"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Genial o *desperdicio*?",
+      "opciones": [
+        {
+          "emoji": "💥",
+          "texto": "Arma *genial*"
+        },
+        {
+          "emoji": "💸",
+          "texto": "*Desperdicio* total"
+        },
+        {
+          "emoji": "🤔",
+          "texto": "Las *dos* cosas"
+        }
+      ],
+      "comentario": "4.000 hombres para un cañón 😳",
+      "texto": "¿Arma genial… o el desperdicio más grande de la guerra? Te leo en los comentarios.",
+      "resaltar": [
+        "genial",
+        "desperdicio"
+      ]
+    }
+  ],
+  "descripcion": "Schwerer Gustav, el cañón de Krupp (1941): unas 1.350 toneladas, proyectiles de hasta 7 toneladas y 47 km de alcance. Necesitó unos 4.000 hombres y 5 semanas para ponerse en posición en Sebastopol (1942). Se diseñó contra la Línea Maginot, pero no estuvo listo a tiempo. Fuentes: Wikipedia, The National Interest, Interesting Engineering. 📷 Proyectil en Chatham Historic Dockyard: HawkeyeUK · CC-BY-SA. Cañón: recreación 3D ilustrativa. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#historia",
+    "#armas",
+    "#segundaguerramundial",
+    "#datoscuriosos",
+    "#viral"
+  ]
+}

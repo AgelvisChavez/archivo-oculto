@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-16-ballesta-repeticion",
+  "formato": "reel",
+  "paleta": "papel",
+  "etiqueta": "ARMAS RARAS · HISTORIA REAL",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "voz_clon": {
+    "referencia": "voces/mi-voz-2-limpia.wav",
+    "exageracion": 0.8,
+    "cfg": 0.3
+  },
+  "tempo": 1.15,
+  "pausa": 0.25,
+  "limpiar_voz": true,
+  "categoria": "armas raras de la historia",
+  "titulo": "La ballesta china que disparaba flechas en ráfaga 🏹",
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Repeating_crossbow",
+    "https://ms.copernicus.org/articles/17/359/2026/",
+    "https://www.worldhistory.org/article/1098/crossbows-in-ancient-chinese-warfare/"
+  ],
+  "escenas": [
+    {
+      "tipo": "modelo3d",
+      "carpeta": "3d/ballesta-dispara",
+      "frames": 75,
+      "bucle": true,
+      "titulo": "Ballesta *en ráfaga*",
+      "sticker": "Hace +2.000 *años*",
+      "credito": "Recreación 3D ilustrativa",
+      "texto": "China tenía una ballesta que disparaba flechas en ráfaga… ¡hace más de dos mil años!",
+      "resaltar": [
+        "ráfaga",
+        "dos",
+        "mil"
+      ]
+    },
+    {
+      "tipo": "modelo3d",
+      "carpeta": "3d/ballesta-gira",
+      "frames": 75,
+      "titulo": "El *truco*",
+      "sticker": "10 flechas *arriba*",
+      "credito": "Recreación 3D ilustrativa",
+      "texto": "El truco: una caja arriba con diez flechas. Movías la palanca atrás y adelante… y salían una tras otra.",
+      "resaltar": [
+        "diez",
+        "flechas",
+        "palanca"
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/ballesta-original.jpg",
+      "credito": "Foto: Gary Lee Todd · CC0",
+      "titulo": "Hallada en una *tumba*",
+      "sticker": "Siglo IV *a.C.*",
+      "texto": "Encontraron una en una tumba del reino de Chu, en China, de hace más de dos mil años.",
+      "resaltar": [
+        "tumba",
+        "Chu"
+      ]
+    },
+    {
+      "tipo": "foto",
+      "foto": "fotos/ballesta-tres-reinos.jpg",
+      "credito": "Foto: Gary Lee Todd · CC0",
+      "titulo": "No la inventó *él*",
+      "sticker": "Zhuge *Liang*",
+      "texto": "Le dicen la ballesta de Zhuge Liang, un estratega famoso… pero la ballesta ya existía siglos antes que él.",
+      "resaltar": [
+        "Zhuge",
+        "Liang",
+        "siglos"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "clave": 1,
+      "subtitulo": "Su *punto débil*",
+      "numero": 70,
+      "sufijo": " m",
+      "etiqueta": "de alcance *efectivo*",
+      "texto": "Su punto débil: solo era efectiva a unos setenta metros. Por eso, a veces, le ponían veneno a las puntas.",
+      "resaltar": [
+        "setenta",
+        "metros",
+        "veneno"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "clave": 2,
+      "subtitulo": "Hasta *cuándo*",
+      "numero": 1894,
+      "etiqueta": "guerra contra *Japón*",
+      "texto": "Y lo más increíble: se siguió usando hasta la guerra contra Japón… en 1894.",
+      "resaltar": [
+        "Japón",
+        "1894"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Cuál *elegirías*?",
+      "opciones": [
+        {
+          "emoji": "🏹",
+          "texto": "La de *ráfaga*"
+        },
+        {
+          "emoji": "🎯",
+          "texto": "Un arco *normal*"
+        },
+        {
+          "emoji": "🛡️",
+          "texto": "Mejor un *escudo*"
+        }
+      ],
+      "comentario": "Diez flechas sin recargar 🤯",
+      "texto": "¿Tú cuál habrías elegido: esta ballesta… o un arco normal? Te leo.",
+      "resaltar": [
+        "ballesta",
+        "arco"
+      ]
+    }
+  ],
+  "descripcion": "La ballesta de repetición china (zhuge nu): un cargador con unas 10 flechas y una palanca para tensar y disparar seguido. Se halló un ejemplar de doble flecha en una tumba de Chu (Jiangling, Hubei) del periodo de los Reinos Combatientes. Alcance efectivo de unos 70 m; se usó hasta la guerra chino-japonesa de 1894-1895. Fuentes: Wikipedia, Mechanical Sciences (2026), World History Encyclopedia. 📷 Fotos: Gary Lee Todd · CC0. Ballesta: recreación 3D ilustrativa. 🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#historia",
+    "#armas",
+    "#china",
+    "#datoscuriosos",
+    "#viral"
+  ]
+}
