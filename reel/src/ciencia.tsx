@@ -495,3 +495,36 @@ export const EscenaEleccion: React.FC<EP> = ({ e }) => {
     </AbsoluteFill>
   );
 };
+
+// Toma 3D renderizada en Blender (secuencia PNG con fondo transparente en public/<carpeta>/0000.png…)
+// Props: carpeta, frames (cuántos PNG), fps3d (fps del render, 15 por defecto), bucle, titulo, sticker, credito
+export const EscenaModelo3D: React.FC<EP> = ({ e }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const primera = e.inicio === 0;
+  const n: number = e.frames ?? 1;
+  const paso = Math.floor((f / fps) * (e.fps3d ?? 15));
+  const idx = e.bucle ? paso % n : Math.min(paso, n - 1);
+  const en = primera ? 1 : interpolate(f, [0, 0.4 * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
+  const golpe = interpolate(f, [0, 0.35 * fps], [primera ? 1.06 : 1, 1], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
+  const flota = Math.sin((f / fps) * 2.2) * 10;
+  return (
+    <AbsoluteFill>
+      <Papel />
+      <div style={{ position: "absolute", top: 150, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: e.tamTitulo ?? 88, lineHeight: 1.04, letterSpacing: "-0.035em", color: C.tinta, scale: golpe }}>
+        <Acentos texto={e.titulo} />
+      </div>
+      <div style={{ position: "absolute", top: 1180, left: 290, width: 500, height: 60, borderRadius: "50%", background: "radial-gradient(closest-side, rgba(0,0,0,0.22), rgba(0,0,0,0))", opacity: en }} />
+      <Img
+        src={staticFile(`${e.carpeta}/${String(idx).padStart(4, "0")}.png`)}
+        style={{ position: "absolute", top: 330, left: 60, width: 960, height: 960, opacity: en, translate: `0px ${(1 - en) * 60 + flota}px` }}
+      />
+      {e.credito ? (
+        <div style={{ position: "absolute", top: 1262, left: 100, right: 100, textAlign: "center", fontFamily: MONO, fontWeight: 500, fontSize: 20, color: C.gris, opacity: en }}>
+          {e.credito}
+        </div>
+      ) : null}
+      {e.sticker ? <Sticker texto={e.sticker} desde={Math.min(1.2, e.dur * 0.35)} x={e.stickerX ?? 600} y={1120} giro={-5} rojo /> : null}
+    </AbsoluteFill>
+  );
+};
