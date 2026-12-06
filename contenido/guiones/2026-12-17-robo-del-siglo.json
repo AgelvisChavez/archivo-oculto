@@ -29,13 +29,14 @@
         "millones",
         "policía",
         "puerta"
-      ]
+      ],
+      "credito": "Recreación 3D ilustrativa"
     },
     {
-      "tipo": "numero",
-      "titulo": "Los *rehenes*",
-      "numero": 23,
-      "etiqueta": "rehenes y *cientos* de policías",
+      "tipo": "titulo",
+      "pre": "Buenos Aires, 2006",
+      "titulo": "*23 rehenes*",
+      "sub": "y cientos de policías afuera",
       "texto": "Buenos Aires, 2006. Seis tipos entran a un banco, toman veintitrés rehenes, y afuera se juntan cientos de policías. Todo el país lo está viendo en vivo.",
       "resaltar": [
         "veintitrés",
@@ -45,10 +46,10 @@
       ]
     },
     {
-      "tipo": "icono",
-      "icono": "🍕",
-      "titulo": "Pizza y *cumpleaños*",
-      "sticker": "Todo a *propósito*",
+      "tipo": "titulo",
+      "pre": "Negociaban lento…",
+      "titulo": "*a propósito*",
+      "sub": "pizzas y feliz cumpleaños 🍕",
       "texto": "Y empiezan a negociar. Pero ojo, negocian lento, a propósito. Piden pizzas para los rehenes… y hasta le cantan el feliz cumpleaños a una de ellas.",
       "resaltar": [
         "lento",
@@ -69,7 +70,8 @@
         "bóveda",
         "ciento",
         "cuarenta"
-      ]
+      ],
+      "credito": "Recreación 3D ilustrativa"
     },
     {
       "tipo": "titulo",
@@ -96,7 +98,8 @@
         "botes",
         "inflables",
         "debajo"
-      ]
+      ],
+      "credito": "Recreación 3D ilustrativa"
     },
     {
       "tipo": "nota",
