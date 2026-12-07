@@ -1,6 +1,6 @@
 // Escenas de estilo cinematográfico (historias de crimen y misterio): imagen a pantalla completa y notas.
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, MONO, SANS, SERIF } from "./tema";
 import { EP, Sticker } from "./escenas";
 
@@ -115,6 +115,33 @@ export const EscenaClave: React.FC<EP> = ({ e }) => {
           {e.revela ?? "En serio."}
         </div>
       ) : null}
+    </AbsoluteFill>
+  );
+};
+
+// Fondo de tensión para escenas de texto: luces de patrulla rojo/azul que parpadean, viñeta y grano de película.
+export const Sirenas: React.FC<{ intensidad?: number }> = ({ intensidad = 1 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const ciclo = Math.floor((f / fps) * 6) % 6; // patrón rojo-rojo-azul-azul-apagado-apagado
+  const rojo = (ciclo === 0 || ciclo === 1 ? 1 : 0.12) * intensidad;
+  const azul = (ciclo === 2 || ciclo === 3 ? 1 : 0.12) * intensidad;
+  const respira = 0.85 + 0.15 * Math.sin(f / 9);
+  const gx = Math.floor(random(`g${f}`) * 200), gy = Math.floor(random(`h${f}`) * 200);
+  return (
+    <AbsoluteFill style={{ background: "#050507" }}>
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 0% 35%, rgba(255,30,40,${0.55 * rojo * respira}) 0%, rgba(255,30,40,0) 55%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 100% 30%, rgba(40,90,255,${0.6 * azul * respira}) 0%, rgba(40,90,255,0) 55%)` }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.55) 60%, rgba(0,0,0,0.9) 100%)" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 35%, rgba(0,0,0,0.75) 100%)" }} />
+      <AbsoluteFill
+        style={{
+          opacity: 0.13,
+          mixBlendMode: "overlay",
+          backgroundImage: "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\")",
+          backgroundPosition: `${gx}px ${gy}px`,
+        }}
+      />
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,187 @@
+{
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "ROBOS REALES · CASO VERIFICADO",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "velocidad": 1.0,
+  "tempo": 1.0,
+  "solo_voz": true,
+  "categoria": "robos reales",
+  "id": "2026-12-20-robo-securitas",
+  "titulo": "Te para la policía… pero no son policías 🚨 (53 millones de libras)",
+  "escenas": [
+    {
+      "tipo": "titulo",
+      "pre": "Imagina esto…",
+      "titulo": "*Te para la policía*",
+      "sub": "pero no son policías 🚨",
+      "texto": "Imagina que vas manejando de noche… te para la policía, te esposan… pero no son policías.",
+      "resaltar": [
+        "policía",
+        "no"
+      ],
+      "ambiente": "sirenas"
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Inglaterra, 2006",
+      "titulo": "*El gerente*",
+      "sub": "de un depósito lleno de efectivo 💷",
+      "texto": "Inglaterra, dos mil seis. Le pasó al gerente de un depósito lleno de efectivo. Lo suben a un auto… y se lo llevan.",
+      "resaltar": [
+        "gerente",
+        "efectivo"
+      ],
+      "ambiente": "sirenas"
+    },
+    {
+      "tipo": "nota",
+      "titulo": "Mientras tanto, *en su casa*",
+      "nota": "Señora, su esposo tuvo un accidente…",
+      "escribir": 2.2,
+      "sticker": "Falsos *policías*",
+      "texto": "Y mientras tanto, otros dos falsos policías tocan la puerta de su casa. Le dicen a su esposa que él tuvo un accidente…",
+      "resaltar": [
+        "falsos",
+        "accidente"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Y se los llevan",
+      "titulo": "*A ella y a su hijo*",
+      "sub": "a punta de pistola",
+      "texto": "y se la llevan a ella… y a su hijo pequeño. Todos a punta de pistola.",
+      "resaltar": [
+        "hijo",
+        "pistola"
+      ],
+      "ambiente": "sirenas"
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Con su familia secuestrada…",
+      "titulo": "*Sin opción*",
+      "sub": "tenía que abrirles la puerta 🔓",
+      "texto": "Y con su familia en manos de la banda… el gerente ya no tenía opción. Tenía que abrirles la puerta.",
+      "resaltar": [
+        "familia",
+        "opción"
+      ],
+      "ambiente": "sirenas"
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/securitas-libras.jpg",
+      "contener": true,
+      "altoFoto": 700,
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "titulo": "*53 millones* de libras",
+      "sticker": "14 empleados *atados*",
+      "credito": "Foto ilustrativa: Images_of_Money · CC BY · Flickr",
+      "texto": "Esa noche entran al depósito, atan a catorce empleados… y cargan un camión con cincuenta y tres millones de libras.",
+      "resaltar": [
+        "catorce",
+        "millones"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Y ojo…",
+      "titulo": "*Dejaron 154 millones*",
+      "sub": "porque ya no les cabían 🚚",
+      "texto": "¿Y sabes qué? Según la prensa inglesa, dejaron otros ciento cincuenta millones… porque ya no les cabían en el camión.",
+      "resaltar": [
+        "ciento",
+        "cabían"
+      ],
+      "ambiente": "sirenas"
+    },
+    {
+      "tipo": "titulo",
+      "pre": "2:15 de la mañana",
+      "titulo": "*Se fueron*",
+      "sub": "y nadie salió herido",
+      "texto": "A las dos y cuarto de la mañana se fueron. Y por suerte, nadie salió herido.",
+      "resaltar": [
+        "dos",
+        "herido"
+      ],
+      "ambiente": "sirenas",
+      "intensidad": 0.5
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Cayeron en días… pero",
+      "titulo": "*32 millones*",
+      "sub": "siguen sin aparecer",
+      "texto": "A varios los atraparon en días, con penas de hasta cadena perpetua. Pero treinta y dos millones… siguen sin aparecer.",
+      "resaltar": [
+        "perpetua",
+        "treinta"
+      ],
+      "ambiente": "sirenas",
+      "intensidad": 0.5
+    },
+    {
+      "tipo": "eleccion",
+      "titulo": "¿Tú qué *harías*?",
+      "oscuro": true,
+      "tElegir": 0.7,
+      "opciones": [
+        {
+          "emoji": "🔓",
+          "texto": "Abro *la puerta*"
+        },
+        {
+          "emoji": "🎲",
+          "texto": "Me *arriesgo*"
+        }
+      ],
+      "texto": "¿Tú qué habrías hecho en su lugar: abrir la puerta… o arriesgarte? Te leo en los comentarios.",
+      "resaltar": [
+        "abrir",
+        "arriesgarte"
+      ]
+    }
+  ],
+  "descripcion": "Falsos policías secuestraron al gerente de un depósito de efectivo y a su familia para obligarlo a abrirles la puerta. El robo de efectivo más grande de la historia británica (Tonbridge, 2006). ¿Tú qué habrías hecho? 👇\n\n🤖 Animación y voz creadas con IA. Foto ilustrativa: Images_of_Money (CC BY).",
+  "hashtags": [
+    "#robo",
+    "#truecrime",
+    "#inglaterra",
+    "#historiasreales",
+    "#crimenesreales",
+    "#misterio",
+    "#heist",
+    "#securitas"
+  ],
+  "fuentes": [
+    {
+      "nombre": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Securitas_depot_robbery"
+    },
+    {
+      "nombre": "Kent Police",
+      "url": "https://www.kent.police.uk/news/kent/latest/policing-news/solving-securitas---the-uks-biggest-cash-robbery/"
+    },
+    {
+      "nombre": "History.com",
+      "url": "https://www.history.com/this-day-in-history/february-22/gang-commits-largest-robbery-in-british-history"
+    },
+    {
+      "nombre": "Irish Times",
+      "url": "https://www.irishtimes.com/news/gang-guilty-of-britain-s-biggest-heist-1.817855"
+    },
+    {
+      "nombre": "KentOnline (154 millones)",
+      "url": "https://www.kentonline.co.uk/kent/news/amp/securitas-raiders-left-154m-be-a30391/"
+    },
+    {
+      "nombre": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2006/2/26/uk-cash-heist-probe-deepens"
+    }
+  ]
+}

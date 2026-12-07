@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, C, CabeceraClave, formatoNumero, Grano, MONO, Oscuro, Papel, SANS, SERIF, suave, useEntrada } from "./tema";
 import { FIGURAS, Persona, Pterosaurio } from "./figuras";
-import { EscenaCine, EscenaClave, EscenaNota } from "./cine";
+import { EscenaCine, EscenaClave, EscenaNota, Sirenas } from "./cine";
 import { EscenaCerebro, EscenaEleccion, EscenaFoto, EscenaModelo3D, EscenaIcono, EscenaLavadora, EscenaOnda } from "./ciencia";
 
 export type Palabra = { t: number; d: number; w: string; clave: boolean };
@@ -191,7 +191,7 @@ export const EscenaTitulo: React.FC<EP> = ({ e }) => {
   const linea = interpolate(f, [0.5 * fps, 1.1 * fps], [0, 1], { ...clamp, easing: suave });
   return (
     <AbsoluteFill>
-      <Oscuro />
+      {e.ambiente === "sirenas" ? <Sirenas intensidad={e.intensidad ?? 1} /> : <Oscuro />}
       {e.pre ? <Titular texto={e.pre} tam={52} color="#f2f2f2" top={470} /> : null}
       <Titular texto={e.titulo} tam={128} color="#fff" top={e.pre ? 560 : 520} desde={0.15} />
       <div style={{ position: "absolute", top: 900, left: 340, width: 400 * linea, height: 6, background: C.rojo, borderRadius: 3 }} />
