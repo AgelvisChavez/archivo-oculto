@@ -135,7 +135,7 @@ def narracion_continua(g, trabajo):
     texto = " ".join(e["texto"] for e in g["escenas"])
     conf = {"motor": motor, "texto": texto, "voz": g.get("voz"), "velocidad": g.get("velocidad"),
             "modelo": g.get("modelo_voz"), "estilo": g.get("estilo_voz")}
-    ruta_conf, audio = trabajo / "toma.json", trabajo / ("toma.wav" if motor in ("gemini", "kokoro") else "toma.mp3")
+    ruta_conf, audio = trabajo / "toma.json", trabajo / ("toma.wav" if motor in ("gemini", "kokoro", "qwen") else "toma.mp3")
     ruta_pal = Path(str(audio) + ".json")
     nuevo = json.dumps(conf, ensure_ascii=False)
     if ruta_conf.exists() and ruta_conf.read_text(encoding="utf-8") == nuevo and ruta_pal.exists():
@@ -146,6 +146,20 @@ def narracion_continua(g, trabajo):
             extra = {k: v for k, v in (("voz", g.get("voz")), ("modelo", g.get("modelo_voz")), ("estilo", g.get("estilo_voz"))) if v}
             voz_gemini.narrar(texto, audio, **extra)
             subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
+        elif motor == "qwen":
+            (trabajo / "toma.txt").write_text(texto, encoding="utf-8")
+            extra = []
+            if g.get("estilo_voz"):
+                (trabajo / "estilo.txt").write_text(g["estilo_voz"], encoding="utf-8"); extra = [str(trabajo / "estilo.txt")]
+            esperadas = len(texto.split())
+            for intento in range(4):  # el modelo a veces se salta una frase: se comprueba con la transcripción
+                subprocess.run([os.environ.get("QWEN_PY") or _python_env("qwen-env"), "-m", "modulos.voz_qwen",
+                                str(trabajo / "toma.txt"), str(audio), *extra], cwd=RAIZ, check=True)
+                subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
+                oidas = len(json.loads(ruta_pal.read_text(encoding="utf-8")))
+                print(f"   voz qwen intento {intento + 1}: {oidas}/{esperadas} palabras")
+                if oidas >= esperadas * 0.95:
+                    break
         elif motor == "kokoro":
             (trabajo / "toma.txt").write_text(texto, encoding="utf-8")
             subprocess.run([os.environ.get("KOKORO_PY") or _python_env("kokoro-env"), "-m", "modulos.voz_kokoro",
@@ -253,6 +267,56 @@ def musica(dur, bpm=104, semilla=1):
     return (m * fade).astype(np.float32)
 
 
+def musica_suspenso(dur, golpes=(), semilla=3):
+    """Fondo de tensión para historias de crimen: dron grave que respira, pulso tipo latido que se acelera
+    hacia el final, cuerdas altas disonantes y un golpe grave (boom) en los segundos indicados en `golpes`."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    rng = np.random.default_rng(semilla)
+    m = np.zeros(n, np.float32)
+    # dron: La grave + quinta + semitono disonante, con trémolo lento
+    lfo = 0.6 + 0.4 * np.sin(2 * np.pi * 0.07 * t)
+    dron = (np.sin(2 * np.pi * 55 * t) + 0.6 * np.sin(2 * np.pi * 82.4 * t) + 0.25 * np.sin(2 * np.pi * 116.5 * t)
+            + 0.15 * np.sin(2 * np.pi * 110 * t + 0.3 * np.sin(2 * np.pi * 0.2 * t)))
+    m += (dron * lfo * 0.05).astype(np.float32)
+    # aire / ruido filtrado muy bajo
+    ruido = np.convolve(rng.standard_normal(n), np.ones(60) / 60, mode="same")
+    m += (ruido * 0.05 * lfo).astype(np.float32)
+    # cuerdas altas disonantes que entran a la mitad
+    alto = (np.sin(2 * np.pi * 880 * t) + np.sin(2 * np.pi * 932.3 * t)) * np.clip((t - dur * 0.35) / 8, 0, 1)
+    m += (alto * 0.006 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.5 * t))).astype(np.float32)
+    # latido: doble golpe grave, de 62 a 92 pulsos por minuto
+    ll = int(0.16 * SR); lt = np.arange(ll) / SR
+    lat = (np.sin(2 * np.pi * (48 + 40 * np.exp(-lt * 25)) * lt) * np.exp(-lt * 18)).astype(np.float32)
+    x = 0.8
+    while x < dur - 1:
+        bpm = 62 + 30 * (x / dur)
+        for off, vol in ((0, 0.5), (0.22, 0.32)):
+            a = int((x + off) * SR)
+            if a < n:
+                m[a:a + ll] += lat[: n - a] * vol
+        x += 60 / bpm
+    # golpes graves (boom + cola) en los giros
+    bl = int(2.2 * SR); bt = np.arange(bl) / SR
+    boom = (np.sin(2 * np.pi * (38 + 60 * np.exp(-bt * 8)) * bt) * np.exp(-bt * 2.2)
+            + np.convolve(rng.standard_normal(bl), np.ones(200) / 200, mode="same") * np.exp(-bt * 4) * 0.6)
+    for s in golpes:
+        a = int(s * SR)
+        if 0 <= a < n:
+            m[a:a + bl] += (boom[: n - a] * 0.7).astype(np.float32)
+    fade = np.minimum(1, np.minimum(t / 1.0, (dur - t) / 2.0))
+    return (m * fade).astype(np.float32)
+
+
+def bajo_la_voz(fondo, voz, cuanto=0.55):
+    """Baja el fondo cuando hay voz (ducking) para que la narración siempre se entienda."""
+    v = np.abs(voz[: len(fondo)])
+    env = np.convolve(v, np.ones(int(0.25 * SR)) / int(0.25 * SR), mode="same")
+    env = np.clip(env / (env.max() + 1e-9) * 4, 0, 1)
+    if len(env) < len(fondo):
+        env = np.pad(env, (0, len(fondo) - len(env)))
+    return fondo * (1 - cuanto * env)
+
+
 def whoosh(dur=0.32, semilla=2):
     n = int(dur * SR)
     r = np.random.default_rng(semilla).standard_normal(n)
@@ -284,7 +348,7 @@ def crear(ruta_guion):
             p["clave"] = norm(p["w"]) in claves
         return {k: v for k, v in e.items() if k not in ("texto", "resaltar")}
 
-    if g.get("motor_voz") in ("gemini", "edge", "kokoro"):
+    if g.get("motor_voz") in ("gemini", "edge", "kokoro", "qwen"):
         # una sola toma para todo el guion
         pal, pcm = narracion_continua(g, trabajo)
         pal, pcm = acelerar(pal, pcm, g.get("tempo", 1.0))
@@ -316,7 +380,10 @@ def crear(ruta_guion):
             a = int(e["inicio"] * SR)
             w = whoosh(semilla=i); b = max(0, a - len(w) // 2)
             pista[b:b + len(w)] += w[: n - b] * 0.5
-    if not g.get("solo_voz"):
+    if g.get("musica") == "suspenso":
+        golpes = [e["inicio"] for e in escenas if e.get("golpe")]
+        pista += bajo_la_voz(musica_suspenso(n / SR, golpes)[:n], pista) * g.get("vol_musica", 0.9)
+    elif not g.get("solo_voz"):
         pista += musica(n / SR)[:n] * 0.6
     pista /= max(1.0, float(np.abs(pista).max()) / 0.95)
     guardar_wav(pub / "audio.wav", pista)
