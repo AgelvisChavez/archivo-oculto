@@ -10,3 +10,6 @@ uv venv -q -p 3.11 .enh-env
 VIRTUAL_ENV=.enh-env uv pip install -q --index-strategy unsafe-best-match \
   --extra-index-url https://download.pytorch.org/whl/cpu resemble-enhance
 echo "voz: instalado"
+# Voz de narración principal: Kokoro-82M (voz em_santa)
+command -v espeak-ng >/dev/null || sudo apt-get install -y espeak-ng || true
+[ -x .kokoro-env/bin/python ] || { uv venv -q -p 3.11 .kokoro-env && VIRTUAL_ENV=.kokoro-env uv pip install -q kokoro soundfile; }

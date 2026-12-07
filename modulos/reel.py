@@ -1,6 +1,6 @@
 """Reel estilo editorial (motion graphics 2D con Remotion).
 
-Genera la voz con tiempos por palabra. Con "motor_voz": "gemini" o "edge" todo el guion se narra de
+Genera la voz con tiempos por palabra. Con "motor_voz": "kokoro", "gemini" o "edge" todo el guion se narra de
 una sola toma y se corta en escenas; si no, se genera escena por escena (edge-tts o voz clonada). Mide la duración,
 arma el audio completo (voz + música de fondo + whooshes en los cortes) y renderiza el video con
 el proyecto Remotion de la carpeta reel/.
@@ -135,7 +135,7 @@ def narracion_continua(g, trabajo):
     texto = " ".join(e["texto"] for e in g["escenas"])
     conf = {"motor": motor, "texto": texto, "voz": g.get("voz"), "velocidad": g.get("velocidad"),
             "modelo": g.get("modelo_voz"), "estilo": g.get("estilo_voz")}
-    ruta_conf, audio = trabajo / "toma.json", trabajo / ("toma.wav" if motor == "gemini" else "toma.mp3")
+    ruta_conf, audio = trabajo / "toma.json", trabajo / ("toma.wav" if motor in ("gemini", "kokoro") else "toma.mp3")
     ruta_pal = Path(str(audio) + ".json")
     nuevo = json.dumps(conf, ensure_ascii=False)
     if ruta_conf.exists() and ruta_conf.read_text(encoding="utf-8") == nuevo and ruta_pal.exists():
@@ -145,6 +145,12 @@ def narracion_continua(g, trabajo):
             from modulos import voz_gemini
             extra = {k: v for k, v in (("voz", g.get("voz")), ("modelo", g.get("modelo_voz")), ("estilo", g.get("estilo_voz"))) if v}
             voz_gemini.narrar(texto, audio, **extra)
+            subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
+        elif motor == "kokoro":
+            (trabajo / "toma.txt").write_text(texto, encoding="utf-8")
+            subprocess.run([os.environ.get("KOKORO_PY") or _python_env("kokoro-env"), "-m", "modulos.voz_kokoro",
+                            str(trabajo / "toma.txt"), str(audio), g.get("voz") or "em_santa", str(g.get("velocidad") or 1.0)],
+                           cwd=RAIZ, check=True)
             subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
         else:
             for i in range(4):
@@ -278,7 +284,7 @@ def crear(ruta_guion):
             p["clave"] = norm(p["w"]) in claves
         return {k: v for k, v in e.items() if k not in ("texto", "resaltar")}
 
-    if g.get("motor_voz") in ("gemini", "edge"):
+    if g.get("motor_voz") in ("gemini", "edge", "kokoro"):
         # una sola toma para todo el guion
         pal, pcm = narracion_continua(g, trabajo)
         pal, pcm = acelerar(pal, pcm, g.get("tempo", 1.0))

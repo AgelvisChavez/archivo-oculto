@@ -145,7 +145,7 @@ export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, pal
   const { fps } = useVideoConfig();
   const t = f / fps;
   const actual = escenaActual(escenas, t);
-  const oscuro = ESCENAS_OSCURAS.has(actual.tipo);
+  const oscuro = ESCENAS_OSCURAS.has(actual.tipo) || !!actual.oscuro;
   const claves = escenas.filter((e) => e.clave).length;
   const palabras = escenas.flatMap((e) => e.palabras.map((p) => ({ ...p, t: p.t + e.inicio })));
   return (

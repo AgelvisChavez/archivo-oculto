@@ -8,10 +8,12 @@ Estas reglas mandan sobre cualquier otra guía más vieja del repo.
   (`"motor_voz": "gemini"` o `"edge"` en el guion). Nada de generar frase por frase con pausas.
 - **Ritmo ~180-195 palabras por minuto.** Con Gemini se pide en la dirección de actuación; si hace falta,
   `"tempo": 1.05-1.15`. Con edge, `"velocidad": "+30%"` aprox.
-- **Motor por defecto: Gemini TTS** (`modulos/voz_gemini.py`), pago por uso, centavos por video.
-  Campos opcionales: `"voz"` (voz de Gemini, ej. "Puck", "Fenrir", "Charon"), `"modelo_voz"`, `"estilo_voz"`.
-  Necesita la clave de Google AI Studio guardada como secreto de red (nunca en el repo ni en el chat).
-- Sin la clave, el respaldo es edge-tts en una sola toma. La voz clonada queda solo para pruebas.
+- **Motor por defecto: Kokoro, voz `em_santa`** (`"motor_voz": "kokoro", "voz": "em_santa", "velocidad": 1.0`).
+  Gratis, sin límite, corre en el propio servidor (~20 s por video). Elegida por el dueño en dic. 2026.
+  Kokoro no actúa emociones: el suspenso se escribe en el guion con "…" y comas.
+  Instalación: `herramientas/instalar_voz.sh` (crea `.kokoro-env`).
+- Alternativas: Gemini TTS (`"motor_voz": "gemini"`, necesita clave) o edge-tts (`"edge"`). La voz clonada queda solo para pruebas.
+- Historias de crimen: fondo oscuro en todas las escenas (en `eleccion`, `"oscuro": true`).
 
 ## Guion
 - **Escrito como se habla, no como se lee.** Frases encadenadas con "y", "pero", "porque", "o sea", "pero ojo",

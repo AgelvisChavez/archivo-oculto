@@ -449,10 +449,12 @@ export const EscenaEleccion: React.FC<EP> = ({ e }) => {
   const tElegir = (e.tElegir ?? 0.65) * e.dur;
   const marca = interpolate(f, [tElegir * fps, (tElegir + 0.3) * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.34, 1.56, 0.64, 1) });
   const reloj = Math.max(0, Math.ceil(tElegir - f / fps));
+  const os = !!e.oscuro; // versión nocturna para las historias de crimen
+  const tinta = os ? "#fff" : C.tinta;
   return (
     <AbsoluteFill>
-      <Papel />
-      <div style={{ position: "absolute", top: 190, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 88, lineHeight: 1.04, letterSpacing: "-0.035em", color: C.tinta }}>
+      {os ? <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 40%, #2a2522 0%, #0b0a09 70%)" }} /> : <Papel />}
+      <div style={{ position: "absolute", top: 190, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 88, lineHeight: 1.04, letterSpacing: "-0.035em", color: tinta }}>
         <Acentos texto={e.titulo} />
       </div>
       <div style={{ position: "absolute", top: 430, width: "100%", textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 34, color: marca > 0 ? C.rojo : C.gris }}>
@@ -474,11 +476,11 @@ export const EscenaEleccion: React.FC<EP> = ({ e }) => {
                 display: "flex",
                 alignItems: "center",
                 gap: 30,
-                background: activa > 0.5 ? C.rojo : "#fff",
-                color: activa > 0.5 ? "#fff" : C.tinta,
+                background: activa > 0.5 ? C.rojo : os ? "#1c1916" : "#fff",
+                color: activa > 0.5 ? "#fff" : tinta,
                 borderRadius: 30,
                 padding: "42px 44px",
-                border: `4px solid ${activa > 0.5 ? C.rojo : C.tinta}`,
+                border: `4px solid ${activa > 0.5 ? C.rojo : os ? "#ffffff55" : C.tinta}`,
                 boxShadow: "0 20px 50px rgba(0,0,0,0.15)",
                 position: "relative",
               }}

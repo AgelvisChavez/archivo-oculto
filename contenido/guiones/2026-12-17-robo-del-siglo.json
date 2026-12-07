@@ -3,9 +3,9 @@
   "formato": "reel",
   "paleta": "ambar",
   "etiqueta": "ROBOS REALES · CASO VERIFICADO",
-  "motor_voz": "edge",
-  "voz": "es-MX-JorgeNeural",
-  "velocidad": "+30%",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "velocidad": 1.0,
   "tempo": 1.0,
   "solo_voz": true,
   "categoria": "robos reales",
@@ -142,7 +142,8 @@
       "resaltar": [
         "genios",
         "ladrones"
-      ]
+      ],
+      "oscuro": true
     }
   ],
   "descripcion": "El 'robo del siglo' al Banco Río de Acassuso (San Isidro, Argentina), 13 de enero de 2006: 23 rehenes, unas 7 horas de negociación, más de 140 cajas de seguridad vaciadas y la fuga por un túnel hacia los desagües en botes inflables. Dejaron armas de juguete y una nota. El botín se estimó en unos 19 millones de dólares. La banda cayó tras la denuncia de la esposa de uno de los integrantes. Fuentes: La Capital (Mar del Plata), El Cronista, Cadena 3 / Noticias Argentinas, El Financiero. Escenas: recreación 3D ilustrativa. 🤖 Animación y voz creadas con IA.",
