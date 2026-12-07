@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, C, CabeceraClave, formatoNumero, Grano, MONO, Oscuro, Papel, SANS, SERIF, suave, useEntrada } from "./tema";
 import { FIGURAS, Persona, Pterosaurio } from "./figuras";
-import { EscenaCine, EscenaNota } from "./cine";
+import { EscenaCine, EscenaClave, EscenaNota } from "./cine";
 import { EscenaCerebro, EscenaEleccion, EscenaFoto, EscenaModelo3D, EscenaIcono, EscenaLavadora, EscenaOnda } from "./ciencia";
 
 export type Palabra = { t: number; d: number; w: string; clave: boolean };
@@ -547,7 +547,8 @@ export const ESCENAS: Record<string, React.FC<EP>> = {
   cine: EscenaCine,
   nota: EscenaNota,
   eleccion: EscenaEleccion,
+  clave: EscenaClave,
 };
 
-export const ESCENAS_OSCURAS = new Set(["titulo", "explicacion", "cine", "nota"]);
+export const ESCENAS_OSCURAS = new Set(["titulo", "explicacion", "cine", "nota", "clave"]);
 export { SERIF };

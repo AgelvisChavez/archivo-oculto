@@ -19,7 +19,17 @@ export const EscenaCine: React.FC<EP> = ({ e }) => {
   const golpe = interpolate(f, [0, 0.4 * fps], [1.08, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
   return (
     <AbsoluteFill style={{ background: "#050505" }}>
-      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: e.encuadre ?? "center", scale: zoom, opacity: entra }} />
+      {e.contener ? (
+        // foto horizontal: completa en el centro, con la misma foto desenfocada de fondo
+        <>
+          <Img src={staticFile(src)} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover", filter: "blur(40px) brightness(0.45)", scale: 1.2, opacity: entra }} />
+          <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
+            <Img src={staticFile(src)} style={{ width: "100%", height: e.altoFoto ?? 900, objectFit: "cover", objectPosition: e.encuadre ?? "center", scale: zoom, opacity: entra, boxShadow: "0 30px 80px rgba(0,0,0,0.7)" }} />
+          </AbsoluteFill>
+        </>
+      ) : (
+        <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: e.encuadre ?? "center", scale: zoom, opacity: entra }} />
+      )}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0) 28%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.85) 78%, rgba(0,0,0,0.9) 100%)" }} />
       {e.titulo ? (
         <div style={{ position: "absolute", top: 150, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: e.tamTitulo ?? 92, lineHeight: 1.02, letterSpacing: "-0.035em", color: "#fff", scale: golpe, textShadow: "0 6px 30px rgba(0,0,0,0.6)" }}>
@@ -74,3 +84,37 @@ export const EscenaNota: React.FC<EP> = ({ e }) => {
   );
 };
 
+
+// Pantalla de inicio de sesión donde se escribe una contraseña (ej. el caso "LOUVRE").
+export const EscenaClave: React.FC<EP> = ({ e }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const clave: string = e.contrasena ?? "";
+  const ini = (e.tEscribir ?? 0.45) * e.dur;
+  const n = Math.floor(interpolate(f, [ini * fps, (ini + 0.12 * clave.length) * fps], [0, clave.length], clamp));
+  const ver = interpolate(f, [(ini + 0.12 * clave.length + 0.35) * fps, (ini + 0.12 * clave.length + 0.6) * fps], [0, 1], clamp);
+  const entra = interpolate(f, [0, 0.4 * fps], [0, 1], { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) });
+  const campo: React.CSSProperties = { background: "#0b0f0c", border: "3px solid #2f4a37", borderRadius: 14, padding: "26px 30px", fontFamily: MONO, fontSize: 52, color: "#7CFFA0", letterSpacing: "0.12em", minHeight: 70 };
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 40%, #13201a 0%, #050806 70%)" }}>
+      {e.titulo ? (
+        <div style={{ position: "absolute", top: 160, left: 70, right: 70, textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 84, lineHeight: 1.04, letterSpacing: "-0.035em", color: "#fff" }}>
+          <Acentos texto={e.titulo} />
+        </div>
+      ) : null}
+      <div style={{ position: "absolute", top: 470, left: 110, right: 110, background: "#111813", border: "3px solid #2f4a37", borderRadius: 24, padding: 50, opacity: entra, translate: `0px ${(1 - entra) * 60}px`, boxShadow: "0 40px 90px rgba(0,0,0,0.7)" }}>
+        <div style={{ fontFamily: MONO, fontSize: 30, color: "#7CFFA0aa", marginBottom: 34 }}>{e.sistema ?? "SERVIDOR DE VIDEOVIGILANCIA"}</div>
+        <div style={{ fontFamily: MONO, fontSize: 28, color: "#ffffff80", marginBottom: 10 }}>CONTRASEÑA</div>
+        <div style={campo}>
+          {ver > 0.5 ? clave : "•".repeat(n)}
+          <span style={{ opacity: Math.floor(f / 8) % 2 === 0 ? 1 : 0 }}>▌</span>
+        </div>
+      </div>
+      {ver > 0 ? (
+        <div style={{ position: "absolute", top: 930, width: "100%", textAlign: "center", fontFamily: SANS, fontWeight: 800, fontSize: 64, color: "#ff3b30", opacity: ver, scale: 1.3 - 0.3 * ver }}>
+          {e.revela ?? "En serio."}
+        </div>
+      ) : null}
+    </AbsoluteFill>
+  );
+};

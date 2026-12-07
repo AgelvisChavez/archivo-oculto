@@ -85,5 +85,30 @@
     "credito": "Imagen ilustrativa generada con IA (Canva)",
     "fuente": "Canva",
     "licencia": "ia"
+  },
+  "louvre-noche.jpg": {
+    "credito": "Foto: mariordo59 · CC BY-SA · Flickr",
+    "fuente": "https://www.flickr.com/photos/mariordo59/27196060927",
+    "licencia": "by-sa"
+  },
+  "louvre-sena.jpg": {
+    "credito": "Foto: Jorge Lascar · CC BY · Flickr",
+    "fuente": "https://www.flickr.com/photos/jlascar/22474718165",
+    "licencia": "by"
+  },
+  "louvre-galeria-apolo.jpg": {
+    "credito": "Foto: Wilfredo R. Rodríguez Hernández · CC0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon_(Louvre).jpg",
+    "licencia": "cc0"
+  },
+  "louvre-joyas-corona.jpg": {
+    "credito": "Foto: Michael Reeve · CC BY-SA · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:French-crown-jewels.jpg",
+    "licencia": "by-sa"
+  },
+  "louvre-diadema-eugenia.jpg": {
+    "credito": "Foto: Pedemann · CC BY-SA · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Diadem_Eugenie_Louvre.jpg",
+    "licencia": "by-sa"
   }
 }
