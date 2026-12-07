@@ -100,8 +100,13 @@
       "fb_link": "https://www.facebook.com/reel/1123931400406459"
     },
     "2026-12-09-miel-no-caduca": {
-      "estado": "aprobado",
-      "enviado": "2026-12-05T12:40:44.323354-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-05T12:40:44.323354-06:00",
+      "media_id": "17977178874190350",
+      "link": "https://www.instagram.com/reel/DgpgScGIiuG/",
+      "publicado": "2026-12-07T07:10:59.240654-06:00",
+      "fb_id": "1418160576845723",
+      "fb_link": "https://www.facebook.com/reel/1418160576845723"
     },
     "2026-12-10-arboles-estrellas": {
       "estado": "aprobado",
@@ -217,11 +222,19 @@
       "hora": "2026-12-06T21:15:40-06:00",
       "media_id": "18130914239486123",
       "programado": false
+    },
+    {
+      "fecha": "2026-12-07",
+      "turno": "07:00",
+      "video": "2026-12-09-miel-no-caduca",
+      "hora": "2026-12-07T07:10:59-06:00",
+      "media_id": "17977178874190350",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-07T06:40:16-06:00",
+    "hora": "2026-12-07T07:10:13-06:00",
     "actualizaciones": 0,
     "botones": []
   }
