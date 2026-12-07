@@ -1,0 +1,203 @@
+{
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "ROBOS REALES · CASO VERIFICADO",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "velocidad": 1.0,
+  "tempo": 1.0,
+  "solo_voz": true,
+  "categoria": "robos reales",
+  "id": "2026-12-18-robo-louvre",
+  "titulo": "Robaron el Louvre en 7 minutos (y la contraseña era LOUVRE)",
+  "escenas": [
+    {
+      "tipo": "cine",
+      "foto": "fotos/louvre-noche.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "titulo": "¿Te robarías *88 millones*… en 7 minutos?",
+      "sticker": "Louvre · *2025*",
+      "credito": "Foto: mariordo59 · CC BY-SA · Flickr",
+      "texto": "¿Serías capaz de robar ochenta y ocho millones de euros… en siete minutos? Porque cuatro tipos lo hicieron. En el Louvre. Un domingo a las nueve y media, con el museo abierto.",
+      "resaltar": [
+        "capaz",
+        "millones",
+        "Louvre"
+      ],
+      "tamTitulo": 84
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/louvre-sena.jpg",
+      "contener": true,
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.1,
+      "titulo": "Un camión *de mudanzas*",
+      "sticker": "Con elevador *de muebles*",
+      "credito": "Foto: Jorge Lascar · CC BY · Flickr",
+      "texto": "Y no entraron por la puerta. Estacionaron un camión de mudanzas junto al río, con un elevador de muebles, y subieron hasta un balcón.",
+      "resaltar": [
+        "camión",
+        "balcón"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Disfrazados de obreros",
+      "titulo": "*Chalecos amarillos*",
+      "sub": "y nadie les preguntó nada 🦺",
+      "texto": "Iban vestidos de obreros, con chalecos amarillos… y nadie les preguntó nada.",
+      "resaltar": [
+        "obreros"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/louvre-galeria-apolo.jpg",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "encuadre": "50% 30%",
+      "titulo": "La Galería *de Apolo*",
+      "sticker": "2 vitrinas *rotas*",
+      "credito": "Foto: W. R. Rodríguez Hernández · CC0 · Wikimedia",
+      "texto": "Cortaron la ventana con una cortadora eléctrica, entraron a la Galería de Apolo, y rompieron dos vitrinas.",
+      "resaltar": [
+        "ventana",
+        "vitrinas"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/louvre-joyas-corona.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.1,
+      "titulo": "Joyas *de la corona*",
+      "sticker": "88 millones *de euros*",
+      "credito": "Foto: Michael Reeve · CC BY-SA · Wikimedia",
+      "texto": "Se llevaron ocho joyas de la corona francesa. Ochenta y ocho millones de euros.",
+      "resaltar": [
+        "ocho",
+        "millones"
+      ],
+      "encuadre": "50% 60%"
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Todo eso en",
+      "titulo": "*7 minutos*",
+      "sub": "todo el robo ⏱️",
+      "texto": "Todo eso en siete minutos. Menos de lo que tardas en hacer la fila para entrar.",
+      "resaltar": [
+        "siete",
+        "minutos"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/louvre-diadema-eugenia.jpg",
+      "contener": true,
+      "altoFoto": 760,
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "titulo": "Esta *sí* se la llevaron",
+      "sticker": "Diadema de *Eugenia*",
+      "credito": "Foto: Pedemann · CC BY-SA · Wikimedia",
+      "texto": "Huyeron en motos… y en el camino se les cayó la corona de la emperatriz. Pero esta diadema de perlas… esa sí se la llevaron.",
+      "resaltar": [
+        "corona",
+        "diadema"
+      ]
+    },
+    {
+      "tipo": "clave",
+      "titulo": "Y la contraseña *de las cámaras*…",
+      "contrasena": "LOUVRE",
+      "revela": "Sí. «LOUVRE».",
+      "tEscribir": 0.45,
+      "texto": "Y lo más loco: según el diario Libération, la contraseña del sistema de cámaras del museo era… Louvre.",
+      "resaltar": [
+        "contraseña",
+        "Louvre"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "Un año después…",
+      "titulo": "*Las joyas no aparecen*",
+      "sub": "y nadie sabe quién lo encargó",
+      "texto": "Hay varios detenidos. Pero un año después, las joyas siguen sin aparecer… y todavía no se sabe quién lo encargó.",
+      "resaltar": [
+        "joyas",
+        "encargó"
+      ]
+    },
+    {
+      "tipo": "eleccion",
+      "titulo": "¿Dónde *están*?",
+      "oscuro": true,
+      "tElegir": 0.7,
+      "opciones": [
+        {
+          "emoji": "💎",
+          "texto": "*Desarmadas* y vendidas"
+        },
+        {
+          "emoji": "🗝️",
+          "texto": "Guardadas *intactas*"
+        }
+      ],
+      "texto": "¿Tú qué crees: las desarmaron y las vendieron… o están guardadas en algún lado? Te leo en los comentarios.",
+      "resaltar": [
+        "desarmaron",
+        "guardadas"
+      ]
+    }
+  ],
+  "descripcion": "Un domingo a las 9:30, con el museo abierto, cuatro ladrones se llevaron 8 joyas de la corona francesa del Louvre en 7 minutos. ¿Dónde crees que están? 👇\n\n🤖 Animación y voz creadas con IA. Fotos: mariordo59 (CC BY-SA), Jorge Lascar (CC BY), W. R. Rodríguez Hernández (CC0), Michael Reeve (CC BY-SA), Pedemann (CC BY-SA).",
+  "hashtags": [
+    "#louvre",
+    "#robo",
+    "#truecrime",
+    "#paris",
+    "#joyas",
+    "#historiasreales",
+    "#crimenesreales",
+    "#misterio"
+  ],
+  "fuentes": [
+    {
+      "nombre": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2025/10/19/four-minute-heist-at-the-louvre-how-priceless-jewels-were-stolen-in-france"
+    },
+    {
+      "nombre": "theartnewspaper.com",
+      "url": "https://www.theartnewspaper.com/2025/10/22/stolen-louvre-jewels-worth-88m-prosecutor-says"
+    },
+    {
+      "nombre": "es.euronews.com",
+      "url": "https://es.euronews.com/2025/10/20/robo-louvre-paris-que-se-sabe"
+    },
+    {
+      "nombre": "elheraldo.hn",
+      "url": "https://www.elheraldo.hn/fotogalerias/mundo/lo-que-se-sabe-robo-joyas-corona-francesa-museo-louvre-HP27820755"
+    },
+    {
+      "nombre": "cnnchile.com",
+      "url": "https://www.cnnchile.com/mundo/del-arte-al-desastre-esta-era-la-insolita-antigua-contrasena-de-las-camaras-de-seguridad-del-louvre-durante-el-robo/"
+    },
+    {
+      "nombre": "genbeta.com",
+      "url": "https://www.genbeta.com/seguridad/contrasena-louvre-investigacion-robo-museo-louvre-desvela-absurda-contrasena-su-sistema-seguridad"
+    },
+    {
+      "nombre": "cnnchile.com",
+      "url": "https://www.cnnchile.com/mundo/a-un-ano-del-millonario-robo-al-louvre-las-ocho-joyas-siguen-desaparecidas-y-el-museo-refuerza-su-seguridad/"
+    },
+    {
+      "nombre": "kchcomunicacion.com",
+      "url": "https://kchcomunicacion.com/2026/10/19/un-ano-del-robo-al-louvre-joyas-de-napoleon-aun-perdidas-influencer-detenido-y-cerebro-oculto/"
+    }
+  ],
+  "publicar_desde": "2026-12-01"
+}
