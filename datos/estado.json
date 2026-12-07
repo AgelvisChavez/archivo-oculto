@@ -119,6 +119,15 @@
       "publicado": "2026-12-06T07:11:13.349286-06:00",
       "fb_id": "1921168458865116",
       "fb_link": "https://www.facebook.com/reel/1921168458865116"
+    },
+    "2026-12-18-robo-louvre": {
+      "estado": "publicado",
+      "enviado": "2026-12-06T21:14:43.296243-06:00",
+      "media_id": "18130914239486123",
+      "link": "https://www.instagram.com/reel/DgocIrvgasC/",
+      "publicado": "2026-12-06T21:15:40.859354-06:00",
+      "fb_id": "1484021583869319",
+      "fb_link": "https://www.facebook.com/reel/1484021583869319"
     }
   },
   "telegram_offset": 999130571,
@@ -200,11 +209,19 @@
       "hora": "2026-12-06T07:11:13-06:00",
       "media_id": "18173078899415543",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "turno": "19:30",
+      "video": "2026-12-18-robo-louvre",
+      "hora": "2026-12-06T21:15:40-06:00",
+      "media_id": "18130914239486123",
+      "programado": false
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-06T21:10:11-06:00",
+    "hora": "2026-12-06T21:14:43-06:00",
     "actualizaciones": 0,
     "botones": []
   }
