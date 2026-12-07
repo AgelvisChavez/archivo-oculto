@@ -166,13 +166,38 @@
     "#misterio"
   ],
   "fuentes": [
-    "https://www.aljazeera.com/news/2025/10/19/four-minute-heist-at-the-louvre-how-priceless-jewels-were-stolen-in-france",
-    "https://www.theartnewspaper.com/2025/10/22/stolen-louvre-jewels-worth-88m-prosecutor-says",
-    "https://es.euronews.com/2025/10/20/robo-louvre-paris-que-se-sabe",
-    "https://www.elheraldo.hn/fotogalerias/mundo/lo-que-se-sabe-robo-joyas-corona-francesa-museo-louvre-HP27820755",
-    "https://www.cnnchile.com/mundo/del-arte-al-desastre-esta-era-la-insolita-antigua-contrasena-de-las-camaras-de-seguridad-del-louvre-durante-el-robo/",
-    "https://www.genbeta.com/seguridad/contrasena-louvre-investigacion-robo-museo-louvre-desvela-absurda-contrasena-su-sistema-seguridad",
-    "https://www.cnnchile.com/mundo/a-un-ano-del-millonario-robo-al-louvre-las-ocho-joyas-siguen-desaparecidas-y-el-museo-refuerza-su-seguridad/",
-    "https://kchcomunicacion.com/2026/10/19/un-ano-del-robo-al-louvre-joyas-de-napoleon-aun-perdidas-influencer-detenido-y-cerebro-oculto/"
-  ]
+    {
+      "nombre": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2025/10/19/four-minute-heist-at-the-louvre-how-priceless-jewels-were-stolen-in-france"
+    },
+    {
+      "nombre": "theartnewspaper.com",
+      "url": "https://www.theartnewspaper.com/2025/10/22/stolen-louvre-jewels-worth-88m-prosecutor-says"
+    },
+    {
+      "nombre": "es.euronews.com",
+      "url": "https://es.euronews.com/2025/10/20/robo-louvre-paris-que-se-sabe"
+    },
+    {
+      "nombre": "elheraldo.hn",
+      "url": "https://www.elheraldo.hn/fotogalerias/mundo/lo-que-se-sabe-robo-joyas-corona-francesa-museo-louvre-HP27820755"
+    },
+    {
+      "nombre": "cnnchile.com",
+      "url": "https://www.cnnchile.com/mundo/del-arte-al-desastre-esta-era-la-insolita-antigua-contrasena-de-las-camaras-de-seguridad-del-louvre-durante-el-robo/"
+    },
+    {
+      "nombre": "genbeta.com",
+      "url": "https://www.genbeta.com/seguridad/contrasena-louvre-investigacion-robo-museo-louvre-desvela-absurda-contrasena-su-sistema-seguridad"
+    },
+    {
+      "nombre": "cnnchile.com",
+      "url": "https://www.cnnchile.com/mundo/a-un-ano-del-millonario-robo-al-louvre-las-ocho-joyas-siguen-desaparecidas-y-el-museo-refuerza-su-seguridad/"
+    },
+    {
+      "nombre": "kchcomunicacion.com",
+      "url": "https://kchcomunicacion.com/2026/10/19/un-ano-del-robo-al-louvre-joyas-de-napoleon-aun-perdidas-influencer-detenido-y-cerebro-oculto/"
+    }
+  ],
+  "publicar_desde": "2026-12-01"
 }

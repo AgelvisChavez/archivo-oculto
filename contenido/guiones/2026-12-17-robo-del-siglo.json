@@ -11,10 +11,22 @@
   "categoria": "robos reales",
   "titulo": "Robaron 19 millones… con la policía en la puerta 🏦",
   "fuentes": [
-    "https://www.lacapitalmdp.com/robo-del-siglo-a-18-anos-de-un-plan-casi-perfecto/",
-    "https://www.cronista.com/informacion-gral/marihuana-una-balsa-y-el-plan-perfecto-la-historia-del-robo-del-siglo-al-banco-rio-desde-adentro",
-    "https://www.cadena3.com/noticia/sociedad/a-20-anos-del-robo-del-siglo-un-boquete-rehenes-y-un-caso-latente_508318",
-    "https://www.elfinanciero.com.mx/mundo/2026/04/12/a-20-anos-del-robo-del-siglo-la-historia-real-del-atraco-a-un-banco-al-estilo-de-la-casa-de-papel/"
+    {
+      "nombre": "lacapitalmdp.com",
+      "url": "https://www.lacapitalmdp.com/robo-del-siglo-a-18-anos-de-un-plan-casi-perfecto/"
+    },
+    {
+      "nombre": "cronista.com",
+      "url": "https://www.cronista.com/informacion-gral/marihuana-una-balsa-y-el-plan-perfecto-la-historia-del-robo-del-siglo-al-banco-rio-desde-adentro"
+    },
+    {
+      "nombre": "cadena3.com",
+      "url": "https://www.cadena3.com/noticia/sociedad/a-20-anos-del-robo-del-siglo-un-boquete-rehenes-y-un-caso-latente_508318"
+    },
+    {
+      "nombre": "elfinanciero.com.mx",
+      "url": "https://www.elfinanciero.com.mx/mundo/2026/04/12/a-20-anos-del-robo-del-siglo-la-historia-real-del-atraco-a-un-banco-al-estilo-de-la-casa-de-papel/"
+    }
   ],
   "escenas": [
     {
