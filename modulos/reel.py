@@ -386,6 +386,8 @@ def crear(ruta_guion):
     elif not g.get("solo_voz"):
         pista += musica(n / SR)[:n] * 0.6
     pista /= max(1.0, float(np.abs(pista).max()) / 0.95)
+    if g.get("musica") == "suspenso":  # volumen de reel (~-14 LUFS, como los videos virales)
+        pista = _filtrar(pista, "loudnorm=I=-14:TP=-1.5:LRA=11")[:n]
     guardar_wav(pub / "audio.wav", pista)
 
     props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"), "paleta": g.get("paleta", "cobalto"),
