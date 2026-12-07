@@ -19,8 +19,6 @@
   "escenas": [
     {
       "tipo": "cine",
-      "carpeta": "3d/banco-fachada",
-      "frames": 75,
       "titulo": "El robo *del siglo*",
       "sticker": "Argentina *2006*",
       "texto": "Se robaron diecinueve millones de dólares… y la policía estuvo en la puerta todo el tiempo.",
@@ -30,7 +28,10 @@
         "policía",
         "puerta"
       ],
-      "credito": "Recreación 3D ilustrativa"
+      "credito": "Imagen ilustrativa creada con IA",
+      "foto": "fotos/robo-banco-noche.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15
     },
     {
       "tipo": "titulo",
@@ -60,8 +61,6 @@
     },
     {
       "tipo": "cine",
-      "carpeta": "3d/banco-boveda",
-      "frames": 75,
       "titulo": "Mientras tanto, *abajo*",
       "sticker": "+140 *cajas*",
       "texto": "¿Y por qué tan lento? Porque mientras uno hablaba con la policía, los otros estaban abajo, en la bóveda, vaciando más de ciento cuarenta cajas de seguridad.",
@@ -71,7 +70,10 @@
         "ciento",
         "cuarenta"
       ],
-      "credito": "Recreación 3D ilustrativa"
+      "credito": "Imagen ilustrativa creada con IA",
+      "foto": "fotos/robo-boveda.jpg",
+      "zoomDesde": 1.18,
+      "zoomHasta": 1.0
     },
     {
       "tipo": "titulo",
@@ -88,8 +90,6 @@
     },
     {
       "tipo": "cine",
-      "carpeta": "3d/banco-tunel",
-      "frames": 75,
       "titulo": "Se fueron *por abajo*",
       "sticker": "En botes *inflables*",
       "texto": "Detrás de un mueble había un hueco. Un túnel hasta los desagües. Se habían ido en botes inflables… por debajo de la ciudad.",
@@ -99,7 +99,10 @@
         "inflables",
         "debajo"
       ],
-      "credito": "Recreación 3D ilustrativa"
+      "credito": "Imagen ilustrativa creada con IA",
+      "foto": "fotos/robo-tunel.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18
     },
     {
       "tipo": "nota",
