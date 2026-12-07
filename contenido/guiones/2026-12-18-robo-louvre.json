@@ -16,14 +16,16 @@
       "foto": "fotos/louvre-noche.jpg",
       "zoomDesde": 1.0,
       "zoomHasta": 1.12,
-      "titulo": "Robaron *el Louvre*",
-      "sticker": "París *2025*",
+      "titulo": "¿Te robarías *88 millones*… en 7 minutos?",
+      "sticker": "Louvre · *2025*",
       "credito": "Foto: mariordo59 · CC BY-SA · Flickr",
-      "texto": "Cuatro tipos robaron el museo más famoso del mundo… un domingo, a las nueve y media de la mañana, con el museo abierto.",
+      "texto": "¿Serías capaz de robar ochenta y ocho millones de euros… en siete minutos? Porque cuatro tipos lo hicieron. En el Louvre. Un domingo a las nueve y media, con el museo abierto.",
       "resaltar": [
-        "museo",
-        "abierto"
-      ]
+        "capaz",
+        "millones",
+        "Louvre"
+      ],
+      "tamTitulo": 84
     },
     {
       "tipo": "cine",
@@ -82,12 +84,12 @@
     },
     {
       "tipo": "titulo",
-      "pre": "¿Cuánto tardaron?",
+      "pre": "Todo eso en",
       "titulo": "*7 minutos*",
       "sub": "todo el robo ⏱️",
-      "texto": "¿Y cuánto tardaron? Siete minutos. Menos de lo que tardas en hacer la fila para entrar.",
+      "texto": "Todo eso en siete minutos. Menos de lo que tardas en hacer la fila para entrar.",
       "resaltar": [
-        "Siete",
+        "siete",
         "minutos"
       ]
     },
