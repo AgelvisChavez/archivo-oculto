@@ -109,8 +109,13 @@
       "fb_link": "https://www.facebook.com/reel/1418160576845723"
     },
     "2026-12-10-arboles-estrellas": {
-      "estado": "aprobado",
-      "enviado": "2026-12-05T13:10:17.180888-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-05T13:10:17.180888-06:00",
+      "media_id": "18122797321782991",
+      "link": "https://www.instagram.com/reel/DgsFEmnz_PD/",
+      "publicado": "2026-12-08T07:10:53.435099-06:00",
+      "fb_id": "1429173842341632",
+      "fb_link": "https://www.facebook.com/reel/1429173842341632"
     },
     "2026-12-11-flamencos-rosados": {
       "estado": "aprobado",
@@ -230,11 +235,19 @@
       "hora": "2026-12-07T07:10:59-06:00",
       "media_id": "17977178874190350",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-08",
+      "turno": "07:00",
+      "video": "2026-12-10-arboles-estrellas",
+      "hora": "2026-12-08T07:10:53-06:00",
+      "media_id": "18122797321782991",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-08T06:40:08-06:00",
+    "hora": "2026-12-08T07:10:08-06:00",
     "actualizaciones": 0,
     "botones": []
   }
