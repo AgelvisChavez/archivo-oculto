@@ -2,8 +2,7 @@
   "formato": "reel",
   "paleta": "ambar",
   "etiqueta": "ROBOS REALES · CASO VERIFICADO",
-  "motor_voz": "qwen",
-  "tempo": 1.3,
+  "motor_voz": "kokoro",
   "solo_voz": true,
   "categoria": "robos reales",
   "id": "2026-12-20-robo-securitas",
@@ -197,5 +196,7 @@
       "url": "https://www.aljazeera.com/news/2006/2/26/uk-cash-heist-probe-deepens"
     }
   ],
-  "musica": "suspenso"
+  "musica": "suspenso",
+  "voz": "em_santa",
+  "velocidad": 1.0
 }
