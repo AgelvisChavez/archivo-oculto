@@ -280,7 +280,7 @@ def musica_suspenso(dur, golpes=(), semilla=3):
     m += (dron * lfo * 0.05).astype(np.float32)
     # aire / ruido filtrado muy bajo
     ruido = np.convolve(rng.standard_normal(n), np.ones(60) / 60, mode="same")
-    m += (ruido * 0.05 * lfo).astype(np.float32)
+    m += (ruido * 0.01 * lfo).astype(np.float32)
     # cuerdas altas disonantes que entran a la mitad
     alto = (np.sin(2 * np.pi * 880 * t) + np.sin(2 * np.pi * 932.3 * t)) * np.clip((t - dur * 0.35) / 8, 0, 1)
     m += (alto * 0.006 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.5 * t))).astype(np.float32)
@@ -290,7 +290,7 @@ def musica_suspenso(dur, golpes=(), semilla=3):
     x = 0.8
     while x < dur - 1:
         bpm = 62 + 30 * (x / dur)
-        for off, vol in ((0, 0.5), (0.22, 0.32)):
+        for off, vol in ((0, 0.14), (0.22, 0.09)):
             a = int((x + off) * SR)
             if a < n:
                 m[a:a + ll] += lat[: n - a] * vol
@@ -302,7 +302,7 @@ def musica_suspenso(dur, golpes=(), semilla=3):
     for s in golpes:
         a = int(s * SR)
         if 0 <= a < n:
-            m[a:a + bl] += (boom[: n - a] * 0.7).astype(np.float32)
+            m[a:a + bl] += (boom[: n - a] * 0.3).astype(np.float32)
     fade = np.minimum(1, np.minimum(t / 1.0, (dur - t) / 2.0))
     return (m * fade).astype(np.float32)
 
@@ -382,7 +382,11 @@ def crear(ruta_guion):
             pista[b:b + len(w)] += w[: n - b] * 0.5
     if g.get("musica") == "suspenso":
         golpes = [e["inicio"] for e in escenas if e.get("golpe")]
-        pista += bajo_la_voz(musica_suspenso(n / SR, golpes)[:n], pista) * g.get("vol_musica", 0.9)
+        fondo = musica_suspenso(n / SR, golpes)[:n]
+        rms = lambda x: float(np.sqrt(np.mean(x ** 2))) + 1e-9
+        # la música queda siempre muy por debajo de la voz (~15 % de su volumen) y baja más cuando hay voz
+        fondo *= g.get("vol_musica", 0.15) * rms(pista) / rms(fondo)
+        pista += bajo_la_voz(fondo, pista, 0.6)
     elif not g.get("solo_voz"):
         pista += musica(n / SR)[:n] * 0.6
     pista /= max(1.0, float(np.abs(pista).max()) / 0.95)

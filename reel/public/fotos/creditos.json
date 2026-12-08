@@ -135,5 +135,35 @@
     "credito": "Foto: Images_of_Money · CC BY · Flickr",
     "fuente": "https://www.flickr.com/photos/59937401@N07/5930103892",
     "licencia": "by"
+  },
+  "securitas-1-control.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "securitas-2-esposado.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "securitas-3-casa.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "securitas-4-puerta.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "securitas-7-camion.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "securitas-8-vacio.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
   }
 }

@@ -10,29 +10,33 @@
   "titulo": "Te para la policía… pero no son policías 🚨 (53 millones de libras)",
   "escenas": [
     {
-      "tipo": "titulo",
-      "pre": "Imagina esto…",
-      "titulo": "*Te para la policía*",
-      "sub": "pero no son policías 🚨",
+      "tipo": "cine",
+      "foto": "fotos/securitas-1-control.jpg",
+      "titulo": "Imagina que *te para la policía*",
+      "sticker": "Pero no son *policías*",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "credito": "Imagen ilustrativa creada con IA",
       "texto": "Imagina que vas manejando de noche… te para la policía, te esposan… pero no son policías.",
       "resaltar": [
         "policía",
         "no"
       ],
-      "ambiente": "sirenas",
       "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "Inglaterra, 2006",
-      "titulo": "*El gerente*",
-      "sub": "de un depósito lleno de efectivo 💷",
+      "tipo": "cine",
+      "foto": "fotos/securitas-2-esposado.jpg",
+      "titulo": "Inglaterra, *2006*",
+      "sticker": "El gerente *del depósito*",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "credito": "Imagen ilustrativa creada con IA",
       "texto": "Inglaterra, dos mil seis. Le pasó al gerente de un depósito lleno de efectivo. Lo suben a un auto… y se lo llevan.",
       "resaltar": [
         "gerente",
         "efectivo"
-      ],
-      "ambiente": "sirenas"
+      ]
     },
     {
       "tipo": "nota",
@@ -48,29 +52,33 @@
       "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "Y se los llevan",
-      "titulo": "*A ella y a su hijo*",
-      "sub": "a punta de pistola",
+      "tipo": "cine",
+      "foto": "fotos/securitas-3-casa.jpg",
+      "titulo": "Se llevan a *su familia*",
+      "sticker": "A punta *de pistola*",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "credito": "Imagen ilustrativa creada con IA",
       "texto": "y se la llevan a ella… y a su hijo pequeño. Todos a punta de pistola.",
       "resaltar": [
         "hijo",
         "pistola"
       ],
-      "ambiente": "sirenas",
       "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "Con su familia secuestrada…",
+      "tipo": "cine",
+      "foto": "fotos/securitas-4-puerta.jpg",
       "titulo": "*Sin opción*",
-      "sub": "tenía que abrirles la puerta 🔓",
+      "sticker": "Abre la *puerta*",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "credito": "Imagen ilustrativa creada con IA",
       "texto": "Y con su familia en manos de la banda… el gerente ya no tenía opción. Tenía que abrirles la puerta.",
       "resaltar": [
         "familia",
         "opción"
-      ],
-      "ambiente": "sirenas"
+      ]
     },
     {
       "tipo": "cine",
@@ -102,30 +110,32 @@
       "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "2:15 de la mañana",
-      "titulo": "*Se fueron*",
-      "sub": "y nadie salió herido",
+      "tipo": "cine",
+      "foto": "fotos/securitas-7-camion.jpg",
+      "titulo": "2:15 *de la mañana*",
+      "sticker": "Nadie salió *herido*",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "credito": "Imagen ilustrativa creada con IA",
       "texto": "A las dos y cuarto de la mañana se fueron. Y por suerte, nadie salió herido.",
       "resaltar": [
         "dos",
         "herido"
-      ],
-      "ambiente": "sirenas",
-      "intensidad": 0.5
+      ]
     },
     {
-      "tipo": "titulo",
-      "pre": "Cayeron en días… pero",
+      "tipo": "cine",
+      "foto": "fotos/securitas-8-vacio.jpg",
       "titulo": "*32 millones*",
-      "sub": "siguen sin aparecer",
+      "sticker": "Siguen sin *aparecer*",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "credito": "Imagen ilustrativa creada con IA",
       "texto": "A varios los atraparon en días, con penas de hasta cadena perpetua. Pero treinta y dos millones… siguen sin aparecer.",
       "resaltar": [
         "perpetua",
         "treinta"
       ],
-      "ambiente": "sirenas",
-      "intensidad": 0.5,
       "golpe": true
     },
     {
@@ -150,7 +160,7 @@
       ]
     }
   ],
-  "descripcion": "Falsos policías secuestraron al gerente de un depósito de efectivo y a su familia para obligarlo a abrirles la puerta. El robo de efectivo más grande de la historia británica (Tonbridge, 2006). ¿Tú qué habrías hecho? 👇\n\n🤖 Animación y voz creadas con IA. Foto ilustrativa: Images_of_Money (CC BY).",
+  "descripcion": "Falsos policías secuestraron al gerente de un depósito de efectivo y a su familia para obligarlo a abrirles la puerta. El robo de efectivo más grande de la historia británica (Tonbridge, 2006). ¿Tú qué habrías hecho? 👇\n\n🤖 Animación y voz creadas con IA. Imágenes ilustrativas creadas con IA; foto de billetes: Images_of_Money (CC BY).",
   "hashtags": [
     "#robo",
     "#truecrime",
@@ -187,6 +197,5 @@
       "url": "https://www.aljazeera.com/news/2006/2/26/uk-cash-heist-probe-deepens"
     }
   ],
-  "musica": "suspenso",
-  "vol_musica": 0.9
+  "musica": "suspenso"
 }
