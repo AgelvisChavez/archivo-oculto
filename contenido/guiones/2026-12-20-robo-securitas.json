@@ -198,5 +198,6 @@
   ],
   "musica": "suspenso",
   "voz": "em_santa",
-  "velocidad": 1.0
+  "velocidad": 1.0,
+  "publicar_desde": "2026-12-09"
 }

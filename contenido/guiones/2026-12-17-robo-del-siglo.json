@@ -70,7 +70,7 @@
         "pizzas",
         "cumpleaños"
       ],
-      "foto": "fotos/robo-2-pizzas.jpg",
+      "foto": "fotos/robo-2-telefono.jpg",
       "titulo": "Negociaban *lento*",
       "sticker": "Pizzas y feliz cumpleaños 🍕",
       "credito": "Imagen ilustrativa creada con IA",
@@ -184,5 +184,6 @@
     "#argentina",
     "#viral"
   ],
-  "musica": "suspenso"
+  "musica": "suspenso",
+  "publicar_desde": "2026-12-10"
 }

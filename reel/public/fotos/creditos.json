@@ -165,5 +165,25 @@
     "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
     "fuente": "modulos/imagenes_ia.py",
     "licencia": "ia"
+  },
+  "robo-1-cerco.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "robo-4-vacio.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "robo-7-denuncia.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "robo-2-telefono.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
   }
 }
