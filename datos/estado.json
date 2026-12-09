@@ -10,10 +10,15 @@
       "publicado": "2026-11-28T20:17:36.945824-06:00"
     },
     "2026-11-30-paso-dyatlov": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:06.758359-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "18353470219269227",
+      "link": "https://www.instagram.com/reel/Dgc5Le1S35R/",
+      "publicado": "2026-12-02T09:38:35.735881-06:00",
+      "fb_id": "1147262077689709",
+      "fb_link": "https://www.facebook.com/reel/1147262077689709"
     },
     "2026-12-01-hombre-de-somerton": {
       "estado": "publicado",
@@ -27,34 +32,112 @@
       "fb_link": "https://www.facebook.com/reel/1085877504510443"
     },
     "2026-12-02-plaga-del-baile": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:17.938848-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "18136568350794957",
+      "link": "https://www.instagram.com/reel/Dgc0nFARD46/",
+      "publicado": "2026-12-02T08:58:35.982853-06:00",
+      "fb_id": "1854579455665212",
+      "fb_link": "https://www.facebook.com/reel/1854579455665212"
     },
     "2026-12-03-faro-flannan": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:22.229940-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "17997833448115694",
+      "link": "https://www.instagram.com/reel/DgfNHDiuiUN/",
+      "publicado": "2026-12-03T07:11:11.325962-06:00",
+      "fb_id": "1710309240490828",
+      "fb_link": "https://www.facebook.com/reel/1710309240490828"
     },
     "2026-12-04-mary-celeste": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:26.369280-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "18075893936784283",
+      "link": "https://www.instagram.com/reel/Dghx5XlBstn/",
+      "publicado": "2026-12-04T07:11:09.990763-06:00",
+      "fb_id": "1675513797433565",
+      "fb_link": "https://www.facebook.com/reel/1675513797433565"
     },
     "2026-12-05-milagro-de-los-andes": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-11-29T06:51:30.578330-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
-      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+      "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)",
+      "media_id": "17965127499271387",
+      "link": "https://www.instagram.com/reel/DgkWseGzfgf/",
+      "publicado": "2026-12-05T07:11:09.985941-06:00",
+      "fb_id": "1252566497521503",
+      "fb_link": "https://www.facebook.com/reel/1252566497521503"
     },
     "2026-12-06-explosion-de-halifax": {
       "estado": "aprobado",
       "enviado": "2026-11-29T06:51:34.939354-06:00",
       "aprobado": "2026-11-30T22:12:41.804842-06:00",
       "aprobado_por": "dueño (vía Claude, Telegram no entregaba los botones)"
+    },
+    "2026-12-07-pulpo-tres-corazones": {
+      "estado": "publicado",
+      "enviado": "2026-12-05T12:40:18.787322-06:00",
+      "media_id": "18164226505502197",
+      "link": "https://www.instagram.com/reel/Dgk8nPBBvZA/",
+      "publicado": "2026-12-05T12:42:35.792301-06:00",
+      "fb_id": "1119681820908436",
+      "fb_link": "https://www.facebook.com/reel/1119681820908436"
+    },
+    "2026-12-08-tardigrados-espacio": {
+      "estado": "publicado",
+      "enviado": "2026-12-05T12:40:39.638282-06:00",
+      "media_id": "17918930307559573",
+      "link": "https://www.instagram.com/reel/Dglrbedh0rj/",
+      "publicado": "2026-12-05T19:31:19.642914-06:00",
+      "fb_id": "1123931400406459",
+      "fb_link": "https://www.facebook.com/reel/1123931400406459"
+    },
+    "2026-12-09-miel-no-caduca": {
+      "estado": "publicado",
+      "enviado": "2026-12-05T12:40:44.323354-06:00",
+      "media_id": "17977178874190350",
+      "link": "https://www.instagram.com/reel/DgpgScGIiuG/",
+      "publicado": "2026-12-07T07:10:59.240654-06:00",
+      "fb_id": "1418160576845723",
+      "fb_link": "https://www.facebook.com/reel/1418160576845723"
+    },
+    "2026-12-10-arboles-estrellas": {
+      "estado": "publicado",
+      "enviado": "2026-12-05T13:10:17.180888-06:00",
+      "media_id": "18122797321782991",
+      "link": "https://www.instagram.com/reel/DgsFEmnz_PD/",
+      "publicado": "2026-12-08T07:10:53.435099-06:00",
+      "fb_id": "1429173842341632",
+      "fb_link": "https://www.facebook.com/reel/1429173842341632"
+    },
+    "2026-12-11-flamencos-rosados": {
+      "estado": "aprobado",
+      "enviado": "2026-12-05T13:10:21.945701-06:00"
+    },
+    "2026-12-12-gorilas-escalera": {
+      "estado": "publicado",
+      "enviado": "2026-12-05T13:10:27.777693-06:00",
+      "media_id": "18173078899415543",
+      "link": "https://www.instagram.com/reel/Dgm7fJZsy5F/",
+      "publicado": "2026-12-06T07:11:13.349286-06:00",
+      "fb_id": "1921168458865116",
+      "fb_link": "https://www.facebook.com/reel/1921168458865116"
+    },
+    "2026-12-18-robo-louvre": {
+      "estado": "publicado",
+      "enviado": "2026-12-06T21:14:43.296243-06:00",
+      "media_id": "18130914239486123",
+      "link": "https://www.instagram.com/reel/DgocIrvgasC/",
+      "publicado": "2026-12-06T21:15:40.859354-06:00",
+      "fb_id": "1484021583869319",
+      "fb_link": "https://www.facebook.com/reel/1484021583869319"
     }
   },
   "telegram_offset": 999130571,
@@ -72,11 +155,99 @@
       "hora": "2026-12-01T09:32:39-06:00",
       "media_id": "17967102540254190",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-02",
+      "turno": "07:00",
+      "video": "2026-12-02-plaga-del-baile",
+      "hora": "2026-12-02T08:58:35-06:00",
+      "media_id": "18136568350794957",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-02",
+      "turno": "12:30",
+      "video": "2026-11-30-paso-dyatlov",
+      "hora": "2026-12-02T09:38:35-06:00",
+      "media_id": "18353470219269227",
+      "programado": false
+    },
+    {
+      "fecha": "2026-12-03",
+      "turno": "07:00",
+      "video": "2026-12-03-faro-flannan",
+      "hora": "2026-12-03T07:11:11-06:00",
+      "media_id": "17997833448115694",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-04",
+      "turno": "07:00",
+      "video": "2026-12-04-mary-celeste",
+      "hora": "2026-12-04T07:11:09-06:00",
+      "media_id": "18075893936784283",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-05",
+      "turno": "07:00",
+      "video": "2026-12-05-milagro-de-los-andes",
+      "hora": "2026-12-05T07:11:09-06:00",
+      "media_id": "17965127499271387",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-05",
+      "turno": "12:30",
+      "video": "2026-12-07-pulpo-tres-corazones",
+      "hora": "2026-12-05T12:42:35-06:00",
+      "media_id": "18164226505502197",
+      "programado": false
+    },
+    {
+      "fecha": "2026-12-05",
+      "turno": "19:30",
+      "video": "2026-12-08-tardigrados-espacio",
+      "hora": "2026-12-05T19:31:19-06:00",
+      "media_id": "17918930307559573",
+      "programado": false
+    },
+    {
+      "fecha": "2026-12-06",
+      "turno": "07:00",
+      "video": "2026-12-12-gorilas-escalera",
+      "hora": "2026-12-06T07:11:13-06:00",
+      "media_id": "18173078899415543",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "turno": "19:30",
+      "video": "2026-12-18-robo-louvre",
+      "hora": "2026-12-06T21:15:40-06:00",
+      "media_id": "18130914239486123",
+      "programado": false
+    },
+    {
+      "fecha": "2026-12-07",
+      "turno": "07:00",
+      "video": "2026-12-09-miel-no-caduca",
+      "hora": "2026-12-07T07:10:59-06:00",
+      "media_id": "17977178874190350",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-08",
+      "turno": "07:00",
+      "video": "2026-12-10-arboles-estrellas",
+      "hora": "2026-12-08T07:10:53-06:00",
+      "media_id": "18122797321782991",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-01T11:53:09-06:00",
+    "hora": "2026-12-08T18:10:08-06:00",
     "actualizaciones": 0,
     "botones": []
   }
