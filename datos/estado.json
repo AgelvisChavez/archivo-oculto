@@ -144,8 +144,13 @@
       "enviado": "2026-12-08T18:40:13.750527-06:00"
     },
     "2026-12-20-robo-securitas": {
-      "estado": "aprobado",
-      "enviado": "2026-12-08T18:40:17.891492-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-08T18:40:17.891492-06:00",
+      "media_id": "18036013121681125",
+      "link": "https://www.instagram.com/reel/Dgup3fQAkRd/",
+      "publicado": "2026-12-09T07:11:09.704916-06:00",
+      "fb_id": "1520676596667118",
+      "fb_link": "https://www.facebook.com/reel/1520676596667118"
     },
     "2026-12-19-robo-amberes": {
       "estado": "aprobado",
@@ -255,11 +260,19 @@
       "hora": "2026-12-08T07:10:53-06:00",
       "media_id": "18122797321782991",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-09",
+      "turno": "07:00",
+      "video": "2026-12-20-robo-securitas",
+      "hora": "2026-12-09T07:11:09-06:00",
+      "media_id": "18036013121681125",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-09T06:40:05-06:00",
+    "hora": "2026-12-09T07:10:06-06:00",
     "actualizaciones": 0,
     "botones": []
   }
