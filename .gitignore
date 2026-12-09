@@ -8,3 +8,6 @@ voces/*.wav
 voces/*.m4a
 .enh-env/
 reel/public/3d/
+.kokoro-env/
+.img-env/
+.qwen-env/

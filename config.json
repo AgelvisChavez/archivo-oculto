@@ -7,7 +7,7 @@
     "19:30"
   ],
   "max_reels_por_dia": 3,
-  "videos_por_dia_a_crear": 2,
+  "videos_por_dia_a_crear": 1,
   "aprobacion_manual": false,
   "meta_api_version": "v23.0",
   "voz": "es-MX-JorgeNeural",

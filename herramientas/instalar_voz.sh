@@ -1,15 +1,17 @@
 #!/usr/bin/env bash
-# Instala el entorno de voz clonada (Chatterbox Multilingual + faster-whisper, solo CPU) en .voz-env
+# Instala los entornos que usa el formato de robos (solo CPU):
+#   .voz-env    faster-whisper (alinear subtítulos y comprobar que la voz se entiende)
+#   .kokoro-env Kokoro-82M, voz de narración em_santa
+#   .img-env    generador de imágenes local (modulos/imagenes_ia.py: Realistic Vision V6 + LCM-LoRA)
 set -e
 cd "$(dirname "$0")/.."
-[ -x .voz-env/bin/python ] && .voz-env/bin/python -c "import chatterbox, faster_whisper" 2>/dev/null && { echo "voz: ya instalado"; exit 0; }
-uv venv -q -p 3.11 .voz-env
-VIRTUAL_ENV=.voz-env uv pip install -q --index-strategy unsafe-best-match \
-  --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts faster-whisper "setuptools<70"
-uv venv -q -p 3.11 .enh-env
-VIRTUAL_ENV=.enh-env uv pip install -q --index-strategy unsafe-best-match \
-  --extra-index-url https://download.pytorch.org/whl/cpu resemble-enhance
-echo "voz: instalado"
-# Voz de narración principal: Kokoro-82M (voz em_santa)
-command -v espeak-ng >/dev/null || sudo apt-get install -y espeak-ng || true
-[ -x .kokoro-env/bin/python ] || { uv venv -q -p 3.11 .kokoro-env && VIRTUAL_ENV=.kokoro-env uv pip install -q kokoro soundfile; }
+command -v espeak-ng >/dev/null || sudo apt-get install -y espeak-ng || apt-get install -y espeak-ng || true
+CPU="--index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cpu"
+
+ok() { [ -x "$1/bin/python" ] && "$1/bin/python" -c "$2" 2>/dev/null; }
+
+ok .voz-env "import faster_whisper" || { uv venv -q -p 3.11 .voz-env; VIRTUAL_ENV=.voz-env uv pip install -q $CPU faster-whisper; }
+ok .kokoro-env "import kokoro" || { uv venv -q -p 3.11 .kokoro-env; VIRTUAL_ENV=.kokoro-env uv pip install -q $CPU kokoro soundfile; }
+ok .img-env "import diffusers, peft" || { uv venv -q -p 3.11 .img-env; VIRTUAL_ENV=.img-env uv pip install -q $CPU \
+  torch diffusers transformers accelerate peft safetensors pillow; }
+echo "entornos listos: .voz-env .kokoro-env .img-env"

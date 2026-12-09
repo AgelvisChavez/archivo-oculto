@@ -1,86 +1,116 @@
-# Proceso diario del "cerebro" (formato 3D de ciencia y espacio)
+# Proceso diario del "cerebro" (formato ROBOS Y CRÍMENES REALES)
 
-> **Importante (dic. 2026):** el estilo de guion y de voz vigente está en `contenido/ESTILO.md`
-> (narración de una sola toma, ~190 palabras por minuto, guion conversacional). Manda sobre lo de abajo.
+> Vigente desde diciembre 2026. Los formatos anteriores (ciencia/espacio en 3D con Blender,
+> misterios con `modulos/motion.py`) quedan SOLO como archivo: no se usan para videos nuevos.
+> El estilo de voz y guion está también en `contenido/ESTILO.md`.
 
 Este archivo son las instrucciones que sigue Claude cada día (tarea programada) para crear los Reels.
-Tema único de la cuenta: **ciencia y espacio** contado a partir de lo que es **viral ESTA semana**,
-en español latino, con **animación 3D hecha en Blender** (nada de imágenes IA).
-El formato anterior (misterios con imágenes IA, `modulos/motion.py`) queda solo como archivo.
+Tema de la cuenta: **robos, estafas y crímenes reales** contados como si le hablaras al público,
+en español latino, con imágenes cinematográficas oscuras, voz Kokoro y música de suspenso.
+Modelos de referencia: `contenido/guiones/2026-12-18-robo-louvre.json` (el que mejor funcionó),
+`2026-12-20-robo-securitas.json` y `2026-12-17-robo-del-siglo.json`.
 
 ## Preparación
 ```bash
-pip install -q -r requirements.txt          # incluye bpy (Blender como módulo de Python)
-export SSL_CERT_FILE=/root/.ccr/ca-bundle.crt   # solo en servidores de Claude
-git fetch origin cola-videos || true
+export SSL_CERT_FILE=/root/.ccr/ca-bundle.crt        # solo en servidores de Claude
+bash herramientas/instalar_voz.sh                     # .voz-env, .kokoro-env, .img-env (tarda unos minutos la 1.ª vez)
+(cd reel && npm ci --silent)                          # Remotion
+git fetch origin cola-videos
 ```
-Lee `datos/metricas.json` (si existe) y `datos/estado.json`, y la lista de guiones ya hechos
-en `contenido/guiones/` para **no repetir temas**.
+Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `contenido/guiones/` para
+**no repetir casos**.
 
-## Módulo 1 – Buscador de lo viral
-1. Busca en la web lo que MÁS se está comentando en los últimos 7 días sobre ciencia, espacio,
-   tecnología espacial, astronomía, planeta Tierra, cuerpo humano y descubrimientos:
-   noticias de NASA/ESA/SpaceX, "trending" de TikTok/Instagram/X/YouTube, Google Trends (México, EE. UU.
-   latino, Colombia, Argentina), y eventos de los próximos días (eclipses, lluvias de meteoros,
-   superlunas, lanzamientos, asteroides que pasan cerca).
-2. Prioriza: (a) noticia real con gancho enorme y de esta semana, (b) evento que la gente va a buscar
-   en los próximos días, (c) "¿qué pasaría si…?" ligado a algo que está sonando.
-   Descarta: rumores sin fuente, noticias de más de 3 semanas, temas que ya hicimos.
-3. Si hay métricas, prioriza lo que tuvo más vistas, compartidos y retención.
-4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatas: título, por qué es viral AHORA
-   (con el link que lo demuestra), qué tomas 3D usaría, y nota 1-10.
+## Módulo 1 – Elegir el caso
+1. Busca casos reales de: robos y atracos famosos, golpes con planes ingeniosos, estafas enormes,
+   fugas de prisión, secuestros con giro, crímenes que se resolvieron por un detalle tonto.
+   Prioriza (a) lo que se está comentando esta semana (aniversarios, juicios, series/documentales
+   nuevos, noticias), (b) casos clásicos con un giro que casi nadie conoce.
+2. El caso tiene que tener **"maldad"**: tensión, amenaza, un plan frío o un giro oscuro. Lo que el
+   dueño de la cuenta pidió: más oscuro y con más emoción. Lo que NO funcionó: historias "simpáticas"
+   sin amenaza (Amberes 2003 con el sándwich no le gustó).
+3. Si hay métricas, prioriza el tipo de caso que tuvo más vistas, compartidos y retención.
+4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatos: título, gancho, por qué engancha, nota 1-10.
 
 ## Módulo 2 – Verificador
-- Mínimo **2 fuentes confiables** (NASA, ESA, universidades, revistas científicas, prensa seria).
-  Guárdalas en el campo `fuentes` del guion. Sin 2 fuentes, se descarta.
-- Cada número del guion y de los textos 3D tiene que estar en esas fuentes.
-- Si algo es hipótesis o no está confirmado, el guion lo dice ("los científicos creen…").
+- Mínimo **2 fuentes confiables** (prensa seria, policía/justicia, enciclopedias). Sin 2 fuentes, se descarta.
+- Cada número del guion tiene que estar en las fuentes. Lo que solo dice un medio se atribuye
+  ("según la prensa inglesa…").
+- `fuentes` en el guion es una lista de objetos `{"nombre": "bbc.com", "url": "https://..."}`
+  (si son textos sueltos, el publicador falla).
+- **No nombres a personas** (ni ladrones, ni víctimas, ni policías). Nada gráfico ni sangre,
+  nada de difamación, nada que enseñe a cometer un delito paso a paso.
 
 ## Módulo 3 – Guionista
-Crea `contenido/guiones/AAAA-MM-DD-slug.json` igual que el ejemplo
-`contenido/guiones/2026-12-02-voyager-dia-luz.json` (`"formato": "3d"`). Reglas:
-- 35 a 55 segundos de voz (≈ 95-140 palabras), 8 a 11 escenas, una frase por escena.
-- **Gancho brutal** en la primera frase: el dato más loco, que se entienda en 2 segundos.
-  Nada de "Hoy te voy a contar…".
-- **Bucle abierto** en las primeras 3 escenas ("pero lo más loco es lo que pasa después…").
-- Frases cortas, ritmo rápido, un dato que sorprende cada 4-5 segundos, giro al final y cierre con
-  una pregunta de dos bandos para que comenten.
-- Números escritos como se dicen ("veinticuatro horas") para que la voz los lea bien.
-- Título, descripción (con "🤖 Animación 3D y voz creadas con IA") y 5 a 10 hashtags.
-- Nada de noticias falsas ni alarmismo ("la Tierra va a explotar"): impactante pero cierto.
+Crea `contenido/guiones/AAAA-MM-DD-robo-<slug>.json` copiando la estructura de los modelos. Reglas:
+- **Gancho en segunda persona, hablándole al público**, con la cifra más fuerte:
+  "¿Serías capaz de robar ochenta y ocho millones de euros… en siete minutos?",
+  "Imagina que vas manejando de noche… te para la policía… pero no son policías."
+  Seguido de "Porque unos tipos lo hicieron." Nada de "Hoy te voy a contar".
+- 50 a 65 segundos de voz (≈ 150-200 palabras), 8 a 10 escenas.
+- Sigue hablándole a la persona en todo el video ("¿Y sabes cómo…?", "Ojo…", "Imagina…").
+- Un giro cada 8-10 segundos, frases cortas, pausas con "…".
+- Cierre con pregunta de dos bandos que invite a comentar ("¿Tú qué habrías hecho…?").
+- Números escritos como se dicen ("ciento cuarenta") para que la voz los lea bien.
+- Campos fijos del guion:
+  `"formato": "reel"`, `"motor_voz": "kokoro"`, `"voz": "em_santa"`, `"velocidad": 1.0`,
+  `"tempo": 1.0`, `"musica": "suspenso"`, `"etiqueta": "ROBOS REALES · CASO VERIFICADO"`,
+  `"categoria": "robos reales"`, `titulo`, `descripcion` (resumen con fechas y cifras, fuentes y
+  "🤖 Animación y voz creadas con IA."), 5 hashtags, `fuentes`, y `publicar_desde` (ver abajo).
+- Marca `"golpe": true` en 3-5 escenas de giro (el gancho, la amenaza, la revelación): ahí suena un
+  golpe grave en la música.
 
-### Toma 3D de cada escena (campo `toma`, OBLIGATORIO)
-Las tomas están en `modulos/escenas3d.py`. Alterna tipos; no repitas el mismo dos escenas seguidas.
-- `planeta`: `cuerpo` tierra|marte|luna|jupiter|neptuno|sol, `acercar` true/false.
-- `sonda`: nave espacial con antena. `luz` 0-1 (baja = "se está apagando").
-- `viaje_luz`: destello que viaja entre la Tierra (abajo) y una nave (arriba). `sentido` ida|vuelta,
-  `etiqueta` texto 3D naranja corto ("24 HORAS").
-- `escala`: `objetos` apilados de abajo a arriba (sol, tierra, marte, luna, jupiter, neptuno, sonda) y
-  `etiquetas`; la cámara se aleja y revela la distancia.
-- `texto`: número o frase corta en 3D metálico (`texto`, máx. ~10 caracteres) y `sub` en naranja.
-  Úsalo en la escena 1 o 2 con el dato del gancho.
-- `disco`: disco dorado girando (mensajes, señales, grabaciones).
-- `asteroide`: roca que pasa junto a un planeta, o choca con `impacto: true`.
-- `agujero`: agujero negro con disco de acreción.
-- `estrellas`: campo de estrellas con nebulosa (cierre / pregunta final).
-- `resaltar`: 1-3 palabras de la frase que salen en naranja en los subtítulos.
-Si un tema necesita un objeto que no existe (cohete, satélite, volcán…), agrégalo como toma nueva en
-`modulos/escenas3d.py`, pruébalo con un fotograma y documenta sus campos aquí.
+### Escenas (campo `tipo`)
+- `cine` (la mayoría, **al menos 6 de cada 10 escenas deben tener imagen**): `foto`
+  ("fotos/<archivo>.jpg"), `titulo`, `sticker`, `credito`, `zoomDesde`/`zoomHasta` (alterna 1.0→1.15
+  y 1.15→1.0). Para fotos horizontales: `"contener": true`.
+- `nota`: nota escrita a mano que aparece letra por letra (`nota`: el texto). Para mensajes, amenazas,
+  frases dichas.
+- `clave`: pantalla de inicio de sesión que escribe una contraseña (`contrasena`, `revela`, `sistema`).
+- `titulo` con `"ambiente": "sirenas"`: cifra o frase grande sobre luces de patrulla. Máx. 1-2 por video.
+- `eleccion` con `"oscuro": true`: la pregunta final con dos opciones.
+- Cada escena: `texto` (lo que dice la voz) y `resaltar` (2-4 palabras que salen en color).
+- Títulos con `*asteriscos*` para la palabra en color.
+
+### Imágenes
+1. **Generador local (preferido, gratis e ilimitado):** escribe un `pedidos.json` así:
+   `[{"archivo": "robo-x-1.jpg", "prompt": "<escena en inglés>, cinematic true crime documentary photo, night, dramatic", "semilla": 1}]`
+   y ejecuta
+   `.img-env/bin/python -m modulos.imagenes_ia pedidos.json reel/public/fotos` (~1 min por imagen).
+   Prompts en inglés, oscuros, de lugares y objetos (patrullas, bóvedas, puertas, billetes, camiones,
+   túneles). **Sin personas por defecto** (no pongas `"personas": true`). El filtro de seguridad está
+   activo: si una imagen se descarta, cambia el prompt o la semilla.
+2. **Fotos reales con licencia libre** (Openverse/Wikimedia) para el lugar real del caso; descárgalas
+   por `https://images.weserv.nl/?url=` y apunta autor y licencia.
+3. Registra cada imagen en `reel/public/fotos/creditos.json` y pon en la escena
+   `"credito": "Imagen ilustrativa creada con IA"` o el crédito de la foto.
+4. **Mira cada imagen** antes de usarla (hoja de contactos con PIL). Bórrala y rehazla si sale una
+   persona, una cara, texto deformado, algo sexual o algo que no tiene que ver.
 
 ## Módulo 4 – Crear el video
 ```bash
-python -m modulos.espacio3d contenido/guiones/<id>.json --rapido   # borrador rápido (~5 min) para revisar ritmo
-python -m modulos.espacio3d contenido/guiones/<id>.json            # final (~25-30 min en la nube)
+python -m modulos.reel contenido/guiones/<id>.json      # voz + música + render, ~3-5 min
 ```
-Revisa 4-5 fotogramas (ffmpeg) del final: que cada toma se vea, que nada quede cortado y que los
-subtítulos no tapen lo importante. Las escenas ya renderizadas se reutilizan si no cambian.
+Comprobaciones OBLIGATORIAS antes de entregarlo:
+1. Duración 50-65 s (`ffprobe`).
+2. **Que la voz se entienda en el video final**: extrae el audio a 16 kHz y transcríbelo con
+   `.voz-env/bin/python -m modulos.tiempos audio16.wav salida.json`; deben salir ≥ 90 % de las
+   palabras del guion. Si no, NO lo entregues (hubo un error de audio que hacía sonar la voz como
+   "un monstruo").
+3. Volumen integrado cerca de −14 LUFS (`ffmpeg -af ebur128`).
+4. Revisa 5-6 fotogramas (gancho, 2 imágenes, nota, sirenas, cierre): que el texto no tape lo
+   importante y que todo se vea oscuro y nítido.
 
-## Entregar a la cola de aprobación
-1. En `main`: commit de los guiones e ideas (los videos NO van en main).
-2. Copia `<id>.mp4` y el guion `<id>.json` a la rama `cola-videos` y haz push:
+## Entregar a la cola (se publica sola)
+La configuración tiene `aprobacion_manual: false`: lo que entra a `cola-videos` se publica solo
+en Instagram y Facebook en los turnos 07:00 / 12:30 / 19:30 (hora de Texas), máx. 3 por día.
+1. Pon en el guion `"publicar_desde": "AAAA-MM-DD"` = el primer día sin video programado
+   (mira los `publicar_desde` de la cola), para que salga **un robo por día**.
+2. En `main`: commit de guiones, ideas, fotos y créditos (los .mp4 NO van en main).
+   `git pull --rebase` antes de hacer push.
+3. Copia `<id>.mp4` y `<id>.json` a la rama `cola-videos`:
 ```bash
-git worktree add /tmp/cola origin/cola-videos 2>/dev/null || git worktree add --orphan -b cola-videos /tmp/cola
+git worktree add /tmp/cola origin/cola-videos
 cp contenido/videos/<id>.mp4 contenido/guiones/<id>.json /tmp/cola/
 cd /tmp/cola && git add . && git commit -m "Cola: <id>" && git push origin HEAD:cola-videos
 ```
-GitHub Actions los enviará solos a Telegram para que el dueño los apruebe con un clic.
+4. Nunca pongas en la cola videos del formato viejo (ciencia, espacio, misterios).

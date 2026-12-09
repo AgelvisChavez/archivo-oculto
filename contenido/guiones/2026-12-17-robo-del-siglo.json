@@ -7,7 +7,6 @@
   "voz": "em_santa",
   "velocidad": 1.0,
   "tempo": 1.0,
-  "solo_voz": true,
   "categoria": "robos reales",
   "titulo": "Robaron 19 millones… con la policía en la puerta 🏦",
   "fuentes": [
@@ -31,45 +30,52 @@
   "escenas": [
     {
       "tipo": "cine",
-      "titulo": "El robo *del siglo*",
-      "sticker": "Argentina *2006*",
-      "texto": "Se robaron diecinueve millones de dólares… y la policía estuvo en la puerta todo el tiempo.",
+      "titulo": "¿Te robarías *19 millones*?",
+      "sticker": "…con la policía *afuera*",
+      "texto": "¿Te atreverías a robar diecinueve millones de dólares… con cientos de policías esperándote en la puerta? Porque seis tipos lo hicieron.",
       "resaltar": [
         "diecinueve",
         "millones",
-        "policía",
+        "policías",
         "puerta"
       ],
       "credito": "Imagen ilustrativa creada con IA",
       "foto": "fotos/robo-banco-noche.jpg",
       "zoomDesde": 1.0,
-      "zoomHasta": 1.15
+      "zoomHasta": 1.15,
+      "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "Buenos Aires, 2006",
-      "titulo": "*23 rehenes*",
-      "sub": "y cientos de policías afuera",
-      "texto": "Buenos Aires, 2006. Seis tipos entran a un banco, toman veintitrés rehenes, y afuera se juntan cientos de policías. Todo el país lo está viendo en vivo.",
+      "tipo": "cine",
+      "texto": "Buenos Aires, dos mil seis. Entran a un banco, toman veintitrés rehenes, y afuera se juntan cientos de policías. Todo el país lo está viendo en vivo.",
       "resaltar": [
         "veintitrés",
         "rehenes",
         "en",
         "vivo"
-      ]
+      ],
+      "foto": "fotos/robo-1-cerco.jpg",
+      "titulo": "*23 rehenes*",
+      "sticker": "Y cientos de policías afuera",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15
     },
     {
-      "tipo": "titulo",
-      "pre": "Negociaban lento…",
-      "titulo": "*a propósito*",
-      "sub": "pizzas y feliz cumpleaños 🍕",
+      "tipo": "cine",
       "texto": "Y empiezan a negociar. Pero ojo, negocian lento, a propósito. Piden pizzas para los rehenes… y hasta le cantan el feliz cumpleaños a una de ellas.",
       "resaltar": [
         "lento",
         "propósito",
         "pizzas",
         "cumpleaños"
-      ]
+      ],
+      "foto": "fotos/robo-2-pizzas.jpg",
+      "titulo": "Negociaban *lento*",
+      "sticker": "Pizzas y feliz cumpleaños 🍕",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0
     },
     {
       "tipo": "cine",
@@ -85,20 +91,25 @@
       "credito": "Imagen ilustrativa creada con IA",
       "foto": "fotos/robo-boveda.jpg",
       "zoomDesde": 1.18,
-      "zoomHasta": 1.0
+      "zoomHasta": 1.0,
+      "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "Siete horas después…",
-      "titulo": "*No había nadie*",
-      "sub": "solo los rehenes",
+      "tipo": "cine",
       "texto": "Siete horas después, la policía entra. Los rehenes están bien… pero los ladrones ya no están.",
       "resaltar": [
         "siete",
         "horas",
         "ya",
         "no"
-      ]
+      ],
+      "foto": "fotos/robo-4-vacio.jpg",
+      "titulo": "*No había nadie*",
+      "sticker": "Solo los rehenes",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "golpe": true
     },
     {
       "tipo": "cine",
@@ -128,16 +139,20 @@
       ]
     },
     {
-      "tipo": "titulo",
-      "pre": "¿El plan perfecto?",
-      "titulo": "*Casi.*",
-      "sub": "los delató la esposa de uno",
+      "tipo": "cine",
       "texto": "¿El plan perfecto? Casi. Un mes después, la esposa de uno de ellos fue con la policía… y los delató a todos.",
       "resaltar": [
         "Casi",
         "esposa",
         "delató"
-      ]
+      ],
+      "foto": "fotos/robo-7-denuncia.jpg",
+      "titulo": "¿Perfecto? *Casi.*",
+      "sticker": "Los delató la esposa de uno",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "golpe": true
     },
     {
       "tipo": "eleccion",
@@ -161,12 +176,13 @@
       "oscuro": true
     }
   ],
-  "descripcion": "El 'robo del siglo' al Banco Río de Acassuso (San Isidro, Argentina), 13 de enero de 2006: 23 rehenes, unas 7 horas de negociación, más de 140 cajas de seguridad vaciadas y la fuga por un túnel hacia los desagües en botes inflables. Dejaron armas de juguete y una nota. El botín se estimó en unos 19 millones de dólares. La banda cayó tras la denuncia de la esposa de uno de los integrantes. Fuentes: La Capital (Mar del Plata), El Cronista, Cadena 3 / Noticias Argentinas, El Financiero. Escenas: recreación 3D ilustrativa. 🤖 Animación y voz creadas con IA.",
+  "descripcion": "El 'robo del siglo' al Banco Río de Acassuso (San Isidro, Argentina), 13 de enero de 2006: 23 rehenes, unas 7 horas de negociación, más de 140 cajas de seguridad vaciadas y la fuga por un túnel hacia los desagües en botes inflables. Dejaron armas de juguete y una nota. El botín se estimó en unos 19 millones de dólares. La banda cayó tras la denuncia de la esposa de uno de los integrantes. Fuentes: La Capital (Mar del Plata), El Cronista, Cadena 3 / Noticias Argentinas, El Financiero. Imágenes ilustrativas creadas con IA. 🤖 Animación y voz creadas con IA.",
   "hashtags": [
     "#robodelsiglo",
     "#crimenesreales",
     "#historia",
     "#argentina",
     "#viral"
-  ]
+  ],
+  "musica": "suspenso"
 }
