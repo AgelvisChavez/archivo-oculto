@@ -138,6 +138,14 @@
       "publicado": "2026-12-06T21:15:40.859354-06:00",
       "fb_id": "1484021583869319",
       "fb_link": "https://www.facebook.com/reel/1484021583869319"
+    },
+    "2026-12-17-robo-del-siglo": {
+      "estado": "aprobado",
+      "enviado": "2026-12-08T18:40:13.750527-06:00"
+    },
+    "2026-12-20-robo-securitas": {
+      "estado": "aprobado",
+      "enviado": "2026-12-08T18:40:17.891492-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -247,7 +255,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-08T18:10:08-06:00",
+    "hora": "2026-12-08T18:40:18-06:00",
     "actualizaciones": 0,
     "botones": []
   }
