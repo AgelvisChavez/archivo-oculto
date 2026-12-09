@@ -146,6 +146,10 @@
     "2026-12-20-robo-securitas": {
       "estado": "aprobado",
       "enviado": "2026-12-08T18:40:17.891492-06:00"
+    },
+    "2026-12-19-robo-amberes": {
+      "estado": "aprobado",
+      "enviado": "2026-12-09T03:49:20.982885-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -255,7 +259,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-08T21:40:05-06:00",
+    "hora": "2026-12-09T03:49:21-06:00",
     "actualizaciones": 0,
     "botones": []
   }
