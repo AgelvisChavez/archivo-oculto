@@ -185,5 +185,20 @@
     "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
     "fuente": "modulos/imagenes_ia.py",
     "licencia": "ia"
+  },
+  "amberes-3-camara.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "amberes-5-basura.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
+  },
+  "amberes-6-bosque.jpg": {
+    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+    "fuente": "modulos/imagenes_ia.py",
+    "licencia": "ia"
   }
 }

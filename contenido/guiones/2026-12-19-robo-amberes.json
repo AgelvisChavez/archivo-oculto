@@ -6,7 +6,6 @@
   "voz": "em_santa",
   "velocidad": 1.0,
   "tempo": 1.0,
-  "solo_voz": true,
   "categoria": "robos reales",
   "id": "2026-12-19-robo-amberes",
   "titulo": "¿Te robarías 100 millones en diamantes? Los atrapó un sándwich 🥪",
@@ -26,7 +25,8 @@
         "atreverías",
         "diamantes",
         "Amberes"
-      ]
+      ],
+      "golpe": true
     },
     {
       "tipo": "cine",
@@ -55,15 +55,18 @@
       ]
     },
     {
-      "tipo": "titulo",
-      "pre": "¿Y el código?",
+      "tipo": "cine",
       "titulo": "*Cámara escondida*",
-      "sub": "y una copia de la llave 🔑",
       "texto": "El código lo sacaron con una cámara escondida. Y la llave… se la copiaron.",
       "resaltar": [
         "cámara",
         "llave"
-      ]
+      ],
+      "foto": "fotos/amberes-3-camara.jpg",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "sticker": "Y una copia de la llave 🔑"
     },
     {
       "tipo": "cine",
@@ -80,26 +83,33 @@
       ]
     },
     {
-      "tipo": "titulo",
-      "pre": "Pues no…",
+      "tipo": "cine",
       "titulo": "*Un error tonto*",
-      "sub": "tiraron la basura en un bosque 🌲",
       "texto": "Pues no. Porque cometieron un error muy tonto: tiraron la basura en un bosque junto a la autopista.",
       "resaltar": [
         "error",
         "basura"
-      ]
+      ],
+      "foto": "fotos/amberes-5-basura.jpg",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "sticker": "Tiraron la basura en un bosque 🌲",
+      "golpe": true
     },
     {
-      "tipo": "titulo",
-      "pre": "Y ahí paseaba…",
+      "tipo": "cine",
       "titulo": "*un jubilado enojado*",
-      "sub": "que odiaba que tiraran basura 😤",
       "texto": "Y justo ahí paseaba un señor jubilado que odiaba que le tiraran basura… así que llamó a la policía.",
       "resaltar": [
         "jubilado",
         "policía"
-      ]
+      ],
+      "foto": "fotos/amberes-6-bosque.jpg",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "sticker": "Que odiaba que tiraran basura 😤"
     },
     {
       "tipo": "cine",
@@ -113,7 +123,8 @@
       "resaltar": [
         "nombre",
         "sándwich"
-      ]
+      ],
+      "golpe": true
     },
     {
       "tipo": "titulo",
@@ -124,7 +135,9 @@
       "resaltar": [
         "diez",
         "nunca"
-      ]
+      ],
+      "ambiente": "sirenas",
+      "golpe": true
     },
     {
       "tipo": "eleccion",
@@ -180,5 +193,7 @@
       "nombre": "Ámbito",
       "url": "https://www.ambito.com/mundo/el-robo-sacado-una-pelicula-hollywood-100-millones-dolares-diamantes-y-un-plan-perfecto-n6105905"
     }
-  ]
+  ],
+  "musica": "suspenso",
+  "publicar_desde": "2026-12-11"
 }
