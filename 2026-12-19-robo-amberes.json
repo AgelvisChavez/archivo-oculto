@@ -1,0 +1,199 @@
+{
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "ROBOS REALES · CASO VERIFICADO",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "velocidad": 1.0,
+  "tempo": 1.0,
+  "categoria": "robos reales",
+  "id": "2026-12-19-robo-amberes",
+  "titulo": "¿Te robarías 100 millones en diamantes? Los atrapó un sándwich 🥪",
+  "escenas": [
+    {
+      "tipo": "cine",
+      "foto": "fotos/amberes-distrito.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "35% 50%",
+      "titulo": "¿Te robarías *100 millones* en diamantes?",
+      "tamTitulo": 84,
+      "sticker": "Amberes · *2003*",
+      "credito": "Foto: Kristina D.C. Hoeppner · CC BY-SA · Wikimedia",
+      "texto": "¿Te atreverías a robar cien millones de dólares en diamantes… de una de las bóvedas más seguras del mundo? Porque unos tipos lo hicieron. Amberes, Bélgica, dos mil tres.",
+      "resaltar": [
+        "atreverías",
+        "diamantes",
+        "Amberes"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/amberes-puerta-boveda.jpg",
+      "zoomDesde": 1.12,
+      "zoomHasta": 1.0,
+      "encuadre": "62% 50%",
+      "titulo": "Esto tenían *que pasar*",
+      "sticker": "Puerta de *30 cm*",
+      "credito": "Bóveda ilustrativa · Foto: ell brown · CC BY-SA · Flickr",
+      "texto": "Y mira lo que tenían que pasar: una puerta de treinta centímetros, con llave y código… y sensores de calor, de movimiento, de luz, y hasta sísmicos.",
+      "resaltar": [
+        "treinta",
+        "sensores"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "¿Y el sensor de calor?",
+      "titulo": "*Un palo de escoba*",
+      "sub": "con un pedazo de espuma 🧹",
+      "texto": "¿Y sabes cómo burlaron el sensor de calor? Según la policía… con un palo de escoba y un pedazo de espuma.",
+      "resaltar": [
+        "escoba",
+        "espuma"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "titulo": "*Cámara escondida*",
+      "texto": "El código lo sacaron con una cámara escondida. Y la llave… se la copiaron.",
+      "resaltar": [
+        "cámara",
+        "llave"
+      ],
+      "foto": "fotos/amberes-3-camara.jpg",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "sticker": "Y una copia de la llave 🔑"
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/amberes-cajas.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "titulo": "En un *fin de semana*",
+      "sticker": "+100 cajas *vacías*",
+      "credito": "Cajas ilustrativas · Foto: noahjeppson · CC BY-SA · Flickr",
+      "texto": "Y en un solo fin de semana vaciaron más de cien cajas fuertes. El plan perfecto, ¿no?",
+      "resaltar": [
+        "cien",
+        "perfecto"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "titulo": "*Un error tonto*",
+      "texto": "Pues no. Porque cometieron un error muy tonto: tiraron la basura en un bosque junto a la autopista.",
+      "resaltar": [
+        "error",
+        "basura"
+      ],
+      "foto": "fotos/amberes-5-basura.jpg",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "sticker": "Tiraron la basura en un bosque 🌲",
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "titulo": "*un jubilado enojado*",
+      "texto": "Y justo ahí paseaba un señor jubilado que odiaba que le tiraran basura… así que llamó a la policía.",
+      "resaltar": [
+        "jubilado",
+        "policía"
+      ],
+      "foto": "fotos/amberes-6-bosque.jpg",
+      "credito": "Imagen ilustrativa creada con IA",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "sticker": "Que odiaba que tiraran basura 😤"
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/amberes-sandwich.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "titulo": "Lo que *había adentro*",
+      "sticker": "Salami a *medio comer*",
+      "credito": "Foto ilustrativa: stu_spivack · CC BY-SA · Wikimedia",
+      "texto": "Y en la bolsa había documentos con el nombre del jefe, cintas de video… y un sándwich de salami a medio comer.",
+      "resaltar": [
+        "nombre",
+        "sándwich"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "titulo",
+      "pre": "¿Y los diamantes?",
+      "titulo": "*Nunca aparecieron*",
+      "sub": "al jefe le dieron 10 años 💎",
+      "texto": "Al jefe le dieron diez años de cárcel. Pero los diamantes… nunca aparecieron.",
+      "resaltar": [
+        "diez",
+        "nunca"
+      ],
+      "ambiente": "sirenas",
+      "golpe": true
+    },
+    {
+      "tipo": "eleccion",
+      "titulo": "¿Qué *fueron*?",
+      "oscuro": true,
+      "tElegir": 0.7,
+      "opciones": [
+        {
+          "emoji": "🧠",
+          "texto": "Genios *sin suerte*"
+        },
+        {
+          "emoji": "🥪",
+          "texto": "Tontos *con suerte*"
+        }
+      ],
+      "texto": "¿Tú qué dices: genios con mala suerte… o tontos con suerte? Te leo en los comentarios.",
+      "resaltar": [
+        "genios",
+        "tontos"
+      ]
+    }
+  ],
+  "descripcion": "Burlaron una de las bóvedas más seguras del mundo… y los delató un sándwich de salami. El robo de diamantes de Amberes, 2003. ¿Genios o tontos con suerte? 👇\n\n🤖 Animación y voz creadas con IA. Fotos ilustrativas: Kristina D.C. Hoeppner (CC BY-SA), ell brown (CC BY-SA), noahjeppson (CC BY-SA), stu_spivack (CC BY-SA).",
+  "hashtags": [
+    "#robo",
+    "#diamantes",
+    "#truecrime",
+    "#amberes",
+    "#historiasreales",
+    "#crimenesreales",
+    "#misterio",
+    "#heist"
+  ],
+  "fuentes": [
+    {
+      "nombre": "BBC News Mundo (vía Acento)",
+      "url": "https://acento.com.do/bbc-news-mundo/los-diamantes-de-amberes-como-fueron-descubiertos-los-protagonistas-del-robo-del-siglo-gracias-a-un-palo-de-escoba-una-comadreja-y-un-sandwich-de-salami-9591358.html"
+    },
+    {
+      "nombre": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief"
+    },
+    {
+      "nombre": "Time",
+      "url": "https://content.time.com/time/specials/packages/article/0,28804,1865132_1865133_1865220,00.html"
+    },
+    {
+      "nombre": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Antwerp_diamond_heist"
+    },
+    {
+      "nombre": "Ámbito",
+      "url": "https://www.ambito.com/mundo/el-robo-sacado-una-pelicula-hollywood-100-millones-dolares-diamantes-y-un-plan-perfecto-n6105905"
+    }
+  ],
+  "musica": "suspenso",
+  "publicar_desde": "2026-12-11"
+}
