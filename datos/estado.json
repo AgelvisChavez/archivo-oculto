@@ -140,8 +140,13 @@
       "fb_link": "https://www.facebook.com/reel/1484021583869319"
     },
     "2026-12-17-robo-del-siglo": {
-      "estado": "aprobado",
-      "enviado": "2026-12-08T18:40:13.750527-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-08T18:40:13.750527-06:00",
+      "media_id": "18379313521213817",
+      "link": "https://www.instagram.com/reel/DgxOu6zyUYR/",
+      "publicado": "2026-12-10T07:11:43.117259-06:00",
+      "fb_id": "1530398320151550",
+      "fb_link": "https://www.facebook.com/reel/1530398320151550"
     },
     "2026-12-20-robo-securitas": {
       "estado": "publicado",
@@ -268,11 +273,19 @@
       "hora": "2026-12-09T07:11:09-06:00",
       "media_id": "18036013121681125",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-10",
+      "turno": "07:00",
+      "video": "2026-12-17-robo-del-siglo",
+      "hora": "2026-12-10T07:11:43-06:00",
+      "media_id": "18379313521213817",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-10T06:40:06-06:00",
+    "hora": "2026-12-10T07:10:06-06:00",
     "actualizaciones": 0,
     "botones": []
   }
