@@ -158,9 +158,14 @@
       "fb_link": "https://www.facebook.com/reel/1520676596667118"
     },
     "2026-12-19-robo-amberes": {
-      "estado": "aprobado",
+      "estado": "publicado",
       "enviado": "2026-12-09T03:49:20.982885-06:00",
-      "errores": 1
+      "errores": 1,
+      "media_id": "18000075798100860",
+      "link": "https://www.instagram.com/reel/Dgz247XIDbr/",
+      "publicado": "2026-12-11T07:41:05.906293-06:00",
+      "fb_id": "1284242770735592",
+      "fb_link": "https://www.facebook.com/reel/1284242770735592"
     }
   },
   "telegram_offset": 999130571,
@@ -282,11 +287,19 @@
       "hora": "2026-12-10T07:11:43-06:00",
       "media_id": "18379313521213817",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-11",
+      "turno": "07:00",
+      "video": "2026-12-19-robo-amberes",
+      "hora": "2026-12-11T07:41:05-06:00",
+      "media_id": "18000075798100860",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-11T07:10:06-06:00",
+    "hora": "2026-12-11T07:40:07-06:00",
     "actualizaciones": 0,
     "botones": []
   }
