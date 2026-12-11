@@ -57,7 +57,12 @@ def _seguro(fn, *a):
 
 
 def leer_botones(est):
-    actualizaciones = tg_actualizaciones(est.get("telegram_offset", 0))
+    try:
+        actualizaciones = tg_actualizaciones(est.get("telegram_offset", 0))
+    except Exception as e:
+        # un corte de conexión con Telegram no debe tumbar la ejecución: los botones se leen en la próxima
+        print("  aviso Telegram (no grave), sigo sin leer botones:", str(e)[:200])
+        actualizaciones = []
     print(f"Telegram: {len(actualizaciones)} actualizaciones nuevas")
     # diagnóstico visible en el repo: qué recibió el bot en la última revisión
     est["ultima_revision"] = {"hora": ahora().isoformat(timespec="seconds"), "actualizaciones": len(actualizaciones),

@@ -29,5 +29,14 @@ jobs:
         if: always()
         run: |
           git config user.name "archivo-oculto-bot"; git config user.email "bot@users.noreply.github.com"
-          git add datos/estado.json
-          git diff --cached --quiet || (git commit -m "Estado actualizado" && git pull --rebase && git push)
+          # La PC guarda el mismo archivo: si guardó mientras corría esto, se junta con lo suyo en vez de chocar.
+          cp datos/estado.json /tmp/estado_mio.json
+          for intento in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 -m modulos.fusionar_estado /tmp/estado_mio.json datos/estado.json
+            git add datos/estado.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Estado actualizado" && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
