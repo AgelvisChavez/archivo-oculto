@@ -1,0 +1,203 @@
+{
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "DINERO REAL · CASO VERIFICADO",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "velocidad": 1.0,
+  "tempo": 1.08,
+  "categoria": "dinero y millonarios",
+  "id": "ejemplo-disco-bitcoin-corto",
+  "titulo": "Tiró 8.000 bitcoins a la basura… y nunca los recuperó 🗑️",
+  "escenas": [
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-1-basura.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.0,
+      "titulo": "*8.000 bitcoins*… a la basura 🗑️",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Tiró ocho mil bitcoins a la basura… y nunca los pudo recuperar.",
+      "resaltar": [
+        "ocho mil",
+        "basura"
+      ],
+      "golpe": true,
+      "tamTitulo": 88
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-2-gales.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.22,
+      "titulo": "Gales, *2013*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Gales, dos mil trece.",
+      "resaltar": [
+        "Gales"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-3-bolsa.jpg",
+      "zoomDesde": 1.22,
+      "zoomHasta": 1.0,
+      "titulo": "Una bolsa *más*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Un hombre limpia su casa y saca una bolsa al basurero.",
+      "resaltar": [
+        "bolsa"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-4-disco.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.3,
+      "titulo": "Un disco duro *viejo*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Adentro va un disco duro viejo… con las claves de sus bitcoins.",
+      "resaltar": [
+        "disco",
+        "claves"
+      ],
+      "golpe": true,
+      "sticker": "Las *claves* adentro"
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-5-monedas.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.0,
+      "titulo": "Casi *no valían nada*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "En ese momento casi no valían nada.",
+      "resaltar": [
+        "nada"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-6-grafica.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.25,
+      "titulo": "El bitcoin *se dispara* 📈",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Pero el bitcoin se dispara… y él corre al basurero.",
+      "resaltar": [
+        "dispara",
+        "corre"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "pre": "¿Y el disco?",
+      "titulo": "*Enterrado*",
+      "sub": "bajo toneladas de basura",
+      "texto": "El disco ya está enterrado bajo toneladas de basura.",
+      "resaltar": [
+        "enterrado",
+        "toneladas"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-7-relleno.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.22,
+      "titulo": "Ofrece *una parte*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Le ofrece a la ciudad una parte de la fortuna si lo dejan excavar.",
+      "resaltar": [
+        "parte",
+        "excavar"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-8-oficina.jpg",
+      "zoomDesde": 1.22,
+      "zoomHasta": 1.0,
+      "titulo": "La ciudad: *no*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "La ciudad dice que no.",
+      "resaltar": [
+        "no"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-9-juzgado.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.25,
+      "titulo": "Caso *cerrado* ⚖️",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "La demanda… y en dos mil veinticinco un juez cierra el caso.",
+      "resaltar": [
+        "demanda",
+        "cierra"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/bitcoin-7-relleno.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.0,
+      "titulo": "*Sigue ahí abajo*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Hoy valen una fortuna… y siguen ahí abajo.",
+      "resaltar": [
+        "fortuna",
+        "abajo"
+      ],
+      "encuadre": "40% 60%"
+    },
+    {
+      "tipo": "eleccion",
+      "titulo": "¿Qué *harías*?",
+      "oscuro": true,
+      "tElegir": 0.7,
+      "opciones": [
+        {
+          "emoji": "⛏️",
+          "texto": "Seguir *buscando*"
+        },
+        {
+          "emoji": "🚶",
+          "texto": "Olvidarlo *y seguir*"
+        }
+      ],
+      "texto": "¿Tú seguirías buscando… o lo olvidarías?",
+      "resaltar": [
+        "buscando",
+        "olvidarías"
+      ]
+    }
+  ],
+  "descripcion": "En 2013 tiró a la basura un disco duro con las claves de 8.000 bitcoins. Años después pidió excavar el basurero, la ciudad dijo que no y en 2025 un juez cerró el caso. ¿Seguirías buscando? 👇\n\n🤖 Animación y voz creadas con IA.",
+  "hashtags": [
+    "#bitcoin",
+    "#dinero",
+    "#millonarios",
+    "#historiasreales",
+    "#datoscuriosos"
+  ],
+  "fuentes": [
+    {
+      "nombre": "ITV News Wales",
+      "url": "https://www.itv.com/news/wales/2025-01-09/bitcoin-miners-bid-to-recover-600m-hard-drive-thrown-out"
+    },
+    {
+      "nombre": "Sentencia del High Court (National Archives)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2025/22"
+    },
+    {
+      "nombre": "Fortune",
+      "url": "https://fortune.com/2025/01/10/uk-bitcoin-hard-drive-landfill-ruling"
+    }
+  ],
+  "musica": "suspenso",
+  "nota": "EJEMPLO de estructura y ritmo (no se publica tal cual): antes de usar este caso, verifica las fuentes y genera las fotos. 12 escenas cortas, ~105 palabras, gancho con el final y la cifra."
+}

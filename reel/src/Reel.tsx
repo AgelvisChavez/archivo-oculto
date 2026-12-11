@@ -55,15 +55,17 @@ const Subtitulo: React.FC<{ palabras: Palabra[]; oscuro: boolean }> = ({ palabra
     <div
       style={{
         position: "absolute",
-        top: 1330,
-        left: 90,
-        right: 90,
+        top: 1230,
+        left: 70,
+        right: 70,
         textAlign: "center",
         fontFamily: SANS,
-        fontWeight: 600,
-        fontSize: 50,
-        lineHeight: 1.15,
-        color: oscuro ? "#ffffffcc" : "#2a2724",
+        fontWeight: 800,
+        fontSize: 72,
+        lineHeight: 1.1,
+        letterSpacing: "-0.02em",
+        textShadow: oscuro ? "0 0 6px #000, 0 4px 18px rgba(0,0,0,0.9)" : undefined,
+        color: oscuro ? "#ffffffdd" : "#2a2724",
         opacity: aparicion,
         translate: `0px ${(1 - aparicion) * 10}px`,
       }}
@@ -74,11 +76,11 @@ const Subtitulo: React.FC<{ palabras: Palabra[]; oscuro: boolean }> = ({ palabra
           <span
             key={i}
             style={{
-              fontWeight: activa || p.clave ? 800 : 600,
-              color: p.clave ? C.rojo : activa ? (oscuro ? "#fff" : C.tinta) : undefined,
+              fontWeight: 800, display: "inline-block", scale: activa ? 1.12 : 1,
+              color: p.clave ? C.rojo : activa ? (oscuro ? "#ffe14d" : C.tinta) : undefined, marginRight: "0.25em",
             }}
           >
-            {p.w}{" "}
+            {p.w}
           </span>
         );
       })}

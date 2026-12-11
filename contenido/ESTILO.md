@@ -20,8 +20,9 @@ Estas reglas mandan sobre cualquier otra guía más vieja del repo.
   "y ahí viene lo raro". Segunda persona: "te acuestas temprano, duermes tus ocho horas… y ahí siguen".
 - **Gancho directo en la primera frase**, sin "¿sabías que…?" ni "hoy te cuento".
   Ej.: "Si tienes ojeras, dormir más no te las va a quitar."
-- 45 a 70 segundos (≈ 140-220 palabras). Cada 3-4 segundos, un dato o giro nuevo.
+- 30 a 40 segundos (≈ 100-120 palabras). Cada 2-4 segundos, un corte de imagen y un dato o giro nuevo.
+- Primera frase: el final más raro de la historia + la cifra (máx. 15 palabras). Ej.: "Tiró ocho mil bitcoins a la basura… y nunca los pudo recuperar."
 - Números escritos como se dicen ("mil trescientas cincuenta toneladas").
-- Cierre con pregunta de dos bandos y una acción ("envíaselo a ese amigo que…", "comenta A o B").
+- Cierre con pregunta corta de dos bandos ("¿Genios con mala suerte… o tontos con suerte?"). Sin pedir comentarios.
 - Solo hechos con 2 o más fuentes fiables; sin caras reales identificables, nada gráfico, nada difamatorio.
 - Descripción con "🤖 Animación y voz creadas con IA" y créditos de fotos.

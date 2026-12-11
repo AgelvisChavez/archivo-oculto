@@ -37,9 +37,9 @@ export const EscenaCine: React.FC<EP> = ({ e }) => {
         </div>
       ) : null}
       {e.credito ? (
-        <div style={{ position: "absolute", top: 1250, left: 100, right: 100, textAlign: "center", fontFamily: MONO, fontSize: 20, color: "#ffffff70" }}>{e.credito}</div>
+        <div style={{ position: "absolute", top: 1530, left: 100, right: 100, textAlign: "center", fontFamily: MONO, fontSize: 18, color: "#ffffff60" }}>{e.credito}</div>
       ) : null}
-      {e.sticker ? <Sticker texto={e.sticker} desde={Math.min(1.0, e.dur * 0.3)} x={e.stickerX ?? 560} y={e.stickerY ?? 1110} giro={-5} rojo /> : null}
+      {e.sticker ? <Sticker texto={e.sticker} desde={Math.min(1.0, e.dur * 0.3)} x={e.stickerX ?? 560} y={e.stickerY ?? 1060} giro={-5} rojo /> : null}
     </AbsoluteFill>
   );
 };

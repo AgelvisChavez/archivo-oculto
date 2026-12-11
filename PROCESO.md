@@ -1,14 +1,17 @@
-# Proceso diario del "cerebro" (formato ROBOS Y CRÍMENES REALES)
+# Proceso diario del "cerebro" (formato DINERO Y MILLONARIOS)
 
 > Vigente desde diciembre 2026. Los formatos anteriores (ciencia/espacio en 3D con Blender,
 > misterios con `modulos/motion.py`) quedan SOLO como archivo: no se usan para videos nuevos.
 > El estilo de voz y guion está también en `contenido/ESTILO.md`.
 
 Este archivo son las instrucciones que sigue Claude cada día (tarea programada) para crear los Reels.
-Tema de la cuenta: **robos, estafas y crímenes reales** contados como si le hablaras al público,
-en español latino, con imágenes cinematográficas oscuras, voz Kokoro y música de suspenso.
-Modelos de referencia: `contenido/guiones/2026-12-18-robo-louvre.json` (el que mejor funcionó),
-`2026-12-20-robo-securitas.json` y `2026-12-17-robo-del-siglo.json`.
+Tema de la cuenta (elegido por el dueño el 11 dic. 2026): **dinero y millonarios**: fortunas perdidas
+por un error, decisiones de millones, errores de bancos, golpes de suerte y caídas enormes, contados
+como si le hablaras al público, en español latino, con imágenes cinematográficas, voz Kokoro y música de suspenso.
+Modelo de referencia: `contenido/ejemplos/disco-bitcoin-corto.json` (12 escenas cortas, ~35 s).
+El ritmo corto viene de `contenido/ejemplos/amberes-corto.json`.
+Los robos largos (Louvre, Securitas, Robo del siglo) **no** funcionaron: 5-6 me gusta cada uno, y la
+gente dejaba los videos de 50-60 s a los 7-13 s.
 
 ## Preparación
 ```bash
@@ -21,13 +24,17 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
 **no repetir casos**.
 
 ## Módulo 1 – Elegir el caso
-1. Busca casos reales de: robos y atracos famosos, golpes con planes ingeniosos, estafas enormes,
-   fugas de prisión, secuestros con giro, crímenes que se resolvieron por un detalle tonto.
+1. Busca casos reales de: fortunas tiradas o perdidas por un descuido, ventas absurdas (vender una
+   parte de una empresa gigante por casi nada), empresas que rechazaron un negocio de millones,
+   errores de bancos, millonarios que lo perdieron todo en días, trueques o apuestas que salieron bien,
+   precios ridículos de cosas famosas. Lista de arranque: disco duro con bitcoins en la basura,
+   pizzas pagadas con bitcoins, el 10 % de Apple vendido por 800 dólares, Blockbuster y Netflix,
+   20 mil millones perdidos en 2 días, el error de Citibank, el clip rojo, el logo de Nike, Kodak, Mansa Musa.
    Prioriza (a) lo que se está comentando esta semana (aniversarios, juicios, series/documentales
    nuevos, noticias), (b) casos clásicos con un giro que casi nadie conoce.
-2. El caso tiene que tener **"maldad"**: tensión, amenaza, un plan frío o un giro oscuro. Lo que el
-   dueño de la cuenta pidió: más oscuro y con más emoción. Lo que NO funcionó: historias "simpáticas"
-   sin amenaza (Amberes 2003 con el sándwich no le gustó).
+2. El caso tiene que tener **un giro de dinero enorme y fácil de entender**: una cifra que duela
+   ("ocho mil bitcoins", "ochocientos dólares") y un "¿cómo pudo pasar?". El dueño pidió emoción:
+   nada de clases de finanzas ni consejos de inversión.
 3. Si hay métricas, prioriza el tipo de caso que tuvo más vistas, compartidos y retención.
 4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatos: título, gancho, por qué engancha, nota 1-10.
 
@@ -41,28 +48,32 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
   nada de difamación, nada que enseñe a cometer un delito paso a paso.
 
 ## Módulo 3 – Guionista
-Crea `contenido/guiones/AAAA-MM-DD-robo-<slug>.json` copiando la estructura de los modelos. Reglas:
-- **Gancho en segunda persona, hablándole al público**, con la cifra más fuerte:
-  "¿Serías capaz de robar ochenta y ocho millones de euros… en siete minutos?",
-  "Imagina que vas manejando de noche… te para la policía… pero no son policías."
-  Seguido de "Porque unos tipos lo hicieron." Nada de "Hoy te voy a contar".
-- 50 a 65 segundos de voz (≈ 150-200 palabras), 8 a 10 escenas.
+Crea `contenido/guiones/AAAA-MM-DD-dinero-<slug>.json` copiando la estructura de los modelos. Reglas:
+- **Gancho = el final absurdo + la cifra, en la primera frase (máx. 15 palabras)**. La gente se queda
+  para saber CÓMO pasó: "Tiró ocho mil bitcoins a la basura… y nunca los pudo recuperar.",
+  "Era dueño del diez por ciento de Apple… y lo vendió por ochocientos dólares."
+  PROHIBIDO repetir la fórmula "¿Te atreverías / Serías capaz…? Porque unos tipos lo hicieron"
+  (ya salió en 3 videos seguidos) y nada de "Hoy te voy a contar".
+- **30 a 40 segundos de voz (≈ 100-120 palabras), 10 a 13 escenas.** Cada escena dura 2-4 s
+  (máx. 12 palabras de `texto`): la primera imagen cambia antes de los 3 segundos.
+  Motivo (métricas reales): en videos de 50-60 s la gente se quedaba solo 7-13 s de promedio.
 - Sigue hablándole a la persona en todo el video ("¿Y sabes cómo…?", "Ojo…", "Imagina…").
 - Un giro cada 8-10 segundos, frases cortas, pausas con "…".
-- Cierre con pregunta de dos bandos que invite a comentar ("¿Tú qué habrías hecho…?").
+- Cierre con pregunta corta de dos bandos (máx. 10 palabras), sin "te leo en los comentarios"
+  ni "comenta y subo la parte 2" (Instagram no paga videos que piden comentarios).
 - Números escritos como se dicen ("ciento cuarenta") para que la voz los lea bien.
 - Campos fijos del guion:
   `"formato": "reel"`, `"motor_voz": "kokoro"`, `"voz": "em_santa"`, `"velocidad": 1.0`,
-  `"tempo": 1.0`, `"musica": "suspenso"`, `"etiqueta": "ROBOS REALES · CASO VERIFICADO"`,
-  `"categoria": "robos reales"`, `titulo`, `descripcion` (resumen con fechas y cifras, fuentes y
+  `"tempo": 1.0`, `"musica": "suspenso"`, `"etiqueta": "DINERO REAL · CASO VERIFICADO"`,
+  `"categoria": "dinero y millonarios"`, `titulo`, `descripcion` (resumen con fechas y cifras, fuentes y
   "🤖 Animación y voz creadas con IA."), 5 hashtags, `fuentes`, y `publicar_desde` (ver abajo).
 - Marca `"golpe": true` en 3-5 escenas de giro (el gancho, la amenaza, la revelación): ahí suena un
   golpe grave en la música.
 
 ### Escenas (campo `tipo`)
-- `cine` (la mayoría, **al menos 6 de cada 10 escenas deben tener imagen**): `foto`
-  ("fotos/<archivo>.jpg"), `titulo`, `sticker`, `credito`, `zoomDesde`/`zoomHasta` (alterna 1.0→1.15
-  y 1.15→1.0). Para fotos horizontales: `"contener": true`.
+- `cine` (la mayoría, **al menos 8 de cada 10 escenas deben tener imagen**): `foto`
+  ("fotos/<archivo>.jpg"), `titulo`, `sticker`, `credito`, `zoomDesde`/`zoomHasta` (alterna 1.0→1.25
+  y 1.25→1.0: movimiento que se note). Puedes repetir una foto con otro `encuadre` y otro zoom. Para fotos horizontales: `"contener": true`.
 - `nota`: nota escrita a mano que aparece letra por letra (`nota`: el texto). Para mensajes, amenazas,
   frases dichas.
 - `clave`: pantalla de inicio de sesión que escribe una contraseña (`contrasena`, `revela`, `sistema`).
@@ -73,11 +84,11 @@ Crea `contenido/guiones/AAAA-MM-DD-robo-<slug>.json` copiando la estructura de l
 
 ### Imágenes
 1. **Generador local (preferido, gratis e ilimitado):** escribe un `pedidos.json` así:
-   `[{"archivo": "robo-x-1.jpg", "prompt": "<escena en inglés>, cinematic true crime documentary photo, night, dramatic", "semilla": 1}]`
+   `[{"archivo": "dinero-x-1.jpg", "prompt": "<escena en inglés>, cinematic documentary photo, dramatic lighting", "semilla": 1}]`
    y ejecuta
    `.img-env/bin/python -m modulos.imagenes_ia pedidos.json reel/public/fotos` (~1 min por imagen).
-   Prompts en inglés, oscuros, de lugares y objetos (patrullas, bóvedas, puertas, billetes, camiones,
-   túneles). **Sin personas por defecto** (no pongas `"personas": true`). El filtro de seguridad está
+   Prompts en inglés, de lugares y objetos (billetes, monedas, discos duros, bóvedas, basureros,
+   oficinas, mansiones, pantallas de bolsa). **Sin personas por defecto** (no pongas `"personas": true`). El filtro de seguridad está
    activo: si una imagen se descarta, cambia el prompt o la semilla.
 2. **Fotos reales con licencia libre** (Openverse/Wikimedia) para el lugar real del caso; descárgalas
    por `https://images.weserv.nl/?url=` y apunta autor y licencia.
@@ -91,7 +102,7 @@ Crea `contenido/guiones/AAAA-MM-DD-robo-<slug>.json` copiando la estructura de l
 python -m modulos.reel contenido/guiones/<id>.json      # voz + música + render, ~3-5 min
 ```
 Comprobaciones OBLIGATORIAS antes de entregarlo:
-1. Duración 50-65 s (`ffprobe`).
+1. Duración 30-40 s (`ffprobe`).
 2. **Que la voz se entienda en el video final**: extrae el audio a 16 kHz y transcríbelo con
    `.voz-env/bin/python -m modulos.tiempos audio16.wav salida.json`; deben salir ≥ 90 % de las
    palabras del guion. Si no, NO lo entregues (hubo un error de audio que hacía sonar la voz como
@@ -104,7 +115,7 @@ Comprobaciones OBLIGATORIAS antes de entregarlo:
 La configuración tiene `aprobacion_manual: false`: lo que entra a `cola-videos` se publica solo
 en Instagram y Facebook en los turnos 07:00 / 12:30 / 19:30 (hora de Texas), máx. 3 por día.
 1. Pon en el guion `"publicar_desde": "AAAA-MM-DD"` = el primer día sin video programado
-   (mira los `publicar_desde` de la cola), para que salga **un robo por día**.
+   (mira los `publicar_desde` de la cola), para que salga **un video por día**.
 2. En `main`: commit de guiones, ideas, fotos y créditos (los .mp4 NO van en main).
    `git pull --rebase` antes de hacer push.
 3. Copia `<id>.mp4` y `<id>.json` a la rama `cola-videos`:
@@ -113,4 +124,4 @@ git worktree add /tmp/cola origin/cola-videos
 cp contenido/videos/<id>.mp4 contenido/guiones/<id>.json /tmp/cola/
 cd /tmp/cola && git add . && git commit -m "Cola: <id>" && git push origin HEAD:cola-videos
 ```
-4. Nunca pongas en la cola videos del formato viejo (ciencia, espacio, misterios).
+4. Nunca pongas en la cola videos de los formatos viejos (ciencia, espacio, misterios, robos largos).
