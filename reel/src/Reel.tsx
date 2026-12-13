@@ -77,7 +77,7 @@ const Subtitulo: React.FC<{ palabras: Palabra[]; oscuro: boolean }> = ({ palabra
             key={i}
             style={{
               fontWeight: 800, display: "inline-block", scale: activa ? 1.12 : 1,
-              color: p.clave ? C.rojo : activa ? (oscuro ? "#ffe14d" : C.tinta) : undefined, marginRight: "0.25em",
+              color: p.clave ? C.rojo : activa ? (oscuro ? "#ffe14d" : C.tinta) : undefined, marginRight: "0.4em",
             }}
           >
             {p.w}

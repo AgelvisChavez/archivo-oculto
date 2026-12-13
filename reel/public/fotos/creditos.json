@@ -200,5 +200,55 @@
     "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
     "fuente": "modulos/imagenes_ia.py",
     "licencia": "ia"
+  },
+  "apple-1-logo.jpg": {
+    "credito": "Foto: Daniel Dudek · CC BY 2.0",
+    "fuente": "https://www.flickr.com/photos/57296780@N05/7157645924",
+    "licencia": "cc-by"
+  },
+  "apple-2-garaje.jpg": {
+    "credito": "Foto: Mathieu Thouvenin · CC BY-SA 2.0",
+    "fuente": "https://commons.wikimedia.org/w/index.php?curid=10484016",
+    "licencia": "cc-by-sa"
+  },
+  "apple-3-apple1-caja.jpg": {
+    "credito": "Foto: euthman · CC BY 2.0",
+    "fuente": "https://www.flickr.com/photos/78147607@N00/281712899",
+    "licencia": "cc-by"
+  },
+  "apple-4-circuito.jpg": {
+    "credito": "Foto: Maksym Kozlenko · CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/w/index.php?curid=98511152",
+    "licencia": "cc-by-sa"
+  },
+  "apple-4b-museo.jpg": {
+    "credito": "Foto: The wub · CC BY-SA 4.0",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Apple-1,_1976,_Computer_History_Museum.jpg",
+    "licencia": "cc-by-sa"
+  },
+  "apple-5-casa.jpg": {
+    "credito": "Foto: Matthew Paul Argall · CC BY 2.0",
+    "fuente": "https://www.flickr.com/photos/79157069@N03/48873534487",
+    "licencia": "cc-by"
+  },
+  "apple-6-llaves.jpg": {
+    "credito": "Foto: Images_of_Money · CC BY 2.0",
+    "fuente": "https://www.flickr.com/photos/59937401@N07/5856943775",
+    "licencia": "cc-by"
+  },
+  "apple-7-billetes.jpg": {
+    "credito": "Foto: 401(K) 2013 · CC BY-SA 2.0",
+    "fuente": "https://www.flickr.com/photos/68751915@N05/6355280919",
+    "licencia": "cc-by-sa"
+  },
+  "apple-8-sobre.jpg": {
+    "credito": "Foto: rynosoft · CC BY 2.0",
+    "fuente": "https://www.flickr.com/photos/10692244@N00/3301890426",
+    "licencia": "cc-by"
+  },
+  "apple-9-wallstreet.jpg": {
+    "credito": "Foto: Alex Proimos · CC BY 2.0",
+    "fuente": "https://commons.wikimedia.org/w/index.php?curid=25650653",
+    "licencia": "cc-by"
   }
 }
