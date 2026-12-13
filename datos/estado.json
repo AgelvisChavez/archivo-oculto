@@ -166,6 +166,15 @@
       "publicado": "2026-12-11T07:41:05.906293-06:00",
       "fb_id": "1284242770735592",
       "fb_link": "https://www.facebook.com/reel/1284242770735592"
+    },
+    "2026-12-13-dinero-apple-800": {
+      "estado": "publicado",
+      "enviado": "2026-12-13T16:33:57.274410-06:00",
+      "media_id": "18102684935410576",
+      "link": "https://www.instagram.com/reel/Dg59kkHIO7p/",
+      "publicado": "2026-12-13T16:34:38.839362-06:00",
+      "fb_id": "1044794772002999",
+      "fb_link": "https://www.facebook.com/reel/1044794772002999"
     }
   },
   "telegram_offset": 999130571,
@@ -295,11 +304,19 @@
       "hora": "2026-12-11T07:41:05-06:00",
       "media_id": "18000075798100860",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-13",
+      "turno": "12:30",
+      "video": "2026-12-13-dinero-apple-800",
+      "hora": "2026-12-13T16:34:38-06:00",
+      "media_id": "18102684935410576",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-13T16:10:06-06:00",
+    "hora": "2026-12-13T16:33:57-06:00",
     "actualizaciones": 0,
     "botones": []
   }
