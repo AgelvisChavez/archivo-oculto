@@ -54,6 +54,11 @@ Crea `contenido/guiones/AAAA-MM-DD-dinero-<slug>.json` copiando la estructura de
   "Era dueño del diez por ciento de Apple… y lo vendió por ochocientos dólares."
   PROHIBIDO repetir la fórmula "¿Te atreverías / Serías capaz…? Porque unos tipos lo hicieron"
   (ya salió en 3 videos seguidos) y nada de "Hoy te voy a contar".
+- **Los 2 primeros segundos deciden todo** (el video de Apple: la gente se fue a los 3,4 s de promedio).
+  Pon `"gancho_pantalla"` en el guion: el dato que sorprende en máx. 7 palabras, con la cifra entre
+  asteriscos para resaltarla, ej. `"Vendió el 10% de Apple por *800 dólares*"`. Sale grande desde el
+  primer cuadro hasta los 2,5 s. La primera escena es la foto más fuerte del video (nunca un logo ni
+  una pantalla de título), y la voz empieza en el segundo 0 con el dato, sin silencio ni introducción.
 - **30 a 40 segundos de voz (≈ 100-120 palabras), 10 a 13 escenas.** Cada escena dura 2-4 s
   (máx. 12 palabras de `texto`): la primera imagen cambia antes de los 3 segundos.
   Motivo (métricas reales): en videos de 50-60 s la gente se quedaba solo 7-13 s de promedio.

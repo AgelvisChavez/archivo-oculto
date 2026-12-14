@@ -395,7 +395,8 @@ def crear(ruta_guion):
     guardar_wav(pub / "audio.wav", pista)
 
     props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"), "paleta": g.get("paleta", "cobalto"),
-             "audio": f"{vid}/audio.wav", "total": total, "escenas": escenas}
+             "audio": f"{vid}/audio.wav", "total": total, "escenas": escenas,
+             "gancho_pantalla": g.get("gancho_pantalla", "")}
     ruta_props = trabajo / "props.json"
     ruta_props.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
 

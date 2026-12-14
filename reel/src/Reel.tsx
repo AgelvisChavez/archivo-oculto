@@ -12,6 +12,7 @@ export type ReelProps = {
   audio: string;
   total: number;
   escenas: Escena[];
+  gancho_pantalla?: string;
 };
 
 export const FPS = 30;
@@ -141,7 +142,47 @@ const Marcador: React.FC<{ escenas: Escena[]; titulo: string }> = ({ escenas, ti
   );
 };
 
-export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, paleta }) => {
+// Gancho en pantalla: el dato que sorprende, grande, desde el primer cuadro (0-2,5 s).
+// Aparece de golpe (sin fundido desde negro) para frenar el scroll; *palabra* = resaltada.
+const GanchoPantalla: React.FC<{ texto: string }> = ({ texto }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const fin = Math.round(2.5 * fps);
+  if (!texto || f > fin) return null;
+  const escala = interpolate(f, [0, 6], [1.12, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const opacidad = interpolate(f, [fin - 12, fin], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const partes = texto.split(/(\*[^*]+\*)/g).filter(Boolean);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 300,
+        left: 60,
+        right: 60,
+        textAlign: "center",
+        fontFamily: SANS,
+        fontWeight: 900,
+        fontSize: 96,
+        lineHeight: 1.05,
+        letterSpacing: "-0.03em",
+        color: "#ffffff",
+        textShadow: "0 6px 0 #000, 0 0 30px #000c, 0 0 8px #000",
+        transform: `scale(${escala})`,
+        opacity: opacidad,
+      }}
+    >
+      {partes.map((p, i) =>
+        p.startsWith("*") ? (
+          <span key={i} style={{ color: "#ffe14d" }}>{p.slice(1, -1)}</span>
+        ) : (
+          <span key={i}>{p}</span>
+        ),
+      )}
+    </div>
+  );
+};
+
+export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, paleta, gancho_pantalla }) => {
   usarPaleta(paleta);
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -179,6 +220,7 @@ export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, pal
         <span style={{ color: C.rojo }}>●</span> {etiqueta}
       </div>
       <Subtitulo palabras={palabras} oscuro={oscuro} />
+      <GanchoPantalla texto={gancho_pantalla ?? ""} />
       <Progreso escenas={escenas} total={total} oscuro={oscuro} />
       {audio ? <Audio src={staticFile(audio)} /> : null}
     </AbsoluteFill>
