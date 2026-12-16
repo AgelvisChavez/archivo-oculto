@@ -177,8 +177,13 @@
       "fb_link": "https://www.facebook.com/reel/1044794772002999"
     },
     "2026-12-15-camaron-mantis": {
-      "estado": "aprobado",
-      "enviado": "2026-12-16T01:17:51.976992-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-16T01:17:51.976992-06:00",
+      "media_id": "17919515322591053",
+      "link": "https://www.instagram.com/reel/DhArbMwO32O/",
+      "publicado": "2026-12-16T07:10:50.666085-06:00",
+      "fb_id": "2716843018735011",
+      "fb_link": "https://www.facebook.com/reel/2716843018735011"
     }
   },
   "telegram_offset": 999130571,
@@ -316,11 +321,19 @@
       "hora": "2026-12-13T16:34:38-06:00",
       "media_id": "18102684935410576",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-16",
+      "turno": "07:00",
+      "video": "2026-12-15-camaron-mantis",
+      "hora": "2026-12-16T07:10:50-06:00",
+      "media_id": "17919515322591053",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-16T06:40:07-06:00",
+    "hora": "2026-12-16T07:10:05-06:00",
     "actualizaciones": 0,
     "botones": []
   }
