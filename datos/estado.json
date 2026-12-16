@@ -175,6 +175,10 @@
       "publicado": "2026-12-13T16:34:38.839362-06:00",
       "fb_id": "1044794772002999",
       "fb_link": "https://www.facebook.com/reel/1044794772002999"
+    },
+    "2026-12-15-camaron-mantis": {
+      "estado": "aprobado",
+      "enviado": "2026-12-16T01:17:51.976992-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -316,7 +320,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-15T21:40:06-06:00",
+    "hora": "2026-12-16T01:17:52-06:00",
     "actualizaciones": 0,
     "botones": []
   }
