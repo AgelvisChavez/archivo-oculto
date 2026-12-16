@@ -250,5 +250,20 @@
     "credito": "Foto: Alex Proimos · CC BY 2.0",
     "fuente": "https://commons.wikimedia.org/w/index.php?curid=25650653",
     "licencia": "cc-by"
+  },
+  "camaron-mantis.jpg": {
+    "credito": "Foto: Kai Squires · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/37856295",
+    "licencia": "cc-by"
+  },
+  "camaron-mantis-2.jpg": {
+    "credito": "Foto: Dan Schofield · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/27558593",
+    "licencia": "cc-by"
+  },
+  "camaron-mantis-ojos.jpg": {
+    "credito": "Foto: Dan Schofield · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/62001115",
+    "licencia": "cc-by"
   }
 }
