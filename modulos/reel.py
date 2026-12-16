@@ -142,9 +142,17 @@ def narracion_continua(g, trabajo):
         print("   (voz ya generada, se reutiliza)")
     else:
         if motor == "gemini":
+            from modulos import comun  # noqa: F401  (carga GEMINI_API_KEY del .env)
             from modulos import voz_gemini
             extra = {k: v for k, v in (("voz", g.get("voz")), ("modelo", g.get("modelo_voz")), ("estilo", g.get("estilo_voz"))) if v}
-            voz_gemini.narrar(texto, audio, **extra)
+            try:
+                voz_gemini.narrar(texto, audio, **extra)
+            except Exception as err:  # sin clave o sin cupo gratis del día (10 al día): se usa Kokoro
+                print("   Gemini no respondió, se usa Kokoro:", err)
+                (trabajo / "toma.txt").write_text(texto, encoding="utf-8")
+                subprocess.run([os.environ.get("KOKORO_PY") or _python_env("kokoro-env"), "-m", "modulos.voz_kokoro",
+                                str(trabajo / "toma.txt"), str(audio), g.get("voz_respaldo") or "em_santa", "1.0"],
+                               cwd=RAIZ, check=True)
             subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
         elif motor == "qwen":
             (trabajo / "toma.txt").write_text(texto, encoding="utf-8")

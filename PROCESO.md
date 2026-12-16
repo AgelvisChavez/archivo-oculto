@@ -56,17 +56,29 @@ Crea `contenido/guiones/AAAA-MM-DD-<slug>.json` copiando la estructura de los mo
 - Números escritos como se dicen ("ciento cuarenta") para que la voz los lea bien.
 - Campos fijos del guion (como el del pulpo):
   `"formato": "reel"`, `"paleta": "cobalto"`, `"etiqueta": "CIENCIA · DATO VERIFICADO"`,
-  `"categoria": "ciencia y datos curiosos"`, `"voz": "es-MX-JorgeNeural"`, `"tempo": 1.15`,
+  `"categoria": "ciencia y datos curiosos"`, `"motor_voz": "gemini"`, `"voz": "Puck"`, `"tempo": 1.15`,
   `"pausa": 0.25`, `titulo` con 1-2 emojis, `descripcion` (resumen, fuentes y
   "🤖 Animación y voz creadas con IA."), 5 hashtags (#ciencia, #datoscuriosos, #sabiasque y 2 del
   tema), `fuentes`, `gancho_pantalla` y `publicar_desde` (ver abajo).
+- **Voz:** Gemini (gratis con `GEMINI_API_KEY` en el `.env`, hasta 10 videos al día). Suena más natural
+  y con emoción que Kokoro. Si no hay clave o se acabó el cupo del día, `modulos.reel` usa Kokoro solo.
 
 ### Escenas (campo `tipo`)
-Usa los tipos de los modelos: `foto` (la primera siempre), `numero` (una cifra grande con
+Usa los tipos de los modelos: `clip` (video real que se mueve, a pantalla completa; ver abajo),
+`foto`, `numero` (una cifra grande con
 `numero`, `etiqueta`, `subtitulo`), `icono` (emoji grande, `titulo`, `chips`), `titulo` (`pre`,
 `titulo`, `sub`) para el giro, y `cta` al final. Cada escena: `texto` (lo que dice la voz) y
 `resaltar` (2-4 palabras que salen en color). Títulos con `*asteriscos*` para la palabra en color.
 Al menos 2 escenas con foto real del animal o la cosa.
+**Movimiento real (lo que hacen las cuentas grandes):** la primera escena es un `clip` siempre que haya
+uno bueno, y en total 3 de cada 6-8 escenas son `clip`. Se bajan gratis de Pixabay (uso comercial
+permitido) con `PIXABAY_API_KEY` en el `.env`:
+`python -m modulos.clips_libres "mantis shrimp" mantis-1` → `reel/public/clips/mantis-1.mp4`.
+En la escena: `{"tipo": "clip", "clip": "clips/mantis-1.mp4", "titulo": "...", "desde": 2,
+"credito": "Video: <autor> · Pixabay"}` (el crédito sale en `reel/public/clips/creditos.json`).
+Mira el clip antes de usarlo: que muestre de verdad el animal o la cosa del dato (si no, usa una foto).
+**Cierre para compartir:** la escena `cta` pregunta algo para mandárselo a un amigo
+("¿A quién le mandarías esto?") y la última frase empalma con la primera para que el video se repita.
 
 ### Imágenes
 1. **Generador local (preferido, gratis e ilimitado):** escribe un `pedidos.json` así:

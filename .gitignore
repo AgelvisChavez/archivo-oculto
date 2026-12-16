@@ -11,3 +11,4 @@ reel/public/3d/
 .kokoro-env/
 .img-env/
 .qwen-env/
+reel/public/clips/*.mp4

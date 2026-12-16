@@ -1,5 +1,6 @@
 // Biblioteca de escenas. Cada escena recibe sus datos del guion (JSON) y su duración.
 import React from "react";
+import { EscenaClip } from "./clips";
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { Acentos, C, CabeceraClave, formatoNumero, Grano, MONO, Oscuro, Papel, SANS, SERIF, suave, useEntrada } from "./tema";
 import { FIGURAS, Persona, Pterosaurio } from "./figuras";
@@ -548,7 +549,8 @@ export const ESCENAS: Record<string, React.FC<EP>> = {
   nota: EscenaNota,
   eleccion: EscenaEleccion,
   clave: EscenaClave,
+  clip: EscenaClip,
 };
 
-export const ESCENAS_OSCURAS = new Set(["titulo", "explicacion", "cine", "nota", "clave"]);
+export const ESCENAS_OSCURAS = new Set(["titulo", "explicacion", "cine", "nota", "clave", "clip"]);
 export { SERIF };
