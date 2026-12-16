@@ -1,0 +1,143 @@
+{
+ "id": "muestra-mantis-gratis",
+ "formato": "reel",
+ "paleta": "cobalto",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "categoria": "ciencia y datos curiosos",
+ "voz": "Puck",
+ "solo_voz": true,
+ "tempo": 1.15,
+ "pausa": 0.25,
+ "titulo": "Este camarón golpea a 80 km/h 🦐🥊",
+ "gancho_pantalla": "Un camarón que golpea a *80 km/h*",
+ "fuentes": [
+  {
+   "nombre": "UC Berkeley (Patek et al., Nature 2004)",
+   "url": "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml"
+  },
+  {
+   "nombre": "Nature 428, 819–820 (2004)",
+   "url": "https://doi.org/10.1038/428819a"
+  },
+  {
+   "nombre": "National Geographic",
+   "url": "https://www.nationalgeographic.com/animals/invertebrates/facts/mantis-shrimp"
+  },
+  {
+   "nombre": "Universidad de Queensland (Thoen et al., Science 2014)",
+   "url": "https://qbi.uq.edu.au/node/1874"
+  }
+ ],
+ "escenas": [
+  {
+   "tipo": "clip",
+   "clip": "clips/mantis-1.mp4",
+   "credito": "Video: Pixabay",
+   "texto": "¡Este camarón golpea a ochenta kilómetros por hora!",
+   "resaltar": [
+    "ochenta",
+    "kilómetros",
+    "hora"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "texto": "Es el camarón mantis. Dispara su brazo como un resorte, a unos veintitrés metros por segundo.",
+   "resaltar": [
+    "resorte",
+    "veintitrés",
+    "metros"
+   ],
+   "clave": 1,
+   "subtitulo": "Un *resorte* en el brazo",
+   "numero": 23,
+   "sufijo": " m/s",
+   "etiqueta": "la velocidad de su *golpe*"
+  },
+  {
+   "tipo": "icono",
+   "texto": "Y va tan rápido que forma burbujas en el agua… que revientan y le pegan a la presa otra vez.",
+   "resaltar": [
+    "burbujas",
+    "otra",
+    "vez"
+   ],
+   "icono": "🫧",
+   "titulo": "Burbujas que *golpean*",
+   "chips": [
+    "Golpe 1: el brazo",
+    "Golpe 2: las burbujas"
+   ]
+  },
+  {
+   "tipo": "clip",
+   "clip": "clips/mantis-2.mp4",
+   "credito": "Video: Pixabay",
+   "texto": "Así rompe caracoles… y hasta ha roto el vidrio de los acuarios.",
+   "resaltar": [
+    "caracoles",
+    "vidrio",
+    "acuarios"
+   ],
+   "titulo": "Ha roto *vidrios* de acuarios"
+  },
+  {
+   "tipo": "numero",
+   "texto": "Pero lo más loco está en sus ojos. Tiene doce tipos de receptores de color… nosotros, solo tres.",
+   "resaltar": [
+    "ojos",
+    "doce",
+    "tres"
+   ],
+   "clave": 2,
+   "subtitulo": "Tú tienes *3*",
+   "numero": 12,
+   "etiqueta": "tipos de receptores de *color*"
+  },
+  {
+   "tipo": "clip",
+   "clip": "clips/mantis-3.mp4",
+   "credito": "Video: Pixabay",
+   "texto": "¿Y sabes qué? Aun así distingue los colores peor que tú. Lo comprobó la Universidad de Queensland.",
+   "resaltar": [
+    "peor",
+    "que",
+    "tú"
+   ],
+   "titulo": "Distingue colores *peor que tú*"
+  },
+  {
+   "tipo": "cta",
+   "texto": "¿A quién le mandarías este camarón? Porque golpea a ochenta kilómetros por hora…",
+   "resaltar": [
+    "golpe",
+    "ojos"
+   ],
+   "titulo": "¿A quién se lo *mandarías*?",
+   "opciones": [
+    {
+     "emoji": "🥊",
+     "texto": "Su *golpe*"
+    },
+    {
+     "emoji": "👀",
+     "texto": "Sus *ojos*"
+    },
+    {
+     "emoji": "🙅",
+     "texto": "*Ninguno*"
+    }
+   ],
+   "comentario": "El golpe, sin pensarlo 🥊"
+  }
+ ],
+ "descripcion": "El camarón mantis dispara su brazo a unos 23 m/s (≈ 80 km/h): el golpe forma burbujas que revientan y pegan otra vez, y ha llegado a romper vidrios de acuarios. Tiene 12 tipos de receptores de color (nosotros 3), pero distingue los colores peor que nosotros. Fuentes: UC Berkeley (Patek et al., Nature 2004), National Geographic, Universidad de Queensland (Thoen et al., Science 2014). 🤖 Animación y voz creadas con IA. 📷 Fotos: Kai Squires y Dan Schofield · CC-BY (iNaturalist).",
+ "hashtags": [
+  "#ciencia",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#camaronmantis",
+  "#animales"
+ ],
+ "motor_voz": "gemini"
+}
