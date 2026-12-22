@@ -285,5 +285,30 @@
     "credito": "Foto: Dan Vickers · CC-BY · iNaturalist",
     "fuente": "https://www.inaturalist.org/observations/257537944",
     "licencia": "cc-by"
+  },
+  "lapa-roca.jpg": {
+    "credito": "Foto: Jamie O'Neill · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/146287226",
+    "licencia": "cc-by"
+  },
+  "lapa-regla.jpg": {
+    "credito": "Foto: anasacuta · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/91142292",
+    "licencia": "cc-by"
+  },
+  "lapa-telarana.jpg": {
+    "credito": "Foto: Luc Viatour · CC BY-SA 3.0 · Wikimedia Commons",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg",
+    "licencia": "by-sa"
+  },
+  "lapa-goethita.jpg": {
+    "credito": "Foto: Didier Descouens · CC BY 3.0 · Wikimedia Commons",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg",
+    "licencia": "cc-by"
+  },
+  "lapa-avion.jpg": {
+    "credito": "Foto: jacme31 · CC BY-SA 2.0 · Wikimedia Commons",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Airbus_A350_1st_flight_2013-06-14.jpg",
+    "licencia": "by-sa"
   }
 }

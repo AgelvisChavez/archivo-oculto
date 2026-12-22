@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-23-dientes-lapa",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "categoria": "ciencia y datos curiosos",
+  "motor_voz": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "tempo": 1.18,
+  "pausa": 0.25,
+  "titulo": "Los dientes más fuertes son de un caracol 🐌🦷",
+  "gancho_pantalla": "Los dientes *más fuertes* de la naturaleza",
+  "publicar_desde": "2026-12-23",
+  "fuentes": [
+    {
+      "nombre": "Journal of the Royal Society Interface 2015 (Barber et al.)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387522/"
+    },
+    {
+      "nombre": "Universidad de Portsmouth",
+      "url": "https://www.port.ac.uk/news-events-and-blogs/news/scientists-develop-new-material-inspired-by-limpets-with-super-strength"
+    },
+    {
+      "nombre": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/article/150219-strongest-limpets-animals-science-technology-engineering-materials"
+    },
+    {
+      "nombre": "Institution of Mechanical Engineers",
+      "url": "https://www.imeche.org/news/news-article/scientists-find-strongest-natural-material-known-to-man-18021501"
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "foto",
+      "texto": "¡Este caracol tiene los dientes más fuertes de la naturaleza!",
+      "resaltar": [
+        "dientes",
+        "fuertes"
+      ],
+      "titulo": "",
+      "sticker": "La *lapa*",
+      "foto": "fotos/lapa-roca.jpg",
+      "credito": "Foto: Jamie O'Neill · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Es la lapa… raspa las algas de las rocas con dientes de menos de un milímetro.",
+      "resaltar": [
+        "lapa",
+        "milímetro"
+      ],
+      "titulo": "Dientes *diminutos*",
+      "sticker": "Menos de *1 mm*",
+      "foto": "fotos/lapa-regla.jpg",
+      "credito": "Foto: anasacuta · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Y el récord lo tenía la seda de araña…",
+      "resaltar": [
+        "récord",
+        "araña"
+      ],
+      "titulo": "El récord era de la *araña*",
+      "sticker": "Su *seda*",
+      "foto": "fotos/lapa-telarana.jpg",
+      "credito": "Foto: Luc Viatour · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+      "tipo": "numero",
+      "texto": "hasta que en la Universidad de Portsmouth probaron estos dientes: aguantaron hasta seis coma cinco gigapascales. La seda, cuatro coma cinco.",
+      "resaltar": [
+        "seis",
+        "cinco",
+        "gigapascales"
+      ],
+      "numero": 6.5,
+      "decimales": 1,
+      "sufijo": " GPa",
+      "etiqueta": "aguantan sus *dientes*",
+      "subtitulo": "La seda de araña: *4,5*"
+    },
+    {
+      "tipo": "titulo",
+      "texto": "Pero lo más loco es de qué están hechos…",
+      "resaltar": [
+        "loco",
+        "hechos"
+      ],
+      "pre": "Pero lo más loco…",
+      "titulo": "¿De qué están *hechos*?",
+      "sub": ""
+    },
+    {
+      "tipo": "foto",
+      "texto": "De fibras finísimas de un mineral de hierro, rodeadas de proteína.",
+      "resaltar": [
+        "mineral",
+        "hierro",
+        "proteína"
+      ],
+      "titulo": "Fibras de *hierro*",
+      "sticker": "Se llama *goethita*",
+      "foto": "fotos/lapa-goethita.jpg",
+      "credito": "Foto: Didier Descouens · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Y copiando ese truco, algún día podrían hacer autos, barcos y aviones más resistentes.",
+      "resaltar": [
+        "autos",
+        "barcos",
+        "aviones"
+      ],
+      "titulo": "Para copiar el *truco*",
+      "sticker": "Autos y *aviones*",
+      "foto": "fotos/lapa-avion.jpg",
+      "credito": "Foto: jacme31 · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+      "tipo": "cta",
+      "texto": "¿Quién te sorprende más: la araña o el caracol?",
+      "resaltar": [
+        "araña",
+        "caracol"
+      ],
+      "titulo": "¿Quién te *sorprende* más?",
+      "opciones": [
+        {
+          "emoji": "🕷️",
+          "texto": "La *araña*"
+        },
+        {
+          "emoji": "🐌",
+          "texto": "El *caracol*"
+        },
+        {
+          "emoji": "🤯",
+          "texto": "*Los dos*"
+        }
+      ],
+      "comentario": "El caracol 🐌"
+    }
+  ],
+  "descripcion": "Los dientes de la lapa, un caracol de mar, miden menos de 1 mm y aguantan hasta 6,5 GPa, más que la seda de araña (4,5). Están reforzados con fibras de goethita, un mineral de hierro. Fuentes: Royal Society Interface (2015), Universidad de Portsmouth, National Geographic. 🤖 Animación y voz creadas con IA. 📷 Fotos: Jamie O'Neill y anasacuta (CC-BY, iNaturalist); Luc Viatour (CC BY-SA 3.0), Didier Descouens (CC BY 3.0) y jacme31 (CC BY-SA 2.0), Wikimedia Commons.",
+  "hashtags": [
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#animales",
+    "#naturaleza"
+  ]
+}

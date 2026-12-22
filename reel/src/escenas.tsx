@@ -230,7 +230,7 @@ export const EscenaNumero: React.FC<EP> = ({ e, totalClaves }) => {
         }}
       >
         <span style={{ color: C.rojo }}>{e.prefijo ?? ""}</span>
-        {e.anio ? Math.round(cuenta) : formatoNumero(cuenta)}
+        {e.anio ? Math.round(cuenta) : e.decimales ? cuenta.toFixed(e.decimales).replace(".", ",") : formatoNumero(cuenta)}
         {e.sufijo ? <span style={{ color: C.rojo, fontSize: e.sufijo.trim().length > 2 ? "0.42em" : "0.6em", letterSpacing: "-0.01em", marginLeft: e.sufijo.startsWith(" ") ? "0.25em" : 0 }}>{e.sufijo.trim()}</span> : null}
       </div>
       <div
