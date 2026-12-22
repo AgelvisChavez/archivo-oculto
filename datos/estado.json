@@ -184,6 +184,14 @@
       "publicado": "2026-12-16T07:10:50.666085-06:00",
       "fb_id": "2716843018735011",
       "fb_link": "https://www.facebook.com/reel/2716843018735011"
+    },
+    "2026-12-22-corazon-ballena-azul": {
+      "estado": "aprobado",
+      "enviado": "2026-12-22T03:52:27.659595-06:00"
+    },
+    "2026-12-23-dientes-lapa": {
+      "estado": "aprobado",
+      "enviado": "2026-12-22T03:52:30.653820-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -333,7 +341,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-21T20:34:08-06:00",
+    "hora": "2026-12-22T03:52:30-06:00",
     "actualizaciones": 0,
     "botones": []
   }
