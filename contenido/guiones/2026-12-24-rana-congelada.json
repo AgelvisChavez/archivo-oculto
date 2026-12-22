@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-24-rana-congelada",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "categoria": "ciencia y datos curiosos",
+  "motor_voz": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "tempo": 1.17,
+  "pausa": 0.25,
+  "titulo": "La rana que se congela y revive 🐸❄️",
+  "gancho_pantalla": "Esta rana *se congela*… y revive",
+  "publicar_desde": "2026-12-24",
+  "fuentes": [
+    {
+      "nombre": "National Park Service (nps.gov)",
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+    },
+    {
+      "nombre": "Journal of Experimental Biology 2014 (Larson et al.)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24737762/"
+    },
+    {
+      "nombre": "University of Illinois, Veterinary Medicine",
+      "url": "https://vetmed.illinois.edu/vetmed-wildlife-blog/frogs-that-cant-freeze-the-wood-frog/"
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "foto",
+      "texto": "¡Esta rana se congela en invierno… y revive!",
+      "resaltar": [
+        "congela",
+        "revive"
+      ],
+      "titulo": "",
+      "sticker": "Rana de *madera*",
+      "foto": "fotos/ciencia-rana-cerca.jpg",
+      "credito": "Foto: Michael K. Oliver, Ph.D. · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Es la rana de madera. Con el frío, no respira y su corazón se detiene.",
+      "resaltar": [
+        "respirar",
+        "corazón",
+        "detiene"
+      ],
+      "titulo": "Su corazón *se detiene*",
+      "sticker": "Y *no respira*",
+      "foto": "fotos/ciencia-rana-hojarasca.jpg",
+      "credito": "Foto: John Abrams · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "numero",
+      "texto": "Hasta el sesenta y cinco por ciento del agua de su cuerpo se vuelve hielo.",
+      "resaltar": [
+        "sesenta",
+        "cinco",
+        "hielo"
+      ],
+      "numero": 65,
+      "sufijo": " %",
+      "etiqueta": "de su agua se hace *hielo*",
+      "subtitulo": "Como *máximo*"
+    },
+    {
+      "tipo": "titulo",
+      "texto": "Pero lo más loco es por qué no se muere…",
+      "resaltar": [
+        "loco",
+        "muere"
+      ],
+      "pre": "Pero lo más loco…",
+      "titulo": "¿Por qué *no muere*?",
+      "sub": ""
+    },
+    {
+      "tipo": "foto",
+      "texto": "Su hígado suelta muchísima azúcar, que protege sus células como un anticongelante.",
+      "resaltar": [
+        "azúcar",
+        "células",
+        "anticongelante"
+      ],
+      "titulo": "Azúcar *anticongelante*",
+      "sticker": "La hace su *hígado*",
+      "foto": "fotos/ciencia-rana-perfil.jpg",
+      "credito": "Foto: Kristof Zyskowski · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "foto",
+      "texto": "En Alaska, dieciocho ranas pasaron más de seis meses congeladas… y sobrevivieron todas.",
+      "resaltar": [
+        "Alaska",
+        "meses",
+        "sobrevivieron"
+      ],
+      "titulo": "Más de *6 meses*",
+      "sticker": "Las *18* vivieron",
+      "foto": "fotos/ciencia-rana-escarcha.jpg",
+      "credito": "Imagen ilustrativa creada con IA"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Y en primavera, se descongela de adentro hacia afuera… y su corazón vuelve a latir.",
+      "resaltar": [
+        "primavera",
+        "corazón",
+        "latir"
+      ],
+      "titulo": "Vuelve a *latir*",
+      "sticker": "En *primavera*",
+      "foto": "fotos/ciencia-rana-primavera.jpg",
+      "credito": "Foto: Bernadette Kavanaugh · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "cta",
+      "texto": "¿Te parece un superpoder… o una pesadilla?",
+      "resaltar": [
+        "superpoder",
+        "pesadilla"
+      ],
+      "titulo": "¿Qué te *parece*?",
+      "opciones": [
+        {
+          "emoji": "🦸",
+          "texto": "*Superpoder*"
+        },
+        {
+          "emoji": "🥶",
+          "texto": "*Pesadilla*"
+        },
+        {
+          "emoji": "🤯",
+          "texto": "*Increíble*"
+        }
+      ],
+      "comentario": "Superpoder 🦸"
+    }
+  ],
+  "descripcion": "La rana de madera pasa el invierno congelada: su corazón se detiene, el azúcar protege sus células y en primavera revive. Fuentes: National Park Service, Journal of Experimental Biology (2014), Universidad de Illinois. 🤖 Animación y voz creadas con IA. 📷 Fotos: Michael K. Oliver, Ph.D. (CC-BY); John Abrams (CC-BY); Kristof Zyskowski (CC-BY); Bernadette Kavanaugh (CC-BY), iNaturalist; escena de escarcha creada con IA.",
+  "hashtags": [
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#animales",
+    "#naturaleza"
+  ]
+}

@@ -310,5 +310,30 @@
     "credito": "Foto: jacme31 · CC BY-SA 2.0 · Wikimedia Commons",
     "fuente": "https://commons.wikimedia.org/wiki/File:Airbus_A350_1st_flight_2013-06-14.jpg",
     "licencia": "by-sa"
+  },
+  "ciencia-rana-cerca.jpg": {
+    "credito": "Foto: Michael K. Oliver, Ph.D. · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/7782736",
+    "licencia": "cc-by"
+  },
+  "ciencia-rana-hojarasca.jpg": {
+    "credito": "Foto: John Abrams · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/106565577",
+    "licencia": "cc-by"
+  },
+  "ciencia-rana-perfil.jpg": {
+    "credito": "Foto: Kristof Zyskowski · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/67814710",
+    "licencia": "cc-by"
+  },
+  "ciencia-rana-primavera.jpg": {
+    "credito": "Foto: Bernadette Kavanaugh · CC-BY · iNaturalist",
+    "fuente": "https://www.inaturalist.org/observations/204450491",
+    "licencia": "cc-by"
+  },
+  "ciencia-rana-escarcha.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generada en el servidor",
+    "licencia": "propia"
   }
 }
