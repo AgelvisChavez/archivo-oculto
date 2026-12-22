@@ -186,8 +186,13 @@
       "fb_link": "https://www.facebook.com/reel/2716843018735011"
     },
     "2026-12-22-corazon-ballena-azul": {
-      "estado": "aprobado",
-      "enviado": "2026-12-22T03:52:27.659595-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-22T03:52:27.659595-06:00",
+      "media_id": "18124325140786607",
+      "link": "https://www.instagram.com/reel/DhQIM9dubM_/",
+      "publicado": "2026-12-22T07:11:10.925318-06:00",
+      "fb_id": "1137072902484848",
+      "fb_link": "https://www.facebook.com/reel/1137072902484848"
     },
     "2026-12-23-dientes-lapa": {
       "estado": "aprobado",
@@ -341,11 +346,19 @@
       "hora": "2026-12-16T07:10:50-06:00",
       "media_id": "17919515322591053",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-22",
+      "turno": "07:00",
+      "video": "2026-12-22-corazon-ballena-azul",
+      "hora": "2026-12-22T07:11:10-06:00",
+      "media_id": "18124325140786607",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-22T06:40:07-06:00",
+    "hora": "2026-12-22T07:10:06-06:00",
     "actualizaciones": 0,
     "botones": []
   }
