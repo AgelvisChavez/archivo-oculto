@@ -56,7 +56,7 @@ Crea `contenido/guiones/AAAA-MM-DD-<slug>.json` copiando la estructura de los mo
 - Números escritos como se dicen ("ciento cuarenta") para que la voz los lea bien.
 - Campos fijos del guion (como el del pulpo):
   `"formato": "reel"`, `"paleta": "cobalto"`, `"etiqueta": "CIENCIA · DATO VERIFICADO"`,
-  `"categoria": "ciencia y datos curiosos"`, `"voz": "es-MX-JorgeNeural"`, `"tempo": 1.15`,
+  `"categoria": "ciencia y datos curiosos"`, `"motor_voz": "kokoro"`, `"voz": "em_santa"`, `"velocidad": 1.0`, `"tempo": 1.1`,
   `"pausa": 0.25`, `titulo` con 1-2 emojis, `descripcion` (resumen, fuentes y
   "🤖 Animación y voz creadas con IA."), 5 hashtags (#ciencia, #datoscuriosos, #sabiasque y 2 del
   tema), `fuentes`, `gancho_pantalla` y `publicar_desde` (ver abajo).
