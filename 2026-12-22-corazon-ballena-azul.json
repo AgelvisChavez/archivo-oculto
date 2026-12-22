@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-22-corazon-ballena-azul",
+  "formato": "reel",
+  "paleta": "cobalto",
+  "etiqueta": "CIENCIA · DATO VERIFICADO",
+  "categoria": "ciencia y datos curiosos",
+  "motor_voz": "edge",
+  "voz": "es-MX-JorgeNeural",
+  "velocidad": "+0%",
+  "solo_voz": true,
+  "tempo": 1.18,
+  "pausa": 0.25,
+  "titulo": "Este corazón late solo 2 veces por minuto 🐋💙",
+  "gancho_pantalla": "Puede latir solo *2 veces* por minuto",
+  "publicar_desde": "2026-12-22",
+  "fuentes": [
+    {
+      "nombre": "PNAS 2019 (Goldbogen et al.)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6911174"
+    },
+    {
+      "nombre": "Universidad de Stanford (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/700080"
+    },
+    {
+      "nombre": "NOAA Fisheries",
+      "url": "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale"
+    },
+    {
+      "nombre": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/painstaking-process-preserving-blue-whales-heart-180964038/"
+    },
+    {
+      "nombre": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/blue-whale"
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "foto",
+      "texto": "¡Este corazón puede latir solo dos veces por minuto!",
+      "resaltar": [
+        "dos",
+        "veces",
+        "minuto"
+      ],
+      "titulo": "",
+      "sticker": "Ballena *azul*",
+      "foto": "fotos/ballena-azul-inmersion.jpg",
+      "credito": "Foto: Vsevolod Rudyi · CC-BY · iNaturalist",
+      "encuadre": "62% 70%"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Es el de la ballena azul, el animal más grande que se conoce.",
+      "resaltar": [
+        "ballena",
+        "azul",
+        "grande"
+      ],
+      "titulo": "El animal *más grande*",
+      "sticker": "Que se *conoce*",
+      "foto": "fotos/ballena-azul-lomo.jpg",
+      "credito": "Foto: Roger Rittmaster · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "numero",
+      "texto": "Y su corazón pesa unos ciento ochenta kilos… como un piano.",
+      "resaltar": [
+        "ciento",
+        "ochenta",
+        "piano"
+      ],
+      "clave": 1,
+      "subtitulo": "Como un *piano*",
+      "numero": 180,
+      "sufijo": " kg",
+      "etiqueta": "pesa su *corazón*"
+    },
+    {
+      "tipo": "foto",
+      "texto": "Cuando se sumerge a comer, lo frena para ahorrar oxígeno. Casi siempre late de cuatro a ocho veces… y han medido solo dos.",
+      "resaltar": [
+        "frena",
+        "oxígeno",
+        "dos"
+      ],
+      "titulo": "Bajo el agua lo *frena*",
+      "sticker": "De *4 a 8* por minuto",
+      "foto": "fotos/ballena-azul-cola.jpg",
+      "credito": "Foto: steve b · CC0 · iNaturalist"
+    },
+    {
+      "tipo": "titulo",
+      "texto": "Pero lo más loco pasa cuando sube a respirar…",
+      "resaltar": [
+        "loco",
+        "respirar"
+      ],
+      "pre": "Pero lo más loco…",
+      "titulo": "al subir a *respirar*",
+      "sub": "todo cambia"
+    },
+    {
+      "tipo": "foto",
+      "texto": "ahí se dispara hasta treinta y siete latidos por minuto. Casi su límite.",
+      "resaltar": [
+        "treinta",
+        "siete",
+        "máximo"
+      ],
+      "titulo": "Sube hasta *37*",
+      "sticker": "Casi su *límite*",
+      "foto": "fotos/ballena-azul-soplo.jpg",
+      "credito": "Foto: Dan Vickers · CC-BY · iNaturalist"
+    },
+    {
+      "tipo": "icono",
+      "texto": "¿Y cómo lo saben? Científicos de Stanford le pegaron un sensor con ventosas.",
+      "resaltar": [
+        "sensor",
+        "ventosas"
+      ],
+      "icono": "🩺",
+      "titulo": "Un sensor con *ventosas*",
+      "chips": [
+        "Universidad de Stanford",
+        "Publicado en 2019"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "texto": "¿Qué te sorprende más: su tamaño o su ritmo?",
+      "resaltar": [
+        "tamaño",
+        "ritmo"
+      ],
+      "titulo": "¿Qué te *sorprende* más?",
+      "opciones": [
+        {
+          "emoji": "🐋",
+          "texto": "Su *tamaño*"
+        },
+        {
+          "emoji": "💓",
+          "texto": "Su *ritmo*"
+        },
+        {
+          "emoji": "🤯",
+          "texto": "*Las dos*"
+        }
+      ],
+      "comentario": "Las dos cosas 🤯"
+    }
+  ],
+  "descripcion": "El corazón de la ballena azul pesa unos 180 kg. Al sumergirse para comer suele latir de 4 a 8 veces por minuto (se han medido solo 2), y al subir a respirar llega a 25-37. Lo registraron con un sensor de ventosas en una ballena frente a California. Fuentes: PNAS (2019), Universidad de Stanford, NOAA, Smithsonian, National Geographic. 🤖 Animación y voz creadas con IA. 📷 Fotos: Vsevolod Rudyi, Roger Rittmaster y Dan Vickers (CC-BY) y steve b (CC0), iNaturalist.",
+  "hashtags": [
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#ballenaazul",
+    "#animales"
+  ]
+}
