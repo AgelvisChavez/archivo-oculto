@@ -4,11 +4,10 @@
   "paleta": "ambar",
   "etiqueta": "HISTORIA REAL · DATO VERIFICADO",
   "categoria": "ciencia y datos curiosos",
-  "motor_voz": "edge",
-  "voz": "en-US-AvaMultilingualNeural",
-  "velocidad": "+0%",
+  "motor_voz": "gemini",
+  "voz": "Aoede",
   "solo_voz": true,
-  "tempo": 1.08,
+  "tempo": 1.18,
   "titulo": "El lago que mató a un pueblo mientras dormía 🌋😶",
   "gancho_pantalla": "",
   "publicar_desde": "2026-12-25",
@@ -26,169 +25,253 @@
     {
       "tipo": "cine",
       "foto": "fotos/lago-rojo.jpg",
-      "contener": true,
-      "altoFoto": 1150,
       "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
       "titulo": "Un lago *mató* a un pueblo dormido",
       "credito": "Foto: USGS · Dominio público · Wikimedia",
-      "texto": "Una noche, un lago mató a más de mil setecientas personas… sin moverse de su sitio.",
+      "texto": "Una noche, un lago mató a más de mil setecientas personas…",
       "resaltar": [
         "lago",
         "mató"
+      ],
+      "contener": true,
+      "altoFoto": 1300,
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/lago-botes.jpg",
+      "zoomDesde": 1.2,
+      "zoomHasta": 1.0,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Foto: USDA · Dominio público · Wikimedia",
+      "texto": "sin moverse de su sitio.",
+      "resaltar": [
+        "sitio"
       ]
     },
     {
       "tipo": "cine",
       "foto": "fotos/lago-aldea.jpg",
-      "contener": true,
-      "altoFoto": 1150,
       "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
       "titulo": "Camerún, *1986*",
       "credito": "Foto ilustrativa: Niluje · Dominio público · Wikimedia",
-      "texto": "Camerún, agosto de mil novecientos ochenta y seis. Los pueblos cercanos al lago Nyos se van a dormir, como cualquier noche.",
+      "texto": "Camerún, agosto de mil novecientos ochenta y seis.",
       "resaltar": [
-        "Camerún",
+        "Camerún"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/lago-vacas.jpg",
+      "zoomDesde": 1.18,
+      "zoomHasta": 1.0,
+      "encuadre": "40% 50%",
+      "titulo": "",
+      "credito": "Foto ilustrativa: Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia",
+      "texto": "Los pueblos cercanos al lago Nyos se van a dormir, como cualquier noche.",
+      "resaltar": [
         "Nyos",
         "dormir"
       ]
     },
     {
       "tipo": "cine",
-      "foto": "fotos/lago-niebla.jpg",
-      "contener": true,
-      "altoFoto": 1150,
+      "foto": "fotos/lago-amanecer.jpg",
       "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
-      "titulo": "Amanece *en silencio*",
+      "zoomHasta": 1.18,
+      "encuadre": "center",
+      "titulo": "",
       "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
-      "texto": "A la mañana siguiente, casi nadie despierta. Tampoco las vacas… ni los pájaros.",
+      "texto": "A la mañana siguiente, casi nadie despierta.",
       "resaltar": [
-        "nadie",
+        "nadie"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/lago-zebu.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.05,
+      "encuadre": "35% 40%",
+      "titulo": "",
+      "credito": "Foto ilustrativa: PRA · CC BY-SA 3.0 · Wikimedia",
+      "texto": "Tampoco las vacas… ni los pájaros.",
+      "resaltar": [
         "pájaros"
       ]
     },
     {
-      "tipo": "titulo",
-      "pre": "Las casas seguían en pie",
-      "titulo": "¿Qué *pasó*?",
-      "sub": "Sin fuego. Sin inundación.",
-      "texto": "Pero las casas siguen en pie. No hubo fuego. No hubo inundación. Entonces… ¿qué pasó?",
+      "tipo": "cine",
+      "foto": "fotos/lago-aldea.jpg",
+      "zoomDesde": 1.35,
+      "zoomHasta": 1.15,
+      "encuadre": "75% 40%",
+      "titulo": "",
+      "credito": "Foto ilustrativa: Niluje · Dominio público · Wikimedia",
+      "texto": "Pero las casas siguen en pie. No hubo fuego. No hubo inundación.",
       "resaltar": [
         "fuego",
-        "inundación",
-        "pasó"
+        "inundación"
       ]
     },
     {
       "tipo": "cine",
+      "foto": "fotos/lago-niebla.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.25,
+      "encuadre": "center",
+      "titulo": "¿Qué *pasó*?",
+      "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
+      "texto": "Entonces… ¿qué pasó?",
+      "resaltar": [
+        "pasó"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
       "foto": "fotos/lago-rojo.jpg",
-      "contener": true,
-      "altoFoto": 1150,
-      "zoomDesde": 1.25,
-      "zoomHasta": 1.45,
-      "titulo": "La *pista*",
+      "zoomDesde": 1.4,
+      "zoomHasta": 1.7,
+      "encuadre": "center",
+      "titulo": "",
       "credito": "Foto: USGS · Dominio público · Wikimedia",
       "texto": "Los científicos miraron el lago. Su agua, antes azul, ahora era rojiza.",
       "resaltar": [
-        "lago",
         "rojiza"
       ],
-      "sticker": "El agua *cambió*"
+      "contener": true,
+      "altoFoto": 1300
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/lago-botes.jpg",
+      "zoomDesde": 1.1,
+      "zoomHasta": 1.4,
+      "encuadre": "50% 80%",
+      "titulo": "",
+      "credito": "Foto: USDA · Dominio público · Wikimedia",
+      "texto": "En el fondo se había acumulado, durante años, gas que venía de un volcán dormido.",
+      "resaltar": [
+        "gas",
+        "volcán"
+      ]
     },
     {
       "tipo": "cine",
       "foto": "fotos/lago-chorro.jpg",
-      "contener": true,
-      "altoFoto": 1150,
       "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
-      "titulo": "Gas *escondido*",
+      "zoomHasta": 1.15,
+      "encuadre": "25% 50%",
+      "titulo": "",
       "credito": "Foto: USGS · Dominio público · Wikimedia",
-      "texto": "En el fondo se había acumulado, durante años, gas que venía de un volcán dormido. Como en un refresco cerrado.",
+      "texto": "Como en un refresco cerrado.",
       "resaltar": [
-        "gas",
-        "volcán",
         "refresco"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/lago-chorro.jpg",
+      "zoomDesde": 1.5,
+      "zoomHasta": 1.8,
+      "encuadre": "25% 50%",
+      "titulo": "",
+      "credito": "Foto: USGS · Dominio público · Wikimedia",
+      "texto": "Esa noche, el refresco se destapó.",
+      "resaltar": [
+        "destapó"
       ],
-      "sticker": "Hoy lo *sacan* así"
+      "golpe": true
     },
     {
       "tipo": "cine",
       "foto": "fotos/lago-nube.jpg",
-      "contener": true,
-      "altoFoto": 1150,
-      "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
-      "titulo": "La nube *invisible*",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.0,
+      "encuadre": "center",
+      "titulo": "",
       "credito": "Foto ilustrativa: Kauk0r · CC BY-SA 3.0 · Wikimedia",
-      "texto": "Esa noche, el refresco se destapó. Salió una nube invisible, más pesada que el aire. Bajó por los valles y dejó a la gente sin oxígeno.",
+      "texto": "Salió una nube invisible, más pesada que el aire.",
       "resaltar": [
         "invisible",
-        "pesada",
-        "oxígeno"
-      ],
-      "sticker": "No se *veía*"
+        "pesada"
+      ]
     },
     {
       "tipo": "cine",
-      "foto": "fotos/lago-vacas.jpg",
-      "contener": true,
-      "altoFoto": 1150,
-      "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
+      "foto": "fotos/lago-niebla.jpg",
+      "zoomDesde": 1.4,
+      "zoomHasta": 1.15,
+      "encuadre": "70% 60%",
+      "titulo": "",
+      "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
+      "texto": "Bajó por los valles y dejó a la gente sin oxígeno.",
+      "resaltar": [
+        "oxígeno"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/lago-nube.jpg",
+      "zoomDesde": 1.1,
+      "zoomHasta": 1.35,
+      "encuadre": "30% 70%",
       "titulo": "Y no fue *el único*",
-      "credito": "Foto ilustrativa: Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia",
+      "credito": "Foto ilustrativa: Kauk0r · CC BY-SA 3.0 · Wikimedia",
       "texto": "Y lo más inquietante: dos años antes, otro lago cercano había hecho algo parecido.",
       "resaltar": [
-        "inquietante",
-        "otro"
-      ],
-      "sticker": "*1984*"
+        "otro",
+        "lago"
+      ]
     },
     {
       "tipo": "cine",
       "foto": "fotos/lago-tubos.jpg",
-      "contener": true,
-      "altoFoto": 1150,
       "zoomDesde": 1.0,
-      "zoomHasta": 1.12,
-      "titulo": "La *solución*",
+      "zoomHasta": 1.18,
+      "encuadre": "0% 50%",
+      "titulo": "",
       "credito": "Foto: USGS · Dominio público · Wikimedia",
       "texto": "Hoy, unos tubos sacan ese gas poco a poco, para que no vuelva a pasar.",
       "resaltar": [
         "tubos",
         "gas"
-      ]
+      ],
+      "contener": true,
+      "altoFoto": 1300
     },
     {
-      "tipo": "cta",
+      "tipo": "cine",
+      "foto": "fotos/lago-rojo.jpg",
+      "zoomDesde": 1.2,
+      "zoomHasta": 1.0,
+      "encuadre": "center",
+      "titulo": "¿Vivirías *ahí*?",
+      "credito": "Foto: USGS · Dominio público · Wikimedia",
       "texto": "¿Tú vivirías junto a ese lago?",
       "resaltar": [
-        "vivirías",
-        "lago"
+        "vivirías"
       ],
-      "titulo": "¿Vivirías *ahí*?",
-      "opciones": [
-        {
-          "emoji": "🏡",
-          "texto": "*Sí*, sin miedo"
-        },
-        {
-          "emoji": "🏃",
-          "texto": "*Ni loco*"
-        }
-      ],
-      "comentario": "Ni loco 🏃"
+      "contener": true,
+      "altoFoto": 1300
     }
   ],
-  "descripcion": "En 1986, el lago Nyos, en Camerún, liberó una nube de gas mientras la gente dormía. ¿Vivirías cerca? Fuente: USGS. 🤖 Animación y voz creadas con IA. 📷 Fotos: USGS · Dominio público · Wikimedia; Niluje · Dominio público · Wikimedia; Александр Байдуков · CC BY-SA 4.0 · Wikimedia; Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia; Kauk0r · CC BY-SA 3.0 · Wikimedia.",
+  "descripcion": "En 1986, el lago Nyos, en Camerún, liberó una nube de gas mientras la gente dormía. ¿Vivirías cerca? Fuente: USGS. 🤖 Animación y voz creadas con IA. 📷 Fotos: USGS · Dominio público · Wikimedia; USDA · Dominio público · Wikimedia; Niluje · Dominio público · Wikimedia; Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia; Александр Байдуков · CC BY-SA 4.0 · Wikimedia; PRA · CC BY-SA 3.0 · Wikimedia; Kauk0r · CC BY-SA 3.0 · Wikimedia.",
   "hashtags": [
     "#ciencia",
     "#datoscuriosos",
     "#sabiasque",
     "#historiasreales",
     "#misterio"
-  ]
+  ],
+  "estilo": "historia",
+  "musica": "suspenso",
+  "vol_musica": 0.12,
+  "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:"
 }

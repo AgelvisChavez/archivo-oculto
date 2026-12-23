@@ -382,7 +382,7 @@ def crear(ruta_guion):
             pista[b:b + len(w)] += w[: n - b] * 0.5
     if g.get("musica") == "suspenso":
         golpes = [e["inicio"] for e in escenas if e.get("golpe")]
-        fondo = musica_suspenso(n / SR, golpes)[:n]
+        fondo = np.resize(musica_suspenso(n / SR + 0.1, golpes), n)
         rms = lambda x: float(np.sqrt(np.mean(x ** 2))) + 1e-9
         # la música queda siempre muy por debajo de la voz (~15 % de su volumen) y baja más cuando hay voz
         fondo *= g.get("vol_musica", 0.15) * rms(pista) / rms(fondo)
@@ -396,7 +396,7 @@ def crear(ruta_guion):
 
     props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"), "paleta": g.get("paleta", "cobalto"),
              "audio": f"{vid}/audio.wav", "total": total, "escenas": escenas,
-             "gancho_pantalla": g.get("gancho_pantalla", "")}
+             "gancho_pantalla": g.get("gancho_pantalla", ""), "estilo": g.get("estilo", "")}
     ruta_props = trabajo / "props.json"
     ruta_props.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
 

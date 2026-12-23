@@ -43,17 +43,17 @@ Crea `contenido/guiones/AAAA-MM-DD-<slug>.json` copiando la estructura del model
 4. **Giro y explicación**: por qué pasó, con una comparación sencilla (como un refresco cerrado).
 5. **Cierre**: una pregunta que invite a comentar.
 
-- **45 a 60 segundos de voz (≈ 120-160 palabras), 8 a 10 escenas.** Frases cortas, como contando un secreto.
+- **45 a 60 segundos de voz (≈ 120-160 palabras), 14 a 18 escenas cortas (una imagen nueva cada 3-4 s).** Frases cortas, como contando un secreto.
 - Números escritos como se dicen.
 - Campos fijos: `"formato": "reel"`, `"paleta": "ambar"`, `"etiqueta": "HISTORIA REAL · DATO VERIFICADO"`,
-  `"categoria": "ciencia y datos curiosos"`, `"motor_voz": "edge"`, `"voz": "en-US-AvaMultilingualNeural"`,
-  `"velocidad": "+0%"`, `"tempo": 1.08`, `"solo_voz": true`, `titulo` con 1-2 emojis, `descripcion`
+  `"categoria": "ciencia y datos curiosos"`, `"motor_voz": "gemini"`, `"voz": "Aoede"` (necesita `GEMINI_API_KEY`), `"estilo": "historia"`, `"musica": "suspenso"`, `"vol_musica": 0.12`,
+  `"tempo": 1.18`, `estilo_voz` (copiar del modelo), `"solo_voz": true`, `titulo` con 1-2 emojis, `descripcion`
   (resumen, fuentes, créditos y "🤖 Animación y voz creadas con IA."), 5 hashtags, `fuentes`, `publicar_desde`.
 
 ### Escenas (campo `tipo`)
 Casi todas `cine` (foto a pantalla completa: `foto`, `titulo`, `sticker`, `credito`; con `"contener": true`
 y `"altoFoto": 1150` si la foto es horizontal). La primera lleva el gancho en `titulo` (esta escena no usa
-`gancho_pantalla`). Una `titulo` para la gran pregunta y `cta` al final. Cada escena: `texto` (lo que dice
+`gancho_pantalla`). Sin tarjetas de texto ni `cta`: la gran pregunta y el cierre van como `titulo` sobre foto. Cada escena: `texto` (lo que dice
 la voz) y `resaltar` (2-4 palabras en color). `*asteriscos*` para la palabra en color.
 Fotos reales del lugar o la cosa; las de apoyo van marcadas como "Foto ilustrativa".
 

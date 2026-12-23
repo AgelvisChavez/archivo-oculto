@@ -13,6 +13,7 @@ export type ReelProps = {
   total: number;
   escenas: Escena[];
   gancho_pantalla?: string;
+  estilo?: string; // "historia": subtítulos grandes, sin etiqueta ni barra
 };
 
 export const FPS = 30;
@@ -28,7 +29,7 @@ const escenaActual = (escenas: Escena[], t: number) => {
 };
 
 // Subtítulo corto: el grupo de 1-4 palabras que suena ahora, palabra activa más grande
-const Subtitulo: React.FC<{ palabras: Palabra[]; oscuro: boolean }> = ({ palabras, oscuro }) => {
+const Subtitulo: React.FC<{ palabras: Palabra[]; oscuro: boolean; grande?: boolean }> = ({ palabras, oscuro, grande }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
   // agrupa en bloques de hasta 4 palabras o hasta una pausa/puntuación
@@ -56,13 +57,13 @@ const Subtitulo: React.FC<{ palabras: Palabra[]; oscuro: boolean }> = ({ palabra
     <div
       style={{
         position: "absolute",
-        top: 1230,
+        top: grande ? 1150 : 1230,
         left: 70,
         right: 70,
         textAlign: "center",
         fontFamily: SANS,
         fontWeight: 800,
-        fontSize: 72,
+        fontSize: grande ? 98 : 72,
         lineHeight: 1.1,
         letterSpacing: "-0.02em",
         textShadow: oscuro ? "0 0 6px #000, 0 4px 18px rgba(0,0,0,0.9)" : undefined,
@@ -182,7 +183,8 @@ const GanchoPantalla: React.FC<{ texto: string }> = ({ texto }) => {
   );
 };
 
-export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, paleta, gancho_pantalla }) => {
+export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, paleta, gancho_pantalla, estilo }) => {
+  const historia = estilo === "historia";
   usarPaleta(paleta);
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -206,7 +208,7 @@ export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, pal
       {escenas.some((e) => e.hud) ? <Marcador escenas={escenas} titulo={etiqueta} /> : null}
       <div
         style={{
-          display: escenas.some((e) => e.hud) ? "none" : undefined,
+          display: historia || escenas.some((e) => e.hud) ? "none" : undefined,
           position: "absolute",
           top: 80,
           left: 80,
@@ -219,9 +221,9 @@ export const Reel: React.FC<ReelProps> = ({ escenas, etiqueta, audio, total, pal
       >
         <span style={{ color: C.rojo }}>●</span> {etiqueta}
       </div>
-      <Subtitulo palabras={palabras} oscuro={oscuro} />
+      <Subtitulo palabras={palabras} oscuro={oscuro} grande={historia} />
       <GanchoPantalla texto={gancho_pantalla ?? ""} />
-      <Progreso escenas={escenas} total={total} oscuro={oscuro} />
+      {historia ? null : <Progreso escenas={escenas} total={total} oscuro={oscuro} />}
       {audio ? <Audio src={staticFile(audio)} /> : null}
     </AbsoluteFill>
   );

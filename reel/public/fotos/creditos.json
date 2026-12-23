@@ -370,5 +370,20 @@
     "credito": "Foto: USGS · Dominio público · Wikimedia",
     "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_2001.jpg",
     "licencia": "Public domain"
+  },
+  "lago-botes.jpg": {
+    "credito": "Foto: USDA · Dominio público · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_1992_001.jpg",
+    "licencia": "Public domain"
+  },
+  "lago-amanecer.jpg": {
+    "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+    "licencia": "CC BY-SA 4.0"
+  },
+  "lago-zebu.jpg": {
+    "credito": "Foto ilustrativa: PRA · CC BY-SA 3.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Z%C3%A9bu_du_Cameroun.JPG",
+    "licencia": "CC BY-SA 3.0"
   }
 }
