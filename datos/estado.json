@@ -195,8 +195,13 @@
       "fb_link": "https://www.facebook.com/reel/1137072902484848"
     },
     "2026-12-23-dientes-lapa": {
-      "estado": "aprobado",
-      "enviado": "2026-12-22T03:52:30.653820-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-22T03:52:30.653820-06:00",
+      "media_id": "18121736897019666",
+      "link": "https://www.instagram.com/reel/DhSs_bbJd7f/",
+      "publicado": "2026-12-23T07:11:07.511963-06:00",
+      "fb_id": "1534577555398417",
+      "fb_link": "https://www.facebook.com/reel/1534577555398417"
     },
     "2026-12-24-rana-congelada": {
       "estado": "aprobado",
@@ -358,11 +363,19 @@
       "hora": "2026-12-22T07:11:10-06:00",
       "media_id": "18124325140786607",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-23",
+      "turno": "07:00",
+      "video": "2026-12-23-dientes-lapa",
+      "hora": "2026-12-23T07:11:07-06:00",
+      "media_id": "18121736897019666",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-23T06:40:07-06:00",
+    "hora": "2026-12-23T07:10:06-06:00",
     "actualizaciones": 0,
     "botones": []
   }
