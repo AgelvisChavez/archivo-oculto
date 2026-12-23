@@ -1,5 +1,7 @@
 # Estilo de guion y voz (vigente desde diciembre 2026)
 
+> Desde el 22 dic. 2026 manda `PROCESO.md`: historias de 45-60 s con la voz `en-US-AvaMultilingualNeural` (edge).
+
 Referencia: los reels de narración continua tipo "te lo cuento como a un amigo" (ej. @proyecto_atom).
 Estas reglas mandan sobre cualquier otra guía más vieja del repo.
 

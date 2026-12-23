@@ -1,35 +1,31 @@
-# Proceso diario del "cerebro" (formato CIENCIA Y DATOS CURIOSOS)
+# Proceso diario del "cerebro" (formato HISTORIA REAL QUE EXPLICA ALGO)
 
 > Vigente desde el 14 dic. 2026. El dueño eligió un solo tema por 2 semanas: **ciencia y datos curiosos**.
 > Los formatos de dinero, robos y misterios quedan SOLO como archivo: no se usan para videos nuevos.
-> El estilo de voz y guion está también en `contenido/ESTILO.md`.
+> **Desde el 22 dic. 2026, por pedido del dueño: cada video CUENTA UNA HISTORIA real que explica algo
+> interesante de ciencia o naturaleza** (no una lista de datos).
+> Modelo a copiar: `contenido/guiones/2026-12-25-lago-nyos.json`. Si algo de `contenido/ESTILO.md` choca con esto, manda este archivo.
 
 Este archivo son las instrucciones que sigue Claude cada día para crear los Reels.
-Por qué este tema: con él la cuenta tuvo su mejor alcance (5-7 dic.: 111-133 cuentas por video y
-20-26 s de reproducción promedio). Desde que cambiamos de tema cada pocos días, cada video llega a
-9-24 cuentas y la gente se va a los 3-11 s.
-Modelos de referencia: `contenido/guiones/2026-12-07-pulpo-tres-corazones.json`,
-`2026-12-09-miel-no-caduca.json`, `2026-12-08-tardigrados-espacio.json`, `2026-12-12-gorilas-escalera.json`.
+Por qué: en las métricas, las historias llegaron a más cuentas y se vieron más tiempo que los datos sueltos.
 
 ## Preparación
 ```bash
 export SSL_CERT_FILE=/root/.ccr/ca-bundle.crt        # solo en servidores de Claude
 bash herramientas/instalar_voz.sh                     # .voz-env, .kokoro-env, .img-env (tarda unos minutos la 1.ª vez)
 (cd reel && npm ci --silent)                          # Remotion
+pip install edge-tts==7.3.1                             # voz (si falta)
 git fetch origin cola-videos
 ```
 Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `contenido/guiones/` para
 **no repetir datos**.
 
-## Módulo 1 – Elegir el dato
-1. Un dato real de ciencia, naturaleza, cuerpo humano o espacio que haga decir "¿en serio?":
-   animales con cuerpos raros, récords de la naturaleza, cosas del cuerpo que nadie sabe, comida que
-   no se pudre, experimentos famosos. Lista de arranque: el corazón de la ballena azul, los dientes
-   del caracol, los ojos de la gamba mantis, la medusa que no muere, el plátano radiactivo, por qué
-   los flamencos son rosados, el oro que llueve de estrellas que chocan, el pez que camina.
-2. Tiene que caber en **una sola idea fuerte** con una cifra o una imagen clara.
-3. Si hay métricas, prioriza el tipo de dato que tuvo más alcance, compartidos y retención.
-4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatos: título, gancho, por qué engancha, nota 1-10.
+## Módulo 1 – Elegir la historia
+1. UNA historia real con un misterio o problema al principio y una explicación de ciencia al final
+   (ej.: el lago que mató a un pueblo mientras dormía). Sin inventar nada, sin nombrar personas, sin escenas gráficas.
+2. Tiene que dar ganas de contarla a un amigo y tener fotos libres para ilustrarla.
+3. Si hay métricas, prioriza lo que tuvo más alcance y retención. No repitas temas.
+4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatas: título, gancho, por qué engancha, nota 1-10.
 
 ## Módulo 2 – Verificador
 - Mínimo **2 fuentes confiables** (revistas científicas, universidades, museos, NASA, National
@@ -40,33 +36,26 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
 - Nada de consejos médicos ni de salud.
 
 ## Módulo 3 – Guionista
-Crea `contenido/guiones/AAAA-MM-DD-<slug>.json` copiando la estructura de los modelos. Reglas:
-- **Gancho = el dato más raro en la primera frase (máx. 12 palabras)**, con exclamación, como en
-  "¡El pulpo tiene tres corazones! Sí, tres." Nada de "Hoy te voy a contar".
-- **Los 2 primeros segundos deciden todo** (el video de Apple: la gente se fue a los 3,4 s de promedio).
-  Pon `"gancho_pantalla"` en el guion: el dato en máx. 7 palabras, con la cifra o la palabra clave
-  entre asteriscos, ej. `"El pulpo tiene *3 corazones*"`. Sale grande desde el primer cuadro hasta
-  los 2,5 s. La primera escena es la foto más fuerte del video (nunca un logo ni una pantalla de
-  título), y la voz empieza en el segundo 0 con el dato, sin silencio ni introducción.
-- **25 a 35 segundos de voz (≈ 90-110 palabras), 6 a 8 escenas.** La primera imagen cambia antes de
-  los 3 segundos. Un "pero lo más loco…" a mitad del video para el segundo giro.
-- Háblale a la persona ("¿Y sabes por qué…?", "Imagina…"), frases cortas, pausas con "…".
-- Cierre con escena `cta` de 2-3 opciones con emoji (máx. 10 palabras en la pregunta), sin pedir
-  comentarios ni "parte 2".
-- Números escritos como se dicen ("ciento cuarenta") para que la voz los lea bien.
-- Campos fijos del guion (como el del pulpo):
-  `"formato": "reel"`, `"paleta": "cobalto"`, `"etiqueta": "CIENCIA · DATO VERIFICADO"`,
-  `"categoria": "ciencia y datos curiosos"`, `"motor_voz": "kokoro"`, `"voz": "em_santa"`, `"velocidad": 1.0`, `"tempo": 1.1`,
-  `"pausa": 0.25`, `titulo` con 1-2 emojis, `descripcion` (resumen, fuentes y
-  "🤖 Animación y voz creadas con IA."), 5 hashtags (#ciencia, #datoscuriosos, #sabiasque y 2 del
-  tema), `fuentes`, `gancho_pantalla` y `publicar_desde` (ver abajo).
+Crea `contenido/guiones/AAAA-MM-DD-<slug>.json` copiando la estructura del modelo. Orden de la historia:
+1. **Gancho** (máx. 15 palabras): el momento más fuerte. La voz empieza en el segundo 0.
+2. **Contexto**: dónde y cuándo, en 1-2 frases.
+3. **Tensión**: cada frase abre una pregunta ("pero…", "entonces… ¿qué pasó?").
+4. **Giro y explicación**: por qué pasó, con una comparación sencilla (como un refresco cerrado).
+5. **Cierre**: una pregunta que invite a comentar.
+
+- **45 a 60 segundos de voz (≈ 120-160 palabras), 8 a 10 escenas.** Frases cortas, como contando un secreto.
+- Números escritos como se dicen.
+- Campos fijos: `"formato": "reel"`, `"paleta": "ambar"`, `"etiqueta": "HISTORIA REAL · DATO VERIFICADO"`,
+  `"categoria": "ciencia y datos curiosos"`, `"motor_voz": "edge"`, `"voz": "en-US-AvaMultilingualNeural"`,
+  `"velocidad": "+0%"`, `"tempo": 1.08`, `"solo_voz": true`, `titulo` con 1-2 emojis, `descripcion`
+  (resumen, fuentes, créditos y "🤖 Animación y voz creadas con IA."), 5 hashtags, `fuentes`, `publicar_desde`.
 
 ### Escenas (campo `tipo`)
-Usa los tipos de los modelos: `foto` (la primera siempre), `numero` (una cifra grande con
-`numero`, `etiqueta`, `subtitulo`), `icono` (emoji grande, `titulo`, `chips`), `titulo` (`pre`,
-`titulo`, `sub`) para el giro, y `cta` al final. Cada escena: `texto` (lo que dice la voz) y
-`resaltar` (2-4 palabras que salen en color). Títulos con `*asteriscos*` para la palabra en color.
-Al menos 2 escenas con foto real del animal o la cosa.
+Casi todas `cine` (foto a pantalla completa: `foto`, `titulo`, `sticker`, `credito`; con `"contener": true`
+y `"altoFoto": 1150` si la foto es horizontal). La primera lleva el gancho en `titulo` (esta escena no usa
+`gancho_pantalla`). Una `titulo` para la gran pregunta y `cta` al final. Cada escena: `texto` (lo que dice
+la voz) y `resaltar` (2-4 palabras en color). `*asteriscos*` para la palabra en color.
+Fotos reales del lugar o la cosa; las de apoyo van marcadas como "Foto ilustrativa".
 
 ### Imágenes
 1. **Generador local (preferido, gratis e ilimitado):** escribe un `pedidos.json` así:
@@ -87,7 +76,7 @@ Al menos 2 escenas con foto real del animal o la cosa.
 python -m modulos.reel contenido/guiones/<id>.json      # voz + música + render, ~3-5 min
 ```
 Comprobaciones OBLIGATORIAS antes de entregarlo:
-1. Duración 25-35 s (`ffprobe`).
+1. Duración 45-62 s (`ffprobe`).
 2. **Que la voz se entienda en el video final**: extrae el audio a 16 kHz y transcríbelo con
    `.voz-env/bin/python -m modulos.tiempos audio16.wav salida.json`; deben salir ≥ 90 % de las
    palabras del guion. Si no, NO lo entregues (hubo un error de audio que hacía sonar la voz como

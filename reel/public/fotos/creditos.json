@@ -335,5 +335,40 @@
     "credito": "Imagen ilustrativa creada con IA",
     "fuente": "generada en el servidor",
     "licencia": "propia"
+  },
+  "lago-rojo.jpg": {
+    "credito": "Foto: USGS · Dominio público · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Nyos_Lake.jpg",
+    "licencia": "Public domain"
+  },
+  "lago-aldea.jpg": {
+    "credito": "Foto ilustrativa: Niluje · Dominio público · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Z%C3%A9bu.jpg",
+    "licencia": "Public domain"
+  },
+  "lago-niebla.jpg": {
+    "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+    "licencia": "CC BY-SA 4.0"
+  },
+  "lago-chorro.jpg": {
+    "credito": "Foto: USGS · Dominio público · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+    "licencia": "Public domain"
+  },
+  "lago-nube.jpg": {
+    "credito": "Foto ilustrativa: Kauk0r · CC BY-SA 3.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Kienberg_Morning_Fog.JPG",
+    "licencia": "CC BY-SA 3.0"
+  },
+  "lago-vacas.jpg": {
+    "credito": "Foto ilustrativa: Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_1_-_085_-_Un_berger_Mbororo_avec_des_z%C3%A9bus_-_Bamenda,_Cameroun_-_6-12_f%C3%A9vrier_1997.tif",
+    "licencia": "CC BY-SA 4.0"
+  },
+  "lago-tubos.jpg": {
+    "credito": "Foto: USGS · Dominio público · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_2001.jpg",
+    "licencia": "Public domain"
   }
 }
