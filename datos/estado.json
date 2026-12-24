@@ -204,8 +204,13 @@
       "fb_link": "https://www.facebook.com/reel/1534577555398417"
     },
     "2026-12-24-rana-congelada": {
-      "estado": "aprobado",
-      "enviado": "2026-12-22T06:10:38.834288-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-22T06:10:38.834288-06:00",
+      "media_id": "18175985923465205",
+      "link": "https://www.instagram.com/reel/DhVRyn0JNKy/",
+      "publicado": "2026-12-24T07:10:52.824542-06:00",
+      "fb_id": "1175702744853447",
+      "fb_link": "https://www.facebook.com/reel/1175702744853447"
     },
     "2026-12-25-lago-nyos": {
       "estado": "aprobado",
@@ -375,11 +380,19 @@
       "hora": "2026-12-23T07:11:07-06:00",
       "media_id": "18121736897019666",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-24",
+      "turno": "07:00",
+      "video": "2026-12-24-rana-congelada",
+      "hora": "2026-12-24T07:10:52-06:00",
+      "media_id": "18175985923465205",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-24T06:40:07-06:00",
+    "hora": "2026-12-24T07:10:07-06:00",
     "actualizaciones": 0,
     "botones": []
   }
