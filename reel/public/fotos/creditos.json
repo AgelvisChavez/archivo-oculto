@@ -385,5 +385,55 @@
     "credito": "Foto ilustrativa: PRA · CC BY-SA 3.0 · Wikimedia",
     "fuente": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Z%C3%A9bu_du_Cameroun.JPG",
     "licencia": "CC BY-SA 3.0"
+  },
+  "ciencia-piedras-curva.jpg": {
+    "credito": "Foto: Lgcharlot (Laurence G. Charlot) · CC BY-SA 4.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_in_Death_Valley_National_Park.jpg",
+    "licencia": "CC BY-SA 4.0"
+  },
+  "ciencia-piedras-huella.jpg": {
+    "credito": "Foto: NPS · Dominio público · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:A_lone_rock_with_its_trail_on_the_Racetrack_playa._(bafbecc6-178c-43d7-aa49-d4501fa5ca8a).jpg",
+    "licencia": "Dominio público"
+  },
+  "ciencia-piedras-valle.jpg": {
+    "credito": "Foto: John Fowler · CC BY 2.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Sliding_rocks_by_John_Fowler.jpg",
+    "licencia": "CC BY 2.0"
+  },
+  "ciencia-piedras-sendero.jpg": {
+    "credito": "Foto: Jason Hickey · CC BY 3.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Racing_rock_at_Racetrack_Playa,_2011.jpg",
+    "licencia": "CC BY 3.0"
+  },
+  "ciencia-piedras-carrera.jpg": {
+    "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Death_Valley_NP_-_Racetrack_Playa_-_sailing_stone_race.JPG",
+    "licencia": "CC BY-SA 3.0"
+  },
+  "ciencia-piedras-cerca.jpg": {
+    "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Death_Valley_NP_-_Racetrack_Playa_-_sailing_stone_-_closeup.JPG",
+    "licencia": "CC BY-SA 3.0"
+  },
+  "ciencia-piedras-gps.jpg": {
+    "credito": "Foto: M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Sliding-Rocks-on-Racetrack-Playa-Death-Valley-National-Park-First-Observation-of-Rocks-in-Motion-pone.0105948.g004.jpg",
+    "licencia": "CC BY 4.0"
+  },
+  "ciencia-piedras-piedra.jpg": {
+    "credito": "Foto: Pirate Scott · CC BY 2.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_(Pirate_Scott).jpg",
+    "licencia": "CC BY 2.0"
+  },
+  "ciencia-piedras-aerea.jpg": {
+    "credito": "Foto: Norris et al., PLOS ONE · CC BY · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_playa_2013-12-20.jpg",
+    "licencia": "CC BY"
+  },
+  "ciencia-piedras-laguna.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "propia"
   }
 }
