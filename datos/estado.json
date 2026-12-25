@@ -219,6 +219,10 @@
     "2026-12-26-piedras-caminantes": {
       "estado": "aprobado",
       "enviado": "2026-12-24T06:10:22.371633-06:00"
+    },
+    "2026-12-27-cascada-de-sangre": {
+      "estado": "aprobado",
+      "enviado": "2026-12-25T06:11:22.868446-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -392,7 +396,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-25T04:58:49-06:00",
+    "hora": "2026-12-25T06:11:23-06:00",
     "actualizaciones": 0,
     "botones": []
   }
