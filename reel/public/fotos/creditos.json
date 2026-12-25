@@ -435,5 +435,60 @@
     "credito": "Imagen ilustrativa creada con IA",
     "fuente": "generador local",
     "licencia": "propia"
+  },
+  "ciencia-sangre-frente.jpg": {
+    "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+    "fuente": "https://www.flickr.com/photos/dlr_de/16293969810/",
+    "licencia": "CC BY 2.0"
+  },
+  "ciencia-sangre-campamento.jpg": {
+    "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+    "fuente": "https://www.flickr.com/photos/dlr_de/15861285673/",
+    "licencia": "CC BY 2.0"
+  },
+  "ciencia-sangre-aerea.jpg": {
+    "credito": "Foto: U.S. Department of State · Dominio público · Flickr",
+    "fuente": "https://www.flickr.com/photos/statephotos/30877662646/",
+    "licencia": "Dominio público (obra del gobierno de EE. UU.)"
+  },
+  "ciencia-sangre-glaciar.jpg": {
+    "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+    "fuente": "https://www.flickr.com/photos/elisfanclub/4543052116/",
+    "licencia": "CC BY-SA 2.0"
+  },
+  "ciencia-sangre-vertical.jpg": {
+    "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+    "fuente": "https://www.flickr.com/photos/elisfanclub/4543053938/",
+    "licencia": "CC BY-SA 2.0"
+  },
+  "ciencia-sangre-pared.jpg": {
+    "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
+    "fuente": "https://www.flickr.com/photos/owamux/53830829413/",
+    "licencia": "CC BY 2.0"
+  },
+  "ciencia-sangre-valle.jpg": {
+    "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
+    "fuente": "https://www.flickr.com/photos/owamux/53831031490/",
+    "licencia": "CC BY 2.0"
+  },
+  "ciencia-sangre-clavo.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "propia"
+  },
+  "ciencia-sangre-subhielo.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "propia"
+  },
+  "ciencia-sangre-esferas.jpg": {
+    "credito": "Ilustración propia",
+    "fuente": "dibujo propio",
+    "licencia": "propia"
+  },
+  "ciencia-sangre-microbios.jpg": {
+    "credito": "Ilustración propia",
+    "fuente": "dibujo propio",
+    "licencia": "propia"
   }
 }
