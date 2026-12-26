@@ -222,8 +222,13 @@
       "fb_link": "https://www.facebook.com/reel/2043586409671469"
     },
     "2026-12-26-piedras-caminantes": {
-      "estado": "aprobado",
-      "enviado": "2026-12-24T06:10:22.371633-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-24T06:10:22.371633-06:00",
+      "media_id": "18204776743382305",
+      "link": "https://www.instagram.com/reel/DhabY30z5fw/",
+      "publicado": "2026-12-26T07:11:15.015278-06:00",
+      "fb_id": "4174433642855976",
+      "fb_link": "https://www.facebook.com/reel/4174433642855976"
     },
     "2026-12-27-cascada-de-sangre": {
       "estado": "aprobado",
@@ -409,11 +414,19 @@
       "hora": "2026-12-25T07:11:09-06:00",
       "media_id": "18118420595615560",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-26",
+      "turno": "07:00",
+      "video": "2026-12-26-piedras-caminantes",
+      "hora": "2026-12-26T07:11:15-06:00",
+      "media_id": "18204776743382305",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-26T06:40:08-06:00",
+    "hora": "2026-12-26T07:10:09-06:00",
     "actualizaciones": 0,
     "botones": []
   }
