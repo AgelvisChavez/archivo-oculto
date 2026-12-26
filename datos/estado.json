@@ -228,6 +228,10 @@
     "2026-12-27-cascada-de-sangre": {
       "estado": "aprobado",
       "enviado": "2026-12-25T06:11:22.868446-06:00"
+    },
+    "2026-12-28-cueva-de-los-cristales": {
+      "estado": "aprobado",
+      "enviado": "2026-12-26T06:10:24.163791-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -409,7 +413,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-26T04:29:16-06:00",
+    "hora": "2026-12-26T06:10:24-06:00",
     "actualizaciones": 0,
     "botones": []
   }
