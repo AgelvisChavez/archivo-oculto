@@ -490,5 +490,50 @@
     "credito": "Ilustración propia",
     "fuente": "dibujo propio",
     "licencia": "propia"
+  },
+  "naica-cueva.jpg": {
+    "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG",
+    "licencia": "cc-by-3.0"
+  },
+  "naica-pieza.jpg": {
+    "credito": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Gypse_Naica.jpg",
+    "licencia": "cc-by-sa-4.0"
+  },
+  "naica-museo.jpg": {
+    "credito": "Foto: mockbird · CC BY-SA 2.5 · Wikimedia",
+    "fuente": "https://commons.wikimedia.org/wiki/File:WLA_hmns_selenite.jpg",
+    "licencia": "cc-by-sa-2.5"
+  },
+  "naica-tunel.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "IA"
+  },
+  "naica-agua.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "IA"
+  },
+  "naica-magma.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "IA"
+  },
+  "naica-cristalitos.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "IA"
+  },
+  "naica-bombas.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "IA"
+  },
+  "naica-desierto.jpg": {
+    "credito": "Imagen ilustrativa creada con IA",
+    "fuente": "generador local",
+    "licencia": "IA"
   }
 }

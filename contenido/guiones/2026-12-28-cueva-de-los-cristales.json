@@ -1,0 +1,284 @@
+{
+  "id": "2026-12-28-cueva-de-los-cristales",
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "HISTORIA REAL · DATO VERIFICADO",
+  "categoria": "ciencia y datos curiosos",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "solo_voz": true,
+  "tempo": 1.02,
+  "titulo": "Los cristales gigantes escondidos bajo México 💎🇲🇽",
+  "gancho_pantalla": "",
+  "publicar_desde": "2026-12-28",
+  "fuentes": [
+    {
+      "nombre": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved"
+    },
+    {
+      "nombre": "García-Ruiz et al. (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6311688"
+    },
+    {
+      "nombre": "Van Driessche et al., PNAS 2011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101"
+    },
+    {
+      "nombre": "Wikipedia: Cave of the Crystals",
+      "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cueva.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "encuadre": "70% 50%",
+      "titulo": "Cristales tan largos como un *autobús*",
+      "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+      "texto": "En México hay cristales tan largos como un autobús.",
+      "resaltar": [
+        "cristales",
+        "autobús"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-desierto.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
+      "titulo": "Chihuahua, *2000*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Chihuahua, año dos mil.",
+      "resaltar": [
+        "Chihuahua"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-tunel.jpg",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Unos mineros abren un túnel en la mina de Naica,",
+      "resaltar": [
+        "mineros",
+        "Naica"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cueva.jpg",
+      "zoomDesde": 1.5,
+      "zoomHasta": 1.2,
+      "encuadre": "25% 40%",
+      "titulo": "",
+      "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+      "texto": "y a casi trescientos metros bajo tierra encuentran esto.",
+      "resaltar": [
+        "esto"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cueva.jpg",
+      "zoomDesde": 1.05,
+      "zoomHasta": 1.3,
+      "encuadre": "50% 30%",
+      "titulo": "",
+      "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+      "texto": "Columnas blancas, enormes, cruzadas por todas partes.",
+      "resaltar": [
+        "enormes"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-pieza.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.2,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia",
+      "texto": "Parecen de hielo, pero son de yeso.",
+      "resaltar": [
+        "yeso"
+      ],
+      "contener": true,
+      "altoFoto": 1150
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cueva.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.5,
+      "encuadre": "85% 80%",
+      "titulo": "",
+      "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+      "texto": "Y adentro hacía casi cincuenta grados, con muchísima humedad.",
+      "resaltar": [
+        "cincuenta",
+        "grados"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-museo.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
+      "titulo": "¿Cómo *crecieron*?",
+      "credito": "Foto: mockbird · CC BY-SA 2.5 · Wikimedia",
+      "texto": "Entonces… ¿cómo crecieron tanto?",
+      "resaltar": [
+        "cómo"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-agua.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Durante muchísimo tiempo, la cueva estuvo llena de agua caliente cargada de minerales.",
+      "resaltar": [
+        "agua",
+        "minerales"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-magma.jpg",
+      "zoomDesde": 1.18,
+      "zoomHasta": 1.0,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Muy abajo, el calor del magma la mantenía casi siempre a la misma temperatura.",
+      "resaltar": [
+        "magma",
+        "temperatura"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cristalitos.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Sin cambios bruscos, los cristales crecían lentísimo.",
+      "resaltar": [
+        "lentísimo"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cristalitos.jpg",
+      "zoomDesde": 1.4,
+      "zoomHasta": 1.7,
+      "encuadre": "center",
+      "titulo": "Un milímetro: *2.000 años*",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Tan lento, que un solo milímetro podía tardar más de dos mil años.",
+      "resaltar": [
+        "milímetro",
+        "años"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-pieza.jpg",
+      "zoomDesde": 1.4,
+      "zoomHasta": 1.15,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia",
+      "texto": "Los más gruesos necesitaron cerca de un millón de años.",
+      "resaltar": [
+        "millón"
+      ],
+      "contener": true,
+      "altoFoto": 1150
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-bombas.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Solo pudimos verlos porque la mina sacaba el agua con bombas.",
+      "resaltar": [
+        "bombas"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-agua.jpg",
+      "zoomDesde": 1.35,
+      "zoomHasta": 1.1,
+      "encuadre": "30% 60%",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Pero un día las bombas se apagaron… y el agua volvió.",
+      "resaltar": [
+        "agua",
+        "volvió"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cueva.jpg",
+      "zoomDesde": 1.3,
+      "zoomHasta": 1.05,
+      "encuadre": "40% 60%",
+      "titulo": "",
+      "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+      "texto": "Hoy la cueva está inundada otra vez, y los cristales pueden seguir creciendo.",
+      "resaltar": [
+        "inundada",
+        "creciendo"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/naica-cueva.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.2,
+      "encuadre": "75% 60%",
+      "titulo": "¿*Entrarías*?",
+      "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+      "texto": "¿Tú te habrías atrevido a entrar?",
+      "resaltar": [
+        "atrevido"
+      ]
+    }
+  ],
+  "estilo": "historia",
+  "musica": "suspenso",
+  "vol_musica": 0.12,
+  "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+  "descripcion": "Bajo Chihuahua, México, hay una cueva con cristales gigantes que tardaron cientos de miles de años en crecer. ¿Te habrías atrevido a entrar? Fuentes: National Geographic, PNAS y García-Ruiz et al. 🤖 Animación y voz creadas con IA. 📷 Alexander Van Driessche · CC BY 3.0; Didier Descouens · CC BY-SA 4.0; mockbird · CC BY-SA 2.5 (Wikimedia). Otras imágenes: ilustraciones creadas con IA.",
+  "hashtags": [
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#mexico",
+    "#naturaleza"
+  ]
+}
