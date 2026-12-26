@@ -332,6 +332,20 @@ def guardar_wav(ruta, x):
         f.writeframes((x * 32767).astype(np.int16).tobytes())
 
 
+def musica_calma(dur):
+    """Colchón suave de acordes lentos (ciencia / espacio)."""
+    t = np.arange(int(dur * SR) + 1) / SR
+    m = np.zeros(len(t), np.float32)
+    acordes = [(110.0, 164.8, 220.0, 329.6), (87.3, 130.8, 220.0, 261.6), (98.0, 146.8, 196.0, 293.7)]
+    largo = 8.0
+    for k in range(int(dur // largo) + 1):
+        d = t - k * largo
+        env = np.clip(np.minimum(d / 2.5, (largo + 2.0 - d) / 2.5), 0, 1)
+        for f in acordes[k % len(acordes)]:
+            m += (np.sin(2 * np.pi * f * t) * env * (0.5 + 0.2 * np.sin(2 * np.pi * 0.11 * t + f))).astype(np.float32)
+    return m * 0.1
+
+
 def crear(ruta_guion):
     g = json.loads(Path(ruta_guion).read_text(encoding="utf-8"))
     vid = g["id"]
@@ -387,6 +401,11 @@ def crear(ruta_guion):
         # la música queda siempre muy por debajo de la voz (~15 % de su volumen) y baja más cuando hay voz
         fondo *= g.get("vol_musica", 0.15) * rms(pista) / rms(fondo)
         pista += bajo_la_voz(fondo, pista, 0.6)
+    elif g.get("musica") == "calma":
+        fondo = musica_calma(n / SR)[:n]
+        rms = lambda x: float(np.sqrt(np.mean(x ** 2))) + 1e-9
+        fondo *= g.get("vol_musica", 0.14) * rms(pista) / rms(fondo)
+        pista += bajo_la_voz(fondo, pista, 0.5)
     elif not g.get("solo_voz"):
         pista += musica(n / SR)[:n] * 0.6
     pista /= max(1.0, float(np.abs(pista).max()) / 0.95)
@@ -403,7 +422,9 @@ def crear(ruta_guion):
     print("3/3 Render (Remotion)")
     salida = RAIZ / "contenido/videos" / f"{vid}.mp4"; salida.parent.mkdir(parents=True, exist_ok=True)
     npx = "npx.cmd" if os.name == "nt" else "npx"
-    r = subprocess.run([npx, "remotion", "render", "Reel", str(salida), f"--props={ruta_props}",
+    comp = g.get("composicion", "Reel")
+    extra = ["--gl=swangle"] if comp != "Reel" else []  # 3D: WebGL por software
+    r = subprocess.run([npx, "remotion", "render", comp, str(salida), *extra, f"--props={ruta_props}",
                         "--codec=h264", "--crf=18", "--audio-bitrate=192k", "--timeout=120000", "--log=error"], cwd=REEL)
     if r.returncode != 0:
         raise RuntimeError("Falló el render de Remotion")

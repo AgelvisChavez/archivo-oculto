@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-26-luz-del-sol", "formato": "reel", "composicion": "Luz",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "motor_voz": "kokoro", "voz": "em_santa", "velocidad": 1.0, "tempo": 1.0,
+ "solo_voz": true, "musica": "calma",
+ "categoria": "ciencia",
+ "titulo": "La luz que te toca salió antes que las pirámides ☀️",
+ "descripcion": "La energía de la luz del Sol tarda decenas de miles de años en salir del núcleo y unos 8 minutos en llegar a la Tierra. No es el mismo fotón: se absorbe y se reemite muchas veces en el camino. Los tiempos dentro del Sol son estimaciones y varían según el cálculo. Animación ilustrativa hecha con código. 🤖 Animación y voz creadas con IA.",
+ "hashtags": ["#ciencia", "#espacio", "#sol", "#datoscuriosos", "#astronomia"],
+ "fuentes": [
+  {"nombre": "openstax.org", "url": "https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory"},
+  {"nombre": "scied.ucar.edu", "url": "https://scied.ucar.edu/sun"}
+ ],
+ "escenas": [
+  {"toma": "gancho", "texto": "La luz que hoy te tocó la cara empezó su viaje antes de que existieran las pirámides.", "resaltar": ["cara", "pirámides"]},
+  {"toma": "nucleo", "texto": "Nació aquí, en el centro del Sol, a quince millones de grados.", "resaltar": ["quince", "millones"]},
+  {"toma": "rebote", "texto": "Pero no puede salir derecho. Avanza más o menos un centímetro, choca, y sale disparada hacia cualquier lado. Otra vez. Y otra. Y otra.", "resaltar": ["centímetro", "choca"]},
+  {"toma": "tiempo", "texto": "Así pasa decenas de miles de años. Mientras ella sube, aquí termina la era de hielo. Inventamos la escritura. Levantamos las pirámides. Y ella sigue adentro.", "resaltar": ["miles", "hielo", "escritura", "pirámides", "adentro"]},
+  {"toma": "superficie", "texto": "Hasta que un día llega a la superficie. Y por primera vez, casi nada la detiene.", "resaltar": ["superficie", "nada"]},
+  {"toma": "espacio", "texto": "Cruza ciento cincuenta millones de kilómetros en apenas ocho minutos.", "resaltar": ["millones", "ocho", "minutos"]},
+  {"toma": "ojo", "texto": "Y termina en tu ojo. Ojo, no es la misma partícula: esa energía pasó de átomo en átomo durante todo el camino.", "resaltar": ["ojo", "energía"]},
+  {"toma": "final", "texto": "Así que la próxima vez que sientas el sol, acuérdate: eso es más viejo que toda la historia escrita. ¿A quién se lo vas a contar?", "resaltar": ["viejo", "contar"]}
+ ]
+}
