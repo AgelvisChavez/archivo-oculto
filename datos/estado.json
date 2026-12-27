@@ -237,6 +237,10 @@
     "2026-12-28-cueva-de-los-cristales": {
       "estado": "aprobado",
       "enviado": "2026-12-26T06:10:24.163791-06:00"
+    },
+    "2026-12-29-bosque-de-tunguska": {
+      "estado": "aprobado",
+      "enviado": "2026-12-27T06:11:07.339677-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -426,7 +430,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-27T01:00:36-06:00",
+    "hora": "2026-12-27T06:11:08-06:00",
     "actualizaciones": 0,
     "botones": []
   }
