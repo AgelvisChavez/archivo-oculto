@@ -1,539 +1,584 @@
 {
-  "tardigrado.jpg": {
-    "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/340938704",
-    "licencia": "cc-by"
-  },
-  "tardigrado-2.jpg": {
-    "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/340938703",
-    "licencia": "cc-by"
-  },
-  "pulpo.jpg": {
-    "credito": "Foto: Don Loarie · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/37654081",
-    "licencia": "cc-by"
-  },
-  "flamenco.jpg": {
-    "credito": "Foto: gwar · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/180466740",
-    "licencia": "cc-by"
-  },
-  "flamenco-cria.jpg": {
-    "credito": "Foto: Donald Davesne · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/321104812",
-    "licencia": "cc-by"
-  },
-  "secuoya.jpg": {
-    "credito": "Foto: Dean Hester · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/259121220",
-    "licencia": "cc-by"
-  },
-  "abeja.jpg": {
-    "credito": "Foto: Albertus Horn · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/42785968",
-    "licencia": "cc-by"
-  },
-  "gorila.jpg": {
-    "credito": "Foto: Tony King · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/187534546",
-    "licencia": "cc-by"
-  },
-  "gorila-2.jpg": {
-    "credito": "Foto: Romain Boisseau · CC-BY-SA · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/333743125",
-    "licencia": "cc-by-sa"
-  },
-  "marte-jezero.jpg": {
-    "credito": "Foto: NASA/JPL-Caltech/ASU/MSSS · Perseverance",
-    "fuente": "https://images.nasa.gov/details/PIA24921",
-    "licencia": "dominio público (NASA)"
-  },
-  "marte-hielo.jpg": {
-    "credito": "Foto: NASA/JPL-Caltech/Univ. of Arizona/Texas A&M · Phoenix",
-    "fuente": "https://images.nasa.gov/details/PIA10910",
-    "licencia": "dominio público (NASA)"
-  },
-  "marte-rover.jpg": {
-    "credito": "Foto: NASA/JPL-Caltech/MSSS/ASU · Perseverance",
-    "fuente": "https://images.nasa.gov/details/PIA24264",
-    "licencia": "dominio público (NASA)"
-  },
-  "murcielagos-luna.jpg": "Jonathan Eisen · CC-BY · iNaturalist (obs. 44342412)",
-  "murcielago.jpg": "CC0 · iNaturalist (obs. 307637185)",
-  "murcielago-rayosx.jpg": "William J. Deml · CC-BY · iNaturalist (obs. 135277353)",
-  "ballesta-modelo.jpg": "Gary Lee Todd · CC0 · Flickr (9873104806)",
-  "ballesta-original.jpg": "Gary Lee Todd · CC0 · Flickr (9873085485)",
-  "ballesta-tres-reinos.jpg": "Gary Lee Todd · CC0 · Flickr (9884065543)",
-  "gustav-proyectil.jpg": "HawkeyeUK · CC-BY-SA · Flickr (51634066078), Chatham Historic Dockyard",
-  "robo-banco-noche.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Canva)",
-    "fuente": "Canva",
-    "licencia": "ia"
-  },
-  "robo-boveda.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Canva)",
-    "fuente": "Canva",
-    "licencia": "ia"
-  },
-  "robo-tunel.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Canva)",
-    "fuente": "Canva",
-    "licencia": "ia"
-  },
-  "robo-cordon.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Canva)",
-    "fuente": "Canva",
-    "licencia": "ia"
-  },
-  "louvre-noche.jpg": {
-    "credito": "Foto: mariordo59 · CC BY-SA · Flickr",
-    "fuente": "https://www.flickr.com/photos/mariordo59/27196060927",
-    "licencia": "by-sa"
-  },
-  "louvre-sena.jpg": {
-    "credito": "Foto: Jorge Lascar · CC BY · Flickr",
-    "fuente": "https://www.flickr.com/photos/jlascar/22474718165",
-    "licencia": "by"
-  },
-  "louvre-galeria-apolo.jpg": {
-    "credito": "Foto: Wilfredo R. Rodríguez Hernández · CC0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon_(Louvre).jpg",
-    "licencia": "cc0"
-  },
-  "louvre-joyas-corona.jpg": {
-    "credito": "Foto: Michael Reeve · CC BY-SA · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:French-crown-jewels.jpg",
-    "licencia": "by-sa"
-  },
-  "louvre-diadema-eugenia.jpg": {
-    "credito": "Foto: Pedemann · CC BY-SA · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Diadem_Eugenie_Louvre.jpg",
-    "licencia": "by-sa"
-  },
-  "amberes-distrito.jpg": {
-    "credito": "Foto: Kristina D.C. Hoeppner · CC BY-SA · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/w/index.php?curid=18325853",
-    "licencia": "by-sa"
-  },
-  "amberes-puerta-boveda.jpg": {
-    "credito": "Foto: ell brown · CC BY-SA · Flickr",
-    "fuente": "https://www.flickr.com/photos/39415781@N06/21177289029",
-    "licencia": "by-sa"
-  },
-  "amberes-cajas.jpg": {
-    "credito": "Foto: noahjeppson · CC BY-SA · Flickr",
-    "fuente": "https://www.flickr.com/photos/38795277@N05/5588034454",
-    "licencia": "by-sa"
-  },
-  "amberes-sandwich.jpg": {
-    "credito": "Foto: stu_spivack · CC BY-SA · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/w/index.php?curid=3021995",
-    "licencia": "by-sa"
-  },
-  "securitas-libras.jpg": {
-    "credito": "Foto: Images_of_Money · CC BY · Flickr",
-    "fuente": "https://www.flickr.com/photos/59937401@N07/5930103892",
-    "licencia": "by"
-  },
-  "securitas-1-control.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "securitas-2-esposado.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "securitas-3-casa.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "securitas-4-puerta.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "securitas-7-camion.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "securitas-8-vacio.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "robo-1-cerco.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "robo-4-vacio.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "robo-7-denuncia.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "robo-2-telefono.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "amberes-3-camara.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "amberes-5-basura.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "amberes-6-bosque.jpg": {
-    "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
-    "fuente": "modulos/imagenes_ia.py",
-    "licencia": "ia"
-  },
-  "apple-1-logo.jpg": {
-    "credito": "Foto: Daniel Dudek · CC BY 2.0",
-    "fuente": "https://www.flickr.com/photos/57296780@N05/7157645924",
-    "licencia": "cc-by"
-  },
-  "apple-2-garaje.jpg": {
-    "credito": "Foto: Mathieu Thouvenin · CC BY-SA 2.0",
-    "fuente": "https://commons.wikimedia.org/w/index.php?curid=10484016",
-    "licencia": "cc-by-sa"
-  },
-  "apple-3-apple1-caja.jpg": {
-    "credito": "Foto: euthman · CC BY 2.0",
-    "fuente": "https://www.flickr.com/photos/78147607@N00/281712899",
-    "licencia": "cc-by"
-  },
-  "apple-4-circuito.jpg": {
-    "credito": "Foto: Maksym Kozlenko · CC BY-SA 4.0",
-    "fuente": "https://commons.wikimedia.org/w/index.php?curid=98511152",
-    "licencia": "cc-by-sa"
-  },
-  "apple-4b-museo.jpg": {
-    "credito": "Foto: The wub · CC BY-SA 4.0",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Apple-1,_1976,_Computer_History_Museum.jpg",
-    "licencia": "cc-by-sa"
-  },
-  "apple-5-casa.jpg": {
-    "credito": "Foto: Matthew Paul Argall · CC BY 2.0",
-    "fuente": "https://www.flickr.com/photos/79157069@N03/48873534487",
-    "licencia": "cc-by"
-  },
-  "apple-6-llaves.jpg": {
-    "credito": "Foto: Images_of_Money · CC BY 2.0",
-    "fuente": "https://www.flickr.com/photos/59937401@N07/5856943775",
-    "licencia": "cc-by"
-  },
-  "apple-7-billetes.jpg": {
-    "credito": "Foto: 401(K) 2013 · CC BY-SA 2.0",
-    "fuente": "https://www.flickr.com/photos/68751915@N05/6355280919",
-    "licencia": "cc-by-sa"
-  },
-  "apple-8-sobre.jpg": {
-    "credito": "Foto: rynosoft · CC BY 2.0",
-    "fuente": "https://www.flickr.com/photos/10692244@N00/3301890426",
-    "licencia": "cc-by"
-  },
-  "apple-9-wallstreet.jpg": {
-    "credito": "Foto: Alex Proimos · CC BY 2.0",
-    "fuente": "https://commons.wikimedia.org/w/index.php?curid=25650653",
-    "licencia": "cc-by"
-  },
-  "camaron-mantis.jpg": {
-    "credito": "Foto: Kai Squires · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/37856295",
-    "licencia": "cc-by"
-  },
-  "camaron-mantis-2.jpg": {
-    "credito": "Foto: Dan Schofield · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/27558593",
-    "licencia": "cc-by"
-  },
-  "camaron-mantis-ojos.jpg": {
-    "credito": "Foto: Dan Schofield · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/62001115",
-    "licencia": "cc-by"
-  },
-  "ballena-azul-cola.jpg": {
-    "credito": "Foto: steve b · CC0 · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/172738494",
-    "licencia": "cc0"
-  },
-  "ballena-azul-lomo.jpg": {
-    "credito": "Foto: Roger Rittmaster · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/260763211",
-    "licencia": "cc-by"
-  },
-  "ballena-azul-inmersion.jpg": {
-    "credito": "Foto: Vsevolod Rudyi · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/346404914",
-    "licencia": "cc-by"
-  },
-  "ballena-azul-soplo.jpg": {
-    "credito": "Foto: Dan Vickers · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/257537944",
-    "licencia": "cc-by"
-  },
-  "lapa-roca.jpg": {
-    "credito": "Foto: Jamie O'Neill · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/146287226",
-    "licencia": "cc-by"
-  },
-  "lapa-regla.jpg": {
-    "credito": "Foto: anasacuta · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/91142292",
-    "licencia": "cc-by"
-  },
-  "lapa-telarana.jpg": {
-    "credito": "Foto: Luc Viatour · CC BY-SA 3.0 · Wikimedia Commons",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg",
-    "licencia": "by-sa"
-  },
-  "lapa-goethita.jpg": {
-    "credito": "Foto: Didier Descouens · CC BY 3.0 · Wikimedia Commons",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg",
-    "licencia": "cc-by"
-  },
-  "lapa-avion.jpg": {
-    "credito": "Foto: jacme31 · CC BY-SA 2.0 · Wikimedia Commons",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Airbus_A350_1st_flight_2013-06-14.jpg",
-    "licencia": "by-sa"
-  },
-  "ciencia-rana-cerca.jpg": {
-    "credito": "Foto: Michael K. Oliver, Ph.D. · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/7782736",
-    "licencia": "cc-by"
-  },
-  "ciencia-rana-hojarasca.jpg": {
-    "credito": "Foto: John Abrams · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/106565577",
-    "licencia": "cc-by"
-  },
-  "ciencia-rana-perfil.jpg": {
-    "credito": "Foto: Kristof Zyskowski · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/67814710",
-    "licencia": "cc-by"
-  },
-  "ciencia-rana-primavera.jpg": {
-    "credito": "Foto: Bernadette Kavanaugh · CC-BY · iNaturalist",
-    "fuente": "https://www.inaturalist.org/observations/204450491",
-    "licencia": "cc-by"
-  },
-  "ciencia-rana-escarcha.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generada en el servidor",
-    "licencia": "propia"
-  },
-  "lago-rojo.jpg": {
-    "credito": "Foto: USGS · Dominio público · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Nyos_Lake.jpg",
-    "licencia": "Public domain"
-  },
-  "lago-aldea.jpg": {
-    "credito": "Foto ilustrativa: Niluje · Dominio público · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Z%C3%A9bu.jpg",
-    "licencia": "Public domain"
-  },
-  "lago-niebla.jpg": {
-    "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
-    "licencia": "CC BY-SA 4.0"
-  },
-  "lago-chorro.jpg": {
-    "credito": "Foto: USGS · Dominio público · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
-    "licencia": "Public domain"
-  },
-  "lago-nube.jpg": {
-    "credito": "Foto ilustrativa: Kauk0r · CC BY-SA 3.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Kienberg_Morning_Fog.JPG",
-    "licencia": "CC BY-SA 3.0"
-  },
-  "lago-vacas.jpg": {
-    "credito": "Foto ilustrativa: Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_1_-_085_-_Un_berger_Mbororo_avec_des_z%C3%A9bus_-_Bamenda,_Cameroun_-_6-12_f%C3%A9vrier_1997.tif",
-    "licencia": "CC BY-SA 4.0"
-  },
-  "lago-tubos.jpg": {
-    "credito": "Foto: USGS · Dominio público · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_2001.jpg",
-    "licencia": "Public domain"
-  },
-  "lago-botes.jpg": {
-    "credito": "Foto: USDA · Dominio público · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_1992_001.jpg",
-    "licencia": "Public domain"
-  },
-  "lago-amanecer.jpg": {
-    "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
-    "licencia": "CC BY-SA 4.0"
-  },
-  "lago-zebu.jpg": {
-    "credito": "Foto ilustrativa: PRA · CC BY-SA 3.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Z%C3%A9bu_du_Cameroun.JPG",
-    "licencia": "CC BY-SA 3.0"
-  },
-  "ciencia-piedras-curva.jpg": {
-    "credito": "Foto: Lgcharlot (Laurence G. Charlot) · CC BY-SA 4.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_in_Death_Valley_National_Park.jpg",
-    "licencia": "CC BY-SA 4.0"
-  },
-  "ciencia-piedras-huella.jpg": {
-    "credito": "Foto: NPS · Dominio público · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:A_lone_rock_with_its_trail_on_the_Racetrack_playa._(bafbecc6-178c-43d7-aa49-d4501fa5ca8a).jpg",
-    "licencia": "Dominio público"
-  },
-  "ciencia-piedras-valle.jpg": {
-    "credito": "Foto: John Fowler · CC BY 2.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Sliding_rocks_by_John_Fowler.jpg",
-    "licencia": "CC BY 2.0"
-  },
-  "ciencia-piedras-sendero.jpg": {
-    "credito": "Foto: Jason Hickey · CC BY 3.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Racing_rock_at_Racetrack_Playa,_2011.jpg",
-    "licencia": "CC BY 3.0"
-  },
-  "ciencia-piedras-carrera.jpg": {
-    "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Death_Valley_NP_-_Racetrack_Playa_-_sailing_stone_race.JPG",
-    "licencia": "CC BY-SA 3.0"
-  },
-  "ciencia-piedras-cerca.jpg": {
-    "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Death_Valley_NP_-_Racetrack_Playa_-_sailing_stone_-_closeup.JPG",
-    "licencia": "CC BY-SA 3.0"
-  },
-  "ciencia-piedras-gps.jpg": {
-    "credito": "Foto: M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Sliding-Rocks-on-Racetrack-Playa-Death-Valley-National-Park-First-Observation-of-Rocks-in-Motion-pone.0105948.g004.jpg",
-    "licencia": "CC BY 4.0"
-  },
-  "ciencia-piedras-piedra.jpg": {
-    "credito": "Foto: Pirate Scott · CC BY 2.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_(Pirate_Scott).jpg",
-    "licencia": "CC BY 2.0"
-  },
-  "ciencia-piedras-aerea.jpg": {
-    "credito": "Foto: Norris et al., PLOS ONE · CC BY · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_playa_2013-12-20.jpg",
-    "licencia": "CC BY"
-  },
-  "ciencia-piedras-laguna.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "propia"
-  },
-  "ciencia-sangre-frente.jpg": {
-    "credito": "Foto: DLR · CC BY 2.0 · Flickr",
-    "fuente": "https://www.flickr.com/photos/dlr_de/16293969810/",
-    "licencia": "CC BY 2.0"
-  },
-  "ciencia-sangre-campamento.jpg": {
-    "credito": "Foto: DLR · CC BY 2.0 · Flickr",
-    "fuente": "https://www.flickr.com/photos/dlr_de/15861285673/",
-    "licencia": "CC BY 2.0"
-  },
-  "ciencia-sangre-aerea.jpg": {
-    "credito": "Foto: U.S. Department of State · Dominio público · Flickr",
-    "fuente": "https://www.flickr.com/photos/statephotos/30877662646/",
-    "licencia": "Dominio público (obra del gobierno de EE. UU.)"
-  },
-  "ciencia-sangre-glaciar.jpg": {
-    "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
-    "fuente": "https://www.flickr.com/photos/elisfanclub/4543052116/",
-    "licencia": "CC BY-SA 2.0"
-  },
-  "ciencia-sangre-vertical.jpg": {
-    "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
-    "fuente": "https://www.flickr.com/photos/elisfanclub/4543053938/",
-    "licencia": "CC BY-SA 2.0"
-  },
-  "ciencia-sangre-pared.jpg": {
-    "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
-    "fuente": "https://www.flickr.com/photos/owamux/53830829413/",
-    "licencia": "CC BY 2.0"
-  },
-  "ciencia-sangre-valle.jpg": {
-    "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
-    "fuente": "https://www.flickr.com/photos/owamux/53831031490/",
-    "licencia": "CC BY 2.0"
-  },
-  "ciencia-sangre-clavo.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "propia"
-  },
-  "ciencia-sangre-subhielo.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "propia"
-  },
-  "ciencia-sangre-esferas.jpg": {
-    "credito": "Ilustración propia",
-    "fuente": "dibujo propio",
-    "licencia": "propia"
-  },
-  "ciencia-sangre-microbios.jpg": {
-    "credito": "Ilustración propia",
-    "fuente": "dibujo propio",
-    "licencia": "propia"
-  },
-  "naica-cueva.jpg": {
-    "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG",
-    "licencia": "cc-by-3.0"
-  },
-  "naica-pieza.jpg": {
-    "credito": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:Gypse_Naica.jpg",
-    "licencia": "cc-by-sa-4.0"
-  },
-  "naica-museo.jpg": {
-    "credito": "Foto: mockbird · CC BY-SA 2.5 · Wikimedia",
-    "fuente": "https://commons.wikimedia.org/wiki/File:WLA_hmns_selenite.jpg",
-    "licencia": "cc-by-sa-2.5"
-  },
-  "naica-tunel.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "IA"
-  },
-  "naica-agua.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "IA"
-  },
-  "naica-magma.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "IA"
-  },
-  "naica-cristalitos.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "IA"
-  },
-  "naica-bombas.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "IA"
-  },
-  "naica-desierto.jpg": {
-    "credito": "Imagen ilustrativa creada con IA",
-    "fuente": "generador local",
-    "licencia": "IA"
-  }
+ "tardigrado.jpg": {
+  "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/340938704",
+  "licencia": "cc-by"
+ },
+ "tardigrado-2.jpg": {
+  "credito": "Foto: Jan Ebr & Ivana Ebrová · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/340938703",
+  "licencia": "cc-by"
+ },
+ "pulpo.jpg": {
+  "credito": "Foto: Don Loarie · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/37654081",
+  "licencia": "cc-by"
+ },
+ "flamenco.jpg": {
+  "credito": "Foto: gwar · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/180466740",
+  "licencia": "cc-by"
+ },
+ "flamenco-cria.jpg": {
+  "credito": "Foto: Donald Davesne · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/321104812",
+  "licencia": "cc-by"
+ },
+ "secuoya.jpg": {
+  "credito": "Foto: Dean Hester · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/259121220",
+  "licencia": "cc-by"
+ },
+ "abeja.jpg": {
+  "credito": "Foto: Albertus Horn · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/42785968",
+  "licencia": "cc-by"
+ },
+ "gorila.jpg": {
+  "credito": "Foto: Tony King · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/187534546",
+  "licencia": "cc-by"
+ },
+ "gorila-2.jpg": {
+  "credito": "Foto: Romain Boisseau · CC-BY-SA · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/333743125",
+  "licencia": "cc-by-sa"
+ },
+ "marte-jezero.jpg": {
+  "credito": "Foto: NASA/JPL-Caltech/ASU/MSSS · Perseverance",
+  "fuente": "https://images.nasa.gov/details/PIA24921",
+  "licencia": "dominio público (NASA)"
+ },
+ "marte-hielo.jpg": {
+  "credito": "Foto: NASA/JPL-Caltech/Univ. of Arizona/Texas A&M · Phoenix",
+  "fuente": "https://images.nasa.gov/details/PIA10910",
+  "licencia": "dominio público (NASA)"
+ },
+ "marte-rover.jpg": {
+  "credito": "Foto: NASA/JPL-Caltech/MSSS/ASU · Perseverance",
+  "fuente": "https://images.nasa.gov/details/PIA24264",
+  "licencia": "dominio público (NASA)"
+ },
+ "murcielagos-luna.jpg": "Jonathan Eisen · CC-BY · iNaturalist (obs. 44342412)",
+ "murcielago.jpg": "CC0 · iNaturalist (obs. 307637185)",
+ "murcielago-rayosx.jpg": "William J. Deml · CC-BY · iNaturalist (obs. 135277353)",
+ "ballesta-modelo.jpg": "Gary Lee Todd · CC0 · Flickr (9873104806)",
+ "ballesta-original.jpg": "Gary Lee Todd · CC0 · Flickr (9873085485)",
+ "ballesta-tres-reinos.jpg": "Gary Lee Todd · CC0 · Flickr (9884065543)",
+ "gustav-proyectil.jpg": "HawkeyeUK · CC-BY-SA · Flickr (51634066078), Chatham Historic Dockyard",
+ "robo-banco-noche.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Canva)",
+  "fuente": "Canva",
+  "licencia": "ia"
+ },
+ "robo-boveda.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Canva)",
+  "fuente": "Canva",
+  "licencia": "ia"
+ },
+ "robo-tunel.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Canva)",
+  "fuente": "Canva",
+  "licencia": "ia"
+ },
+ "robo-cordon.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Canva)",
+  "fuente": "Canva",
+  "licencia": "ia"
+ },
+ "louvre-noche.jpg": {
+  "credito": "Foto: mariordo59 · CC BY-SA · Flickr",
+  "fuente": "https://www.flickr.com/photos/mariordo59/27196060927",
+  "licencia": "by-sa"
+ },
+ "louvre-sena.jpg": {
+  "credito": "Foto: Jorge Lascar · CC BY · Flickr",
+  "fuente": "https://www.flickr.com/photos/jlascar/22474718165",
+  "licencia": "by"
+ },
+ "louvre-galeria-apolo.jpg": {
+  "credito": "Foto: Wilfredo R. Rodríguez Hernández · CC0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Galerie_d%27Apollon_(Louvre).jpg",
+  "licencia": "cc0"
+ },
+ "louvre-joyas-corona.jpg": {
+  "credito": "Foto: Michael Reeve · CC BY-SA · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:French-crown-jewels.jpg",
+  "licencia": "by-sa"
+ },
+ "louvre-diadema-eugenia.jpg": {
+  "credito": "Foto: Pedemann · CC BY-SA · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Diadem_Eugenie_Louvre.jpg",
+  "licencia": "by-sa"
+ },
+ "amberes-distrito.jpg": {
+  "credito": "Foto: Kristina D.C. Hoeppner · CC BY-SA · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/w/index.php?curid=18325853",
+  "licencia": "by-sa"
+ },
+ "amberes-puerta-boveda.jpg": {
+  "credito": "Foto: ell brown · CC BY-SA · Flickr",
+  "fuente": "https://www.flickr.com/photos/39415781@N06/21177289029",
+  "licencia": "by-sa"
+ },
+ "amberes-cajas.jpg": {
+  "credito": "Foto: noahjeppson · CC BY-SA · Flickr",
+  "fuente": "https://www.flickr.com/photos/38795277@N05/5588034454",
+  "licencia": "by-sa"
+ },
+ "amberes-sandwich.jpg": {
+  "credito": "Foto: stu_spivack · CC BY-SA · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/w/index.php?curid=3021995",
+  "licencia": "by-sa"
+ },
+ "securitas-libras.jpg": {
+  "credito": "Foto: Images_of_Money · CC BY · Flickr",
+  "fuente": "https://www.flickr.com/photos/59937401@N07/5930103892",
+  "licencia": "by"
+ },
+ "securitas-1-control.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "securitas-2-esposado.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "securitas-3-casa.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "securitas-4-puerta.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "securitas-7-camion.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "securitas-8-vacio.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "robo-1-cerco.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "robo-4-vacio.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "robo-7-denuncia.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "robo-2-telefono.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "amberes-3-camara.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "amberes-5-basura.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "amberes-6-bosque.jpg": {
+  "credito": "Imagen ilustrativa generada con IA (Realistic Vision V6, local)",
+  "fuente": "modulos/imagenes_ia.py",
+  "licencia": "ia"
+ },
+ "apple-1-logo.jpg": {
+  "credito": "Foto: Daniel Dudek · CC BY 2.0",
+  "fuente": "https://www.flickr.com/photos/57296780@N05/7157645924",
+  "licencia": "cc-by"
+ },
+ "apple-2-garaje.jpg": {
+  "credito": "Foto: Mathieu Thouvenin · CC BY-SA 2.0",
+  "fuente": "https://commons.wikimedia.org/w/index.php?curid=10484016",
+  "licencia": "cc-by-sa"
+ },
+ "apple-3-apple1-caja.jpg": {
+  "credito": "Foto: euthman · CC BY 2.0",
+  "fuente": "https://www.flickr.com/photos/78147607@N00/281712899",
+  "licencia": "cc-by"
+ },
+ "apple-4-circuito.jpg": {
+  "credito": "Foto: Maksym Kozlenko · CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/w/index.php?curid=98511152",
+  "licencia": "cc-by-sa"
+ },
+ "apple-4b-museo.jpg": {
+  "credito": "Foto: The wub · CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Apple-1,_1976,_Computer_History_Museum.jpg",
+  "licencia": "cc-by-sa"
+ },
+ "apple-5-casa.jpg": {
+  "credito": "Foto: Matthew Paul Argall · CC BY 2.0",
+  "fuente": "https://www.flickr.com/photos/79157069@N03/48873534487",
+  "licencia": "cc-by"
+ },
+ "apple-6-llaves.jpg": {
+  "credito": "Foto: Images_of_Money · CC BY 2.0",
+  "fuente": "https://www.flickr.com/photos/59937401@N07/5856943775",
+  "licencia": "cc-by"
+ },
+ "apple-7-billetes.jpg": {
+  "credito": "Foto: 401(K) 2013 · CC BY-SA 2.0",
+  "fuente": "https://www.flickr.com/photos/68751915@N05/6355280919",
+  "licencia": "cc-by-sa"
+ },
+ "apple-8-sobre.jpg": {
+  "credito": "Foto: rynosoft · CC BY 2.0",
+  "fuente": "https://www.flickr.com/photos/10692244@N00/3301890426",
+  "licencia": "cc-by"
+ },
+ "apple-9-wallstreet.jpg": {
+  "credito": "Foto: Alex Proimos · CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/w/index.php?curid=25650653",
+  "licencia": "cc-by"
+ },
+ "camaron-mantis.jpg": {
+  "credito": "Foto: Kai Squires · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/37856295",
+  "licencia": "cc-by"
+ },
+ "camaron-mantis-2.jpg": {
+  "credito": "Foto: Dan Schofield · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/27558593",
+  "licencia": "cc-by"
+ },
+ "camaron-mantis-ojos.jpg": {
+  "credito": "Foto: Dan Schofield · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/62001115",
+  "licencia": "cc-by"
+ },
+ "ballena-azul-cola.jpg": {
+  "credito": "Foto: steve b · CC0 · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/172738494",
+  "licencia": "cc0"
+ },
+ "ballena-azul-lomo.jpg": {
+  "credito": "Foto: Roger Rittmaster · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/260763211",
+  "licencia": "cc-by"
+ },
+ "ballena-azul-inmersion.jpg": {
+  "credito": "Foto: Vsevolod Rudyi · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/346404914",
+  "licencia": "cc-by"
+ },
+ "ballena-azul-soplo.jpg": {
+  "credito": "Foto: Dan Vickers · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/257537944",
+  "licencia": "cc-by"
+ },
+ "lapa-roca.jpg": {
+  "credito": "Foto: Jamie O'Neill · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/146287226",
+  "licencia": "cc-by"
+ },
+ "lapa-regla.jpg": {
+  "credito": "Foto: anasacuta · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/91142292",
+  "licencia": "cc-by"
+ },
+ "lapa-telarana.jpg": {
+  "credito": "Foto: Luc Viatour · CC BY-SA 3.0 · Wikimedia Commons",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg",
+  "licencia": "by-sa"
+ },
+ "lapa-goethita.jpg": {
+  "credito": "Foto: Didier Descouens · CC BY 3.0 · Wikimedia Commons",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg",
+  "licencia": "cc-by"
+ },
+ "lapa-avion.jpg": {
+  "credito": "Foto: jacme31 · CC BY-SA 2.0 · Wikimedia Commons",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Airbus_A350_1st_flight_2013-06-14.jpg",
+  "licencia": "by-sa"
+ },
+ "ciencia-rana-cerca.jpg": {
+  "credito": "Foto: Michael K. Oliver, Ph.D. · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/7782736",
+  "licencia": "cc-by"
+ },
+ "ciencia-rana-hojarasca.jpg": {
+  "credito": "Foto: John Abrams · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/106565577",
+  "licencia": "cc-by"
+ },
+ "ciencia-rana-perfil.jpg": {
+  "credito": "Foto: Kristof Zyskowski · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/67814710",
+  "licencia": "cc-by"
+ },
+ "ciencia-rana-primavera.jpg": {
+  "credito": "Foto: Bernadette Kavanaugh · CC-BY · iNaturalist",
+  "fuente": "https://www.inaturalist.org/observations/204450491",
+  "licencia": "cc-by"
+ },
+ "ciencia-rana-escarcha.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generada en el servidor",
+  "licencia": "propia"
+ },
+ "lago-rojo.jpg": {
+  "credito": "Foto: USGS · Dominio público · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Nyos_Lake.jpg",
+  "licencia": "Public domain"
+ },
+ "lago-aldea.jpg": {
+  "credito": "Foto ilustrativa: Niluje · Dominio público · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Z%C3%A9bu.jpg",
+  "licencia": "Public domain"
+ },
+ "lago-niebla.jpg": {
+  "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg",
+  "licencia": "CC BY-SA 4.0"
+ },
+ "lago-chorro.jpg": {
+  "credito": "Foto: USGS · Dominio público · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+  "licencia": "Public domain"
+ },
+ "lago-nube.jpg": {
+  "credito": "Foto ilustrativa: Kauk0r · CC BY-SA 3.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kienberg_Morning_Fog.JPG",
+  "licencia": "CC BY-SA 3.0"
+ },
+ "lago-vacas.jpg": {
+  "credito": "Foto ilustrativa: Angeline A. van Achterberg · CC BY-SA 4.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_van_Achterberg_Collection_-_1_-_085_-_Un_berger_Mbororo_avec_des_z%C3%A9bus_-_Bamenda,_Cameroun_-_6-12_f%C3%A9vrier_1997.tif",
+  "licencia": "CC BY-SA 4.0"
+ },
+ "lago-tubos.jpg": {
+  "credito": "Foto: USGS · Dominio público · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_2001.jpg",
+  "licencia": "Public domain"
+ },
+ "lago-botes.jpg": {
+  "credito": "Foto: USDA · Dominio público · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lake_Nyos_1992_001.jpg",
+  "licencia": "Public domain"
+ },
+ "lago-amanecer.jpg": {
+  "credito": "Foto ilustrativa: Александр Байдуков · CC BY-SA 4.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Morning_in_the_Izborsko-Malskaya_valley.jpg",
+  "licencia": "CC BY-SA 4.0"
+ },
+ "lago-zebu.jpg": {
+  "credito": "Foto ilustrativa: PRA · CC BY-SA 3.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Z%C3%A9bu_du_Cameroun.JPG",
+  "licencia": "CC BY-SA 3.0"
+ },
+ "ciencia-piedras-curva.jpg": {
+  "credito": "Foto: Lgcharlot (Laurence G. Charlot) · CC BY-SA 4.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_in_Death_Valley_National_Park.jpg",
+  "licencia": "CC BY-SA 4.0"
+ },
+ "ciencia-piedras-huella.jpg": {
+  "credito": "Foto: NPS · Dominio público · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:A_lone_rock_with_its_trail_on_the_Racetrack_playa._(bafbecc6-178c-43d7-aa49-d4501fa5ca8a).jpg",
+  "licencia": "Dominio público"
+ },
+ "ciencia-piedras-valle.jpg": {
+  "credito": "Foto: John Fowler · CC BY 2.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sliding_rocks_by_John_Fowler.jpg",
+  "licencia": "CC BY 2.0"
+ },
+ "ciencia-piedras-sendero.jpg": {
+  "credito": "Foto: Jason Hickey · CC BY 3.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Racing_rock_at_Racetrack_Playa,_2011.jpg",
+  "licencia": "CC BY 3.0"
+ },
+ "ciencia-piedras-carrera.jpg": {
+  "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Death_Valley_NP_-_Racetrack_Playa_-_sailing_stone_race.JPG",
+  "licencia": "CC BY-SA 3.0"
+ },
+ "ciencia-piedras-cerca.jpg": {
+  "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Death_Valley_NP_-_Racetrack_Playa_-_sailing_stone_-_closeup.JPG",
+  "licencia": "CC BY-SA 3.0"
+ },
+ "ciencia-piedras-gps.jpg": {
+  "credito": "Foto: M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sliding-Rocks-on-Racetrack-Playa-Death-Valley-National-Park-First-Observation-of-Rocks-in-Motion-pone.0105948.g004.jpg",
+  "licencia": "CC BY 4.0"
+ },
+ "ciencia-piedras-piedra.jpg": {
+  "credito": "Foto: Pirate Scott · CC BY 2.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_Playa_(Pirate_Scott).jpg",
+  "licencia": "CC BY 2.0"
+ },
+ "ciencia-piedras-aerea.jpg": {
+  "credito": "Foto: Norris et al., PLOS ONE · CC BY · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Racetrack_playa_2013-12-20.jpg",
+  "licencia": "CC BY"
+ },
+ "ciencia-piedras-laguna.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "propia"
+ },
+ "ciencia-sangre-frente.jpg": {
+  "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+  "fuente": "https://www.flickr.com/photos/dlr_de/16293969810/",
+  "licencia": "CC BY 2.0"
+ },
+ "ciencia-sangre-campamento.jpg": {
+  "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+  "fuente": "https://www.flickr.com/photos/dlr_de/15861285673/",
+  "licencia": "CC BY 2.0"
+ },
+ "ciencia-sangre-aerea.jpg": {
+  "credito": "Foto: U.S. Department of State · Dominio público · Flickr",
+  "fuente": "https://www.flickr.com/photos/statephotos/30877662646/",
+  "licencia": "Dominio público (obra del gobierno de EE. UU.)"
+ },
+ "ciencia-sangre-glaciar.jpg": {
+  "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+  "fuente": "https://www.flickr.com/photos/elisfanclub/4543052116/",
+  "licencia": "CC BY-SA 2.0"
+ },
+ "ciencia-sangre-vertical.jpg": {
+  "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+  "fuente": "https://www.flickr.com/photos/elisfanclub/4543053938/",
+  "licencia": "CC BY-SA 2.0"
+ },
+ "ciencia-sangre-pared.jpg": {
+  "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
+  "fuente": "https://www.flickr.com/photos/owamux/53830829413/",
+  "licencia": "CC BY 2.0"
+ },
+ "ciencia-sangre-valle.jpg": {
+  "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
+  "fuente": "https://www.flickr.com/photos/owamux/53831031490/",
+  "licencia": "CC BY 2.0"
+ },
+ "ciencia-sangre-clavo.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "propia"
+ },
+ "ciencia-sangre-subhielo.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "propia"
+ },
+ "ciencia-sangre-esferas.jpg": {
+  "credito": "Ilustración propia",
+  "fuente": "dibujo propio",
+  "licencia": "propia"
+ },
+ "ciencia-sangre-microbios.jpg": {
+  "credito": "Ilustración propia",
+  "fuente": "dibujo propio",
+  "licencia": "propia"
+ },
+ "naica-cueva.jpg": {
+  "credito": "Foto: Alexander Van Driessche · CC BY 3.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG",
+  "licencia": "cc-by-3.0"
+ },
+ "naica-pieza.jpg": {
+  "credito": "Foto: Didier Descouens · CC BY-SA 4.0 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Gypse_Naica.jpg",
+  "licencia": "cc-by-sa-4.0"
+ },
+ "naica-museo.jpg": {
+  "credito": "Foto: mockbird · CC BY-SA 2.5 · Wikimedia",
+  "fuente": "https://commons.wikimedia.org/wiki/File:WLA_hmns_selenite.jpg",
+  "licencia": "cc-by-sa-2.5"
+ },
+ "naica-tunel.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "naica-agua.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "naica-magma.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "naica-cristalitos.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "naica-bombas.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "naica-desierto.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "ciencia-tunguska-caidos.jpg": {
+  "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
+  "fuente": "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/",
+  "licencia": "dominio público"
+ },
+ "ciencia-tunguska-ladera.jpg": {
+  "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
+  "fuente": "https://www.nasa.gov/johnson/115-years-ago-the-tunguska-asteroid-impact-event",
+  "licencia": "dominio público"
+ },
+ "ciencia-tunguska-troncos.jpg": {
+  "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
+  "fuente": "https://www.nasa.gov/johnson/115-years-ago-the-tunguska-asteroid-impact-event",
+  "licencia": "dominio público"
+ },
+ "ciencia-tunguska-satelite.jpg": {
+  "credito": "Foto: NASA/USGS Landsat · Dominio público",
+  "fuente": "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/",
+  "licencia": "dominio público"
+ },
+ "ciencia-tunguska-renos.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "ciencia-tunguska-destello.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "ciencia-tunguska-explota.jpg": {
+  "credito": "Imagen ilustrativa creada con IA",
+  "fuente": "generador local",
+  "licencia": "IA"
+ },
+ "ciencia-tunguska-asteroide.jpg": {
+  "credito": "Foto ilustrativa: asteroide Ida · NASA/JPL",
+  "fuente": "https://images.nasa.gov/details/PIA00136",
+  "licencia": "dominio público"
+ },
+ "ciencia-tunguska-telescopio.jpg": {
+  "credito": "Foto ilustrativa: NASA/JPL-Caltech",
+  "fuente": "https://images.nasa.gov/details/PIA26662",
+  "licencia": "uso libre con crédito (NASA/JPL)"
+ }
 }
