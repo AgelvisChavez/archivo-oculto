@@ -184,6 +184,68 @@
       "publicado": "2026-12-16T07:10:50.666085-06:00",
       "fb_id": "2716843018735011",
       "fb_link": "https://www.facebook.com/reel/2716843018735011"
+    },
+    "2026-12-22-corazon-ballena-azul": {
+      "estado": "publicado",
+      "enviado": "2026-12-22T03:52:27.659595-06:00",
+      "media_id": "18124325140786607",
+      "link": "https://www.instagram.com/reel/DhQIM9dubM_/",
+      "publicado": "2026-12-22T07:11:10.925318-06:00",
+      "fb_id": "1137072902484848",
+      "fb_link": "https://www.facebook.com/reel/1137072902484848"
+    },
+    "2026-12-23-dientes-lapa": {
+      "estado": "publicado",
+      "enviado": "2026-12-22T03:52:30.653820-06:00",
+      "media_id": "18121736897019666",
+      "link": "https://www.instagram.com/reel/DhSs_bbJd7f/",
+      "publicado": "2026-12-23T07:11:07.511963-06:00",
+      "fb_id": "1534577555398417",
+      "fb_link": "https://www.facebook.com/reel/1534577555398417"
+    },
+    "2026-12-24-rana-congelada": {
+      "estado": "publicado",
+      "enviado": "2026-12-22T06:10:38.834288-06:00",
+      "media_id": "18175985923465205",
+      "link": "https://www.instagram.com/reel/DhVRyn0JNKy/",
+      "publicado": "2026-12-24T07:10:52.824542-06:00",
+      "fb_id": "1175702744853447",
+      "fb_link": "https://www.facebook.com/reel/1175702744853447"
+    },
+    "2026-12-25-lago-nyos": {
+      "estado": "publicado",
+      "enviado": "2026-12-23T06:10:25.199269-06:00",
+      "media_id": "18118420595615560",
+      "link": "https://www.instagram.com/reel/DhX2lkOBrMx/",
+      "publicado": "2026-12-25T07:11:09.935870-06:00",
+      "fb_id": "2043586409671469",
+      "fb_link": "https://www.facebook.com/reel/2043586409671469"
+    },
+    "2026-12-26-piedras-caminantes": {
+      "estado": "publicado",
+      "enviado": "2026-12-24T06:10:22.371633-06:00",
+      "media_id": "18204776743382305",
+      "link": "https://www.instagram.com/reel/DhabY30z5fw/",
+      "publicado": "2026-12-26T07:11:15.015278-06:00",
+      "fb_id": "4174433642855976",
+      "fb_link": "https://www.facebook.com/reel/4174433642855976"
+    },
+    "2026-12-27-cascada-de-sangre": {
+      "estado": "publicado",
+      "enviado": "2026-12-25T06:11:22.868446-06:00",
+      "media_id": "18490024420115270",
+      "link": "https://www.instagram.com/reel/DhdAPvYBL7o/",
+      "publicado": "2026-12-27T07:11:41.903319-06:00",
+      "fb_id": "3322376721289242",
+      "fb_link": "https://www.facebook.com/reel/3322376721289242"
+    },
+    "2026-12-28-cueva-de-los-cristales": {
+      "estado": "aprobado",
+      "enviado": "2026-12-26T06:10:24.163791-06:00"
+    },
+    "2026-12-29-bosque-de-tunguska": {
+      "estado": "aprobado",
+      "enviado": "2026-12-27T06:11:07.339677-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -329,11 +391,59 @@
       "hora": "2026-12-16T07:10:50-06:00",
       "media_id": "17919515322591053",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-22",
+      "turno": "07:00",
+      "video": "2026-12-22-corazon-ballena-azul",
+      "hora": "2026-12-22T07:11:10-06:00",
+      "media_id": "18124325140786607",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-23",
+      "turno": "07:00",
+      "video": "2026-12-23-dientes-lapa",
+      "hora": "2026-12-23T07:11:07-06:00",
+      "media_id": "18121736897019666",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-24",
+      "turno": "07:00",
+      "video": "2026-12-24-rana-congelada",
+      "hora": "2026-12-24T07:10:52-06:00",
+      "media_id": "18175985923465205",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-25",
+      "turno": "07:00",
+      "video": "2026-12-25-lago-nyos",
+      "hora": "2026-12-25T07:11:09-06:00",
+      "media_id": "18118420595615560",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-26",
+      "turno": "07:00",
+      "video": "2026-12-26-piedras-caminantes",
+      "hora": "2026-12-26T07:11:15-06:00",
+      "media_id": "18204776743382305",
+      "programado": true
+    },
+    {
+      "fecha": "2026-12-27",
+      "turno": "07:00",
+      "video": "2026-12-27-cascada-de-sangre",
+      "hora": "2026-12-27T07:11:41-06:00",
+      "media_id": "18490024420115270",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-21T20:34:08-06:00",
+    "hora": "2026-12-27T18:10:13-06:00",
     "actualizaciones": 0,
     "botones": []
   }

@@ -1,0 +1,276 @@
+{
+  "id": "2026-12-26-piedras-caminantes",
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "HISTORIA REAL · DATO VERIFICADO",
+  "categoria": "ciencia y datos curiosos",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "solo_voz": true,
+  "tempo": 1.1,
+  "titulo": "Las piedras que caminan solas en el desierto 🪨❄️",
+  "gancho_pantalla": "",
+  "publicar_desde": "2026-12-26",
+  "fuentes": [
+    {
+      "nombre": "PLOS ONE (2014)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553"
+    },
+    {
+      "nombre": "Scripps Institution of Oceanography",
+      "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time"
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-curva.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.08,
+      "encuadre": "center",
+      "titulo": "Piedras que *caminan* solas",
+      "credito": "Foto: Lgcharlot (Laurence G. Charlot) · CC BY-SA 4.0 · Wikimedia",
+      "texto": "En este desierto, las piedras caminan solas.",
+      "resaltar": [
+        "piedras",
+        "solas"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-huella.jpg",
+      "zoomDesde": 1.2,
+      "zoomHasta": 1.0,
+      "encuadre": "75% 60%",
+      "titulo": "",
+      "credito": "Foto: NPS · Dominio público · Wikimedia",
+      "texto": "Y dejan huellas larguísimas detrás de ellas, como si alguien las arrastrara.",
+      "resaltar": [
+        "huellas"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-valle.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "encuadre": "center",
+      "titulo": "Valle de la *Muerte*",
+      "credito": "Foto: John Fowler · CC BY 2.0 · Wikimedia",
+      "texto": "Pasa en el Valle de la Muerte, en Estados Unidos,",
+      "resaltar": [
+        "Valle",
+        "Muerte"
+      ],
+      "contener": true,
+      "altoFoto": 1150
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-sendero.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.18,
+      "encuadre": "30% 60%",
+      "titulo": "",
+      "credito": "Foto: Jason Hickey · CC BY 3.0 · Wikimedia",
+      "texto": "en el fondo de un lago seco y muy plano.",
+      "resaltar": [
+        "lago",
+        "seco"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-carrera.jpg",
+      "zoomDesde": 1.15,
+      "zoomHasta": 1.0,
+      "encuadre": "40% 60%",
+      "titulo": "",
+      "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
+      "texto": "Durante décadas, nadie había visto cómo se movían.",
+      "resaltar": [
+        "nadie"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-piedra.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "encuadre": "35% 60%",
+      "titulo": "",
+      "credito": "Foto: Pirate Scott · CC BY 2.0 · Wikimedia",
+      "texto": "Algunos pensaban en vientos de huracán.",
+      "resaltar": [
+        "huracán"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-cerca.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.25,
+      "encuadre": "35% 50%",
+      "titulo": "¿Quién las *empuja*?",
+      "credito": "Foto: Daniel Mayer · CC BY-SA 3.0 · Wikimedia",
+      "texto": "Entonces… si nadie las tocaba… ¿qué las empujaba?",
+      "resaltar": [
+        "empujaba"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-gps.jpg",
+      "zoomDesde": 1.45,
+      "zoomHasta": 1.2,
+      "encuadre": "50% 75%",
+      "titulo": "",
+      "credito": "Foto: M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia",
+      "texto": "Unos científicos pusieron piedras con GPS adentro.",
+      "resaltar": [
+        "GPS"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-huella.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.2,
+      "encuadre": "25% 50%",
+      "titulo": "",
+      "credito": "Foto: NPS · Dominio público · Wikimedia",
+      "texto": "Creían que tendrían que esperar de cinco a diez años.",
+      "resaltar": [
+        "años"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-aerea.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.2,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Foto: Norris et al., PLOS ONE · CC BY · Wikimedia",
+      "texto": "Pero a los dos años, ¡las vieron avanzar!",
+      "resaltar": [
+        "avanzar"
+      ],
+      "contener": true,
+      "altoFoto": 1150,
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-laguna.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "En invierno, la lluvia y la nieve forman una laguna poco profunda.",
+      "resaltar": [
+        "lluvia",
+        "laguna"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-gps.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.2,
+      "encuadre": "50% 45%",
+      "titulo": "",
+      "credito": "Foto: M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia",
+      "texto": "De noche, se congela en una capa finita, como un vidrio.",
+      "resaltar": [
+        "congela",
+        "vidrio"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-gps.jpg",
+      "zoomDesde": 1.3,
+      "zoomHasta": 1.1,
+      "encuadre": "30% 60%",
+      "titulo": "",
+      "credito": "Foto: M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia",
+      "texto": "Con el sol, ese hielo se rompe en placas enormes.",
+      "resaltar": [
+        "hielo",
+        "placas"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-aerea.jpg",
+      "zoomDesde": 1.3,
+      "zoomHasta": 1.55,
+      "encuadre": "30% 40%",
+      "titulo": "Era el *hielo*",
+      "credito": "Foto: Norris et al., PLOS ONE · CC BY · Wikimedia",
+      "texto": "Y un viento suave las empuja contra las piedras.",
+      "resaltar": [
+        "viento",
+        "suave"
+      ],
+      "contener": true,
+      "altoFoto": 1150,
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-sendero.jpg",
+      "zoomDesde": 1.3,
+      "zoomHasta": 1.1,
+      "encuadre": "70% 30%",
+      "titulo": "",
+      "credito": "Foto: Jason Hickey · CC BY 3.0 · Wikimedia",
+      "texto": "Avanzan apenas unos metros por minuto. De lejos, casi no se nota.",
+      "resaltar": [
+        "metros",
+        "minuto"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-valle.jpg",
+      "zoomDesde": 1.2,
+      "zoomHasta": 1.4,
+      "encuadre": "80% 80%",
+      "titulo": "",
+      "credito": "Foto: John Fowler · CC BY 2.0 · Wikimedia",
+      "texto": "El misterio se resolvió en dos mil catorce.",
+      "resaltar": [
+        "misterio"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-piedras-curva.jpg",
+      "zoomDesde": 1.08,
+      "zoomHasta": 1.0,
+      "encuadre": "center",
+      "titulo": "¿Lo habrías *adivinado*?",
+      "credito": "Foto: Lgcharlot (Laurence G. Charlot) · CC BY-SA 4.0 · Wikimedia",
+      "texto": "¿Tú habrías adivinado que era el hielo?",
+      "resaltar": [
+        "hielo"
+      ]
+    }
+  ],
+  "descripcion": "En el Valle de la Muerte hay piedras que dejan huellas como si caminaran solas. En 2014 unos científicos mostraron quién las empuja. ¿Lo habrías adivinado? Fuentes: PLOS ONE y Scripps Institution of Oceanography. 🤖 Animación y voz creadas con IA. 📷 Fotos: Lgcharlot (Laurence G. Charlot) · CC BY-SA 4.0 · Wikimedia; NPS · Dominio público · Wikimedia; John Fowler · CC BY 2.0 · Wikimedia; Jason Hickey · CC BY 3.0 · Wikimedia; Daniel Mayer · CC BY-SA 3.0 · Wikimedia; Pirate Scott · CC BY 2.0 · Wikimedia; M. Hartmann / Norris et al. · CC BY 4.0 · Wikimedia; Norris et al., PLOS ONE · CC BY · Wikimedia (Wikimedia; recortadas o ajustadas).",
+  "hashtags": [
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#historiasreales",
+    "#naturaleza"
+  ],
+  "estilo": "historia",
+  "musica": "suspenso",
+  "vol_musica": 0.12
+}

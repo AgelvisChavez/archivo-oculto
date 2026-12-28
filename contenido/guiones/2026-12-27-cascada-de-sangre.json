@@ -1,0 +1,272 @@
+{
+  "id": "2026-12-27-cascada-de-sangre",
+  "formato": "reel",
+  "paleta": "ambar",
+  "etiqueta": "HISTORIA REAL · DATO VERIFICADO",
+  "categoria": "ciencia y datos curiosos",
+  "motor_voz": "kokoro",
+  "voz": "em_santa",
+  "solo_voz": true,
+  "tempo": 1.02,
+  "titulo": "El glaciar que parece sangrar 🩸🧊",
+  "gancho_pantalla": "",
+  "publicar_desde": "2026-12-27",
+  "fuentes": [
+    {
+      "nombre": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/blood-falls-antarctica-explained"
+    },
+    {
+      "nombre": "National Geographic (microbios y sal)",
+      "url": "https://www.nationalgeographic.com/science/article/blood-falls-bacteria-thrive-for-millions-of-years-beneath-a-rusty-antarctic-glacier"
+    },
+    {
+      "nombre": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2009/04/microbes-thrive-under-antarctic-glacier/"
+    },
+    {
+      "nombre": "Johns Hopkins University",
+      "url": "https://engineering.jhu.edu/MCP/2023/09/12/blood-falls-solved/"
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-frente.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "Un glaciar que *sangra*",
+      "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+      "texto": "En la Antártida hay un glaciar que parece sangrar.",
+      "resaltar": [
+        "glaciar",
+        "sangrar"
+      ],
+      "contener": true,
+      "altoFoto": 1150,
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-aerea.jpg",
+      "zoomDesde": 1.25,
+      "zoomHasta": 1.05,
+      "encuadre": "55% 70%",
+      "titulo": "",
+      "credito": "Foto: U.S. Department of State · Dominio público · Flickr",
+      "texto": "Del hielo blanco sale una mancha roja, como una herida.",
+      "resaltar": [
+        "mancha",
+        "roja"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-vertical.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "Antártida",
+      "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+      "texto": "Es el glaciar Taylor, en uno de los lugares más secos y fríos del planeta.",
+      "resaltar": [
+        "Taylor",
+        "fríos"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-campamento.jpg",
+      "zoomDesde": 1.2,
+      "zoomHasta": 1.4,
+      "encuadre": "55% 55%",
+      "titulo": "Año *1911*",
+      "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+      "texto": "La encontraron en mil novecientos once.",
+      "resaltar": [
+        "once"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-frente.jpg",
+      "zoomDesde": 1.6,
+      "zoomHasta": 1.8,
+      "encuadre": "45% 65%",
+      "titulo": "",
+      "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+      "texto": "Al principio culparon a unas algas rojas.",
+      "resaltar": [
+        "algas"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-pared.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.15,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
+      "texto": "Pero no eran algas.",
+      "resaltar": [
+        "algas"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-glaciar.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "¿De *dónde* sale?",
+      "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+      "texto": "Entonces… ¿de dónde sale ese rojo?",
+      "resaltar": [
+        "rojo"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-subhielo.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Debajo del hielo hay agua atrapada, muchísimo más salada que el mar.",
+      "resaltar": [
+        "atrapada",
+        "salada"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-glaciar.jpg",
+      "zoomDesde": 1.35,
+      "zoomHasta": 1.15,
+      "encuadre": "40% 60%",
+      "titulo": "",
+      "credito": "Foto: Eli Duke · CC BY-SA 2.0 · Flickr",
+      "texto": "Tan salada, que sigue líquida aunque esté bajo cero.",
+      "resaltar": [
+        "líquida"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-clavo.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Imagen ilustrativa creada con IA",
+      "texto": "Esa agua está llena de hierro. Y al salir y tocar el aire, se oxida, como un fierro viejo.",
+      "resaltar": [
+        "hierro",
+        "oxida"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-esferas.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "El *secreto*",
+      "credito": "Ilustración propia",
+      "texto": "Con microscopios muy potentes vieron el secreto: bolitas de hierro, cien veces más pequeñas que un glóbulo rojo.",
+      "resaltar": [
+        "bolitas",
+        "hierro"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-aerea.jpg",
+      "zoomDesde": 1.4,
+      "zoomHasta": 1.65,
+      "encuadre": "40% 75%",
+      "titulo": "",
+      "credito": "Foto: U.S. Department of State · Dominio público · Flickr",
+      "texto": "Pero lo más increíble no es el color.",
+      "resaltar": [
+        "increíble"
+      ],
+      "golpe": true
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-microbios.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "¡Hay *vida*!",
+      "credito": "Ilustración propia",
+      "texto": "En esa agua, sin luz y sin oxígeno, viven microbios.",
+      "resaltar": [
+        "microbios"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-valle.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "",
+      "credito": "Foto: Kyle Sullivan · CC BY 2.0 · Flickr",
+      "texto": "Llevan aislados más de un millón de años.",
+      "resaltar": [
+        "millón"
+      ],
+      "contener": true,
+      "altoFoto": 1150
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-campamento.jpg",
+      "zoomDesde": 1.4,
+      "zoomHasta": 1.2,
+      "encuadre": "30% 60%",
+      "titulo": "",
+      "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+      "texto": "Si la vida aguanta ahí,",
+      "resaltar": [
+        "vida",
+        "aguanta"
+      ]
+    },
+    {
+      "tipo": "cine",
+      "foto": "fotos/ciencia-sangre-frente.jpg",
+      "zoomDesde": 1.0,
+      "zoomHasta": 1.12,
+      "encuadre": "center",
+      "titulo": "¿Vida en *otro planeta*?",
+      "credito": "Foto: DLR · CC BY 2.0 · Flickr",
+      "texto": "¿crees que podría existir en otro planeta?",
+      "resaltar": [
+        "otro",
+        "planeta"
+      ],
+      "contener": true,
+      "altoFoto": 1150
+    }
+  ],
+  "estilo": "historia",
+  "musica": "suspenso",
+  "vol_musica": 0.12,
+  "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+  "descripcion": "En la Antártida hay un glaciar que parece sangrar. El rojo es hierro que se oxida, y bajo el hielo viven microbios. ¿Crees que habrá vida así en otro planeta? Fuentes: National Geographic, Harvard y Johns Hopkins. 🤖 Animación y voz creadas con IA. 📷 DLR · CC BY 2.0 · Flickr; U.S. Department of State · Dominio público · Flickr; Eli Duke · CC BY-SA 2.0 · Flickr; Kyle Sullivan · CC BY 2.0 · Flickr. Imágenes ilustrativas: IA y dibujos propios.",
+  "hashtags": [
+    "#ciencia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#antartida",
+    "#naturaleza"
+  ]
+}
