@@ -1,9 +1,10 @@
-"""Módulo 6 – Analista semanal.
+"""Módulo 6 – Analista (métricas cada día, resumen por Telegram los domingos).
 
 Descarga las métricas de cada Reel publicado, las guarda en datos/metricas.json
 (el 'cerebro' diario las lee para decidir los próximos temas) y te manda un resumen por Telegram.
 """
 import json, os
+from datetime import datetime
 from pathlib import Path
 
 import requests
@@ -43,8 +44,14 @@ def main():
             m["retencion_seg"] = round(m["ig_reels_avg_watch_time"] / 1000, 1)
         filas.append({"video": vid, "categoria": cat, "publicado": v["publicado"], **m})
     historial = json.loads(METRICAS.read_text()) if METRICAS.exists() else []
+    # se guarda una foto por semana (la del domingo) más la última: la de un día normal se reemplaza al día siguiente
+    if historial and datetime.fromisoformat(historial[-1]["fecha"]).weekday() != 6:
+        historial.pop()
     historial.append({"fecha": ahora().isoformat(), "seguidores": cuenta.get("followers_count"), "reels": filas})
     METRICAS.write_text(json.dumps(historial, ensure_ascii=False, indent=2))
+
+    if ahora().weekday() != 6:
+        return  # el resumen por Telegram solo sale los domingos
 
     buenos = sorted([f for f in filas if "views" in f], key=lambda f: f["views"], reverse=True)
     lineas = [f"📊 RESUMEN SEMANAL – {CONFIG['nombre_cuenta']}",

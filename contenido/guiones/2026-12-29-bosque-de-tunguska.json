@@ -1,24 +1,38 @@
 {
  "id": "2026-12-29-bosque-de-tunguska",
- "formato": "reel",
- "paleta": "ambar",
- "etiqueta": "HISTORIA REAL · DATO VERIFICADO",
- "categoria": "ciencia y datos curiosos",
- "motor_voz": "kokoro",
- "voz": "em_santa",
- "solo_voz": true,
- "tempo": 1.02,
- "titulo": "Algo tumbó millones de árboles y no dejó cráter ☄️🌲",
- "gancho_pantalla": "",
+ "historia": "tunguska",
  "publicar_desde": "2026-12-29",
+ "formato": "reel",
+ "composicion": "Historia",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+ "tempo": 1.12,
+ "solo_voz": true,
+ "musica": "calma",
+ "categoria": "ciencia y datos curiosos",
+ "titulo": "Algo tumbó millones de árboles y no dejó cráter ☄️🌲",
+ "descripcion": "En 1908 algo explotó sobre Siberia y arrasó más de 2.000 km² de bosque sin dejar cráter. La explicación más aceptada es un asteroide que estalló en el aire. ¿Te esconderías o te quedarías mirando? Fuentes: NASA y American Physical Society. Animación ilustrativa hecha con código. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#ciencia",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#espacio",
+  "#historiasreales"
+ ],
  "fuentes": [
   {
    "nombre": "NASA: The Tunguska Asteroid Impact Event",
-   "url": "https://www.nasa.gov/johnson/115-years-ago-the-tunguska-asteroid-impact-event"
+   "url": "https://www.nasa.gov/history/115-years-ago-the-tunguska-asteroid-impact-event/"
   },
   {
    "nombre": "NASA Earth Observatory",
    "url": "https://science.nasa.gov/earth/earth-observatory/a-cosmic-explosion-over-siberia-154488/"
+  },
+  {
+   "nombre": "American Physical Society",
+   "url": "https://aps.org/apsnews/2018/06/tunguska-event"
   },
   {
    "nombre": "Wikipedia: Tunguska event",
@@ -27,256 +41,73 @@
  ],
  "escenas": [
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-ladera.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "center",
-   "titulo": "Millones de árboles y *ningún cráter*",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "En Siberia, algo tumbó millones de árboles… y no dejó cráter.",
+   "toma": "gancho",
+   "texto": "Imagínate que algo tumba millones de árboles de un solo golpe… y no deja ningún cráter.",
    "resaltar": [
     "millones",
     "cráter"
-   ],
-   "golpe": true
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-satelite.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "center",
-   "titulo": "Siberia, *1908*",
-   "credito": "Foto: NASA/USGS Landsat · Dominio público",
-   "texto": "Treinta de junio de mil novecientos ocho.",
-   "resaltar": [
-    "junio"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-renos.jpg",
-   "zoomDesde": 1.15,
-   "zoomHasta": 1.0,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Imagen ilustrativa creada con IA",
-   "texto": "Unos pastores de renos ven una bola de fuego más brillante que el sol.",
+   "toma": "bola",
+   "texto": "Siberia, treinta de junio de mil novecientos ocho. Una bola de fuego cruza el cielo, y de pronto, un destello más brillante que el Sol.",
    "resaltar": [
+    "Siberia",
     "fuego",
-    "sol"
+    "Sol"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-destello.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Imagen ilustrativa creada con IA",
-   "texto": "Después, un estruendo como un trueno.",
+   "toma": "temblor",
+   "texto": "Después, un estruendo. Y a cientos de kilómetros, los aparatos registran el temblor.",
    "resaltar": [
-    "trueno"
-   ],
-   "golpe": true
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-explota.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Imagen ilustrativa creada con IA",
-   "texto": "A cientos de kilómetros, los aparatos registran temblores.",
-   "resaltar": [
-    "temblores"
+    "estruendo",
+    "temblor"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-satelite.jpg",
-   "zoomDesde": 1.5,
-   "zoomHasta": 1.2,
-   "encuadre": "30% 30%",
-   "titulo": "",
-   "credito": "Foto: NASA/USGS Landsat · Dominio público",
-   "texto": "Era tan remoto, que una expedición tardó diecinueve años en llegar.",
+   "toma": "expedicion",
+   "texto": "El lugar era tan remoto, que la primera expedición científica tardó diecinueve años en llegar.",
    "resaltar": [
     "remoto",
     "diecinueve"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-caidos.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "Y encontró árboles tirados como palillos.",
+   "toma": "bosque",
+   "texto": "Y encontró un bosque entero acostado: más de dos mil kilómetros cuadrados, con los troncos apuntando hacia afuera, como los rayos de una rueda.",
    "resaltar": [
-    "palillos"
-   ],
-   "golpe": true
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-ladera.jpg",
-   "zoomDesde": 1.45,
-   "zoomHasta": 1.2,
-   "encuadre": "25% 70%",
-   "titulo": "",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "Más de dos mil kilómetros cuadrados de bosque dañado.",
-   "resaltar": [
-    "dos",
-    "kilómetros"
+    "acostado",
+    "kilómetros",
+    "rueda"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-troncos.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.12,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "Y en el centro, algo rarísimo: troncos todavía de pie, pero sin ramas.",
+   "toma": "centro",
+   "texto": "Pero en el centro había algo rarísimo: árboles todavía de pie, sin ramas. Y ningún cráter.",
    "resaltar": [
     "pie",
-    "ramas"
-   ],
-   "contener": true,
-   "altoFoto": 1150
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-caidos.jpg",
-   "zoomDesde": 1.45,
-   "zoomHasta": 1.2,
-   "encuadre": "70% 60%",
-   "titulo": "¿Y el *cráter*?",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "Entonces… ¿dónde estaba el cráter?",
-   "resaltar": [
+    "ramas",
     "cráter"
-   ],
-   "golpe": true
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-troncos.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.12,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "No había.",
-   "resaltar": [
-    "No"
-   ],
-   "contener": true,
-   "altoFoto": 1150
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-asteroide.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Foto ilustrativa: asteroide Ida · NASA/JPL",
-   "texto": "La explicación: lo que llegó del espacio nunca tocó el suelo.",
-   "resaltar": [
-    "espacio",
-    "suelo"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-explota.jpg",
-   "zoomDesde": 1.45,
-   "zoomHasta": 1.2,
-   "encuadre": "center",
-   "titulo": "",
-   "credito": "Imagen ilustrativa creada con IA",
-   "texto": "La mayoría de científicos cree que un asteroide explotó en el aire,",
+   "toma": "explosion",
+   "texto": "Lo más probable es que un asteroide explotara en el aire, a varios kilómetros de altura. Nunca llegó entero al suelo. Lo que tumbó el bosque fue el golpe de aire.",
    "resaltar": [
     "asteroide",
-    "aire"
-   ],
-   "golpe": true
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-destello.jpg",
-   "zoomDesde": 1.4,
-   "zoomHasta": 1.15,
-   "encuadre": "50% 30%",
-   "titulo": "",
-   "credito": "Imagen ilustrativa creada con IA",
-   "texto": "a varios kilómetros de altura.",
-   "resaltar": [
-    "altura"
+    "aire",
+    "golpe"
    ]
   },
   {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-caidos.jpg",
-   "zoomDesde": 1.2,
-   "zoomHasta": 1.0,
-   "encuadre": "30% 50%",
-   "titulo": "",
-   "credito": "Foto: expedición a Tunguska (1927-1929) · Dominio público · NASA",
-   "texto": "Fue como un soplido gigante sobre una mesa de palillos.",
-   "resaltar": [
-    "soplido",
-    "palillos"
-   ]
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-telescopio.jpg",
-   "zoomDesde": 1.0,
-   "zoomHasta": 1.18,
-   "encuadre": "80% 70%",
-   "titulo": "",
-   "credito": "Foto ilustrativa: NASA/JPL-Caltech",
-   "texto": "Hoy, la NASA vigila los asteroides que se acercan a la Tierra.",
+   "toma": "final",
+   "texto": "Hoy la NASA vigila los asteroides que pasan cerca de la Tierra. Si vieras esa bola de fuego desde tu casa, ¿te esconderías o te quedarías mirando?",
    "resaltar": [
     "NASA",
-    "Tierra"
-   ]
-  },
-  {
-   "tipo": "cine",
-   "foto": "fotos/ciencia-tunguska-destello.jpg",
-   "zoomDesde": 1.2,
-   "zoomHasta": 1.0,
-   "encuadre": "center",
-   "titulo": "¿Te lo *imaginas*?",
-   "credito": "Imagen ilustrativa creada con IA",
-   "texto": "¿Te imaginas ver esa bola de fuego desde tu casa?",
-   "resaltar": [
-    "bola",
-    "fuego"
+    "Tierra",
+    "mirando"
    ]
   }
- ],
- "estilo": "historia",
- "musica": "suspenso",
- "vol_musica": 0.12,
- "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
- "descripcion": "En 1908, algo explotó sobre Siberia y arrasó un bosque enorme sin dejar cráter. ¿Te imaginas verlo desde tu casa? Fuentes: NASA y NASA Earth Observatory. 🤖 Animación y voz creadas con IA. 📷 Fotos de la expedición (1927-1929) y satélite Landsat: dominio público, vía NASA. Asteroide Ida y observatorio: NASA/JPL-Caltech. Otras imágenes: ilustraciones creadas con IA.",
- "hashtags": [
-  "#ciencia",
-  "#datoscuriosos",
-  "#sabiasque",
-  "#espacio",
-  "#historiasreales"
  ]
 }

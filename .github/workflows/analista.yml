@@ -1,7 +1,7 @@
-name: Analista semanal
+name: Analista (métricas diarias, resumen los domingos)
 on:
   schedule:
-    - cron: "17 14 * * 0"   # domingos ~9 am hora de Texas
+    - cron: "7 9 * * *"     # cada día ~3 am hora de Texas, antes de la tarea que crea el video
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,4 +21,4 @@ jobs:
       - run: |
           git config user.name "archivo-oculto-bot"; git config user.email "bot@users.noreply.github.com"
           git add datos/metricas.json
-          git diff --cached --quiet || (git commit -m "Métricas semanales" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "Métricas" && git pull --rebase && git push)

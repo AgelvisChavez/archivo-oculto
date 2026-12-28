@@ -1,6 +1,7 @@
 # Estilo de guion y voz (vigente desde diciembre 2026)
 
-> Desde el 22 dic. 2026 manda `PROCESO.md`: historias de 45-60 s con la voz Gemini `Aoede`.
+> Desde el 22 dic. 2026 manda `PROCESO.md`: historias en 3D de 45-60 s con la voz Gemini `Aoede`.
+> Lo que dice abajo sobre Kokoro `em_santa` como voz por defecto ya no aplica.
 
 Referencia: los reels de narración continua tipo "te lo cuento como a un amigo" (ej. @proyecto_atom).
 Estas reglas mandan sobre cualquier otra guía más vieja del repo.

@@ -26,6 +26,8 @@ export const Historia: React.FC<ReelProps> = ({ audio, escenas, historia }) => {
         <Escena toma={toma} k={k} t={t} />
       </ThreeCanvas>
       <AbsoluteFill style={{ background: "#ffb547", opacity: destello, mixBlendMode: "screen" }} />
+      {/* sombra detrás del contador y de los subtítulos, para que se lean también sobre escenas claras */}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, #00000080 0%, #00000070 22%, #0000 36%, #0000 60%, #00000088 74%, #00000088 100%)" }} />
       <Contador toma={toma} k={k} t={t} />
       <Subtitulos palabras={e.palabras as Pal[]} t={t} />
       <div style={{ position: "absolute", bottom: 330, width: "100%", textAlign: "center", color: "#ffffff77", fontSize: 26 }}>
