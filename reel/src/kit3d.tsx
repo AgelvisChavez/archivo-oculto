@@ -49,6 +49,12 @@ export const Camara: React.FC<{ pos: [number, number, number]; mira?: [number, n
   return null;
 };
 
+// Material propio creado una sola vez. Con <shaderMaterial uniforms={...}> los cambios de valor después del
+// primer fotograma no llegan al material; así sí. Se usa con <primitive object={mat} attach="material" />.
+export const useMaterial = (crear: () => THREE.ShaderMaterialParameters) =>
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useMemo(() => new THREE.ShaderMaterial(crear()), []);
+
 // Material de facetas con luz direccional + linterna (foco) + niebla. Sirve para rocas, cristales, árboles…
 // Se ve mejor que los colores planos y funciona con mallas normales e instanciadas.
 const FACETA_V = `varying vec3 vW; varying vec3 vL; void main(){ vec4 p = vec4(position,1.0); vL = position;
@@ -82,26 +88,29 @@ export const Faceta: React.FC<PropsFaceta> = ({
   color, color2 = color, bandas = 0, luz = "#ffffff", dir = [0.5, 0.8, 0.6], ambiente = 0.25, foco = [0, 0, 0], fuerzaFoco = 0,
   borde = "#000000", niebla = "#03040a", cerca = 20, lejos = 60, vetas = 0, alfa = 1, dentro = false,
 }) => {
-  const u = useMemo(() => Object.fromEntries(["color", "color2", "bandas", "luz", "dir", "ambiente", "foco", "fuerzaFoco", "borde",
-    "niebla", "cerca", "lejos", "vetas", "alfa"].map((k) => [k, { value: null as unknown }])), []);
+  const mat = useMaterial(() => ({ vertexShader: FACETA_V, fragmentShader: FACETA_F, uniforms: Object.fromEntries(["color", "color2",
+    "bandas", "luz", "dir", "ambiente", "foco", "fuerzaFoco", "borde", "niebla", "cerca", "lejos", "vetas", "alfa"].map((k) => [k, { value: null as unknown }])) }));
+  const u = mat.uniforms;
   Object.assign(u.color, { value: crudo(color) }); Object.assign(u.color2, { value: crudo(color2) });
   Object.assign(u.luz, { value: crudo(luz) }); Object.assign(u.borde, { value: crudo(borde) }); Object.assign(u.niebla, { value: crudo(niebla) });
   Object.assign(u.dir, { value: new THREE.Vector3(...dir) }); Object.assign(u.foco, { value: new THREE.Vector3(...foco) });
   Object.entries({ bandas, ambiente, fuerzaFoco, cerca, lejos, vetas, alfa }).forEach(([k, v]) => { u[k].value = v; });
-  return <shaderMaterial vertexShader={FACETA_V} fragmentShader={FACETA_F} uniforms={u} transparent={alfa < 1} depthWrite={alfa >= 1}
-    side={dentro ? THREE.BackSide : THREE.FrontSide} />;
+  mat.transparent = alfa < 1; mat.depthWrite = alfa >= 1; mat.side = dentro ? THREE.BackSide : THREE.FrontSide;
+  return <primitive object={mat} attach="material" />;
 };
 
 // Fondo de cielo: degradado de arriba a abajo.
 export const Cielo: React.FC<{ arriba: string; abajo: string; r?: number }> = ({ arriba, abajo, r = 120 }) => {
-  const u = useMemo(() => ({ a: { value: new THREE.Color() }, b: { value: new THREE.Color() } }), []);
-  u.a.value = crudo(arriba); u.b.value = crudo(abajo);
+  const mat = useMaterial(() => ({
+    side: THREE.BackSide, depthWrite: false, uniforms: { a: { value: null }, b: { value: null } },
+    vertexShader: "varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
+    fragmentShader: "uniform vec3 a; uniform vec3 b; varying vec3 v; void main(){ gl_FragColor = vec4(mix(b,a,smoothstep(-.05,.55,v.y)),1.0); }",
+  }));
+  mat.uniforms.a.value = crudo(arriba); mat.uniforms.b.value = crudo(abajo);
   return (
     <mesh renderOrder={-5}>
       <sphereGeometry args={[r, 32, 32]} />
-      <shaderMaterial side={THREE.BackSide} depthWrite={false} uniforms={u}
-        vertexShader="varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }"
-        fragmentShader="uniform vec3 a; uniform vec3 b; varying vec3 v; void main(){ gl_FragColor = vec4(mix(b,a,smoothstep(-.05,.55,v.y)),1.0); }" />
+      <primitive object={mat} attach="material" />
     </mesh>
   );
 };

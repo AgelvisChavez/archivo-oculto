@@ -63,6 +63,8 @@ con formas sencillas (espacio, planetas, océano, rocas, partículas, el cuerpo 
   cristales, árboles y cielos con luz y niebla). Un protagonista 3D,
   cámara siempre en movimiento, contadores grandes, una `toma` distinta por escena. Son recreaciones
   ilustrativas: no inventes datos en pantalla.
+- Si escribes un material propio, créalo con `useMaterial` (kit3d) y no con `<shaderMaterial uniforms>`: si no, sus
+  colores y su animación se quedan congelados en el primer fotograma. Revisa siempre el video seguido, no solo fotos sueltas.
 - Antes de renderizar: `cd reel && npx tsc --noEmit -p .`
 
 ## Módulo 4 – Crear el video
