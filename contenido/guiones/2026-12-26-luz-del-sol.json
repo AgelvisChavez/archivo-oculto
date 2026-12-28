@@ -1,10 +1,12 @@
 {
  "id": "2026-12-26-luz-del-sol",
  "formato": "reel",
- "composicion": "Luz",
+ "composicion": "Historia",
+ "historia": "luzDelSol",
  "etiqueta": "CIENCIA · DATO VERIFICADO",
  "motor_voz": "qwen",
- "tempo": 1.22,
+ "tempo": 1.0,
+ "publicar_desde": "2026-12-26",
  "solo_voz": true,
  "musica": "calma",
  "categoria": "ciencia",
@@ -97,5 +99,5 @@
    ]
   }
  ],
- "estilo_voz": "Narrador de documental de ciencia, hombre adulto latinoamericano, voz cálida y natural, habla con calma y asombro, como contándole un secreto a un amigo, con pausas suaves. Voz limpia, sin susurrar."
+ "voz_referencia": "contenido/voz/narrador1.wav"
 }

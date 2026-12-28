@@ -14,4 +14,6 @@ ok .voz-env "import faster_whisper" || { uv venv -q -p 3.11 .voz-env; VIRTUAL_EN
 ok .kokoro-env "import kokoro" || { uv venv -q -p 3.11 .kokoro-env; VIRTUAL_ENV=.kokoro-env uv pip install -q $CPU kokoro soundfile; }
 ok .img-env "import diffusers, peft" || { uv venv -q -p 3.11 .img-env; VIRTUAL_ENV=.img-env uv pip install -q $CPU \
   torch diffusers transformers accelerate peft safetensors pillow; }
-echo "entornos listos: .voz-env .kokoro-env .img-env"
+# Voz principal: narrador 1 (Qwen3-TTS copiando contenido/voz/narrador1.wav). Necesita su propio entorno (transformers fijo).
+ok .qwen-env "import qwen_tts" || { uv venv -q -p 3.11 .qwen-env; VIRTUAL_ENV=.qwen-env uv pip install -q $CPU torch torchaudio qwen-tts soundfile; }
+echo "entornos listos: .voz-env .kokoro-env .img-env .qwen-env"

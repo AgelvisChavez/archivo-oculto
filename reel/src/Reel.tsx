@@ -6,6 +6,7 @@ import { C, MONO, SANS, usarPaleta } from "./tema";
 import { ESCENAS, ESCENAS_OSCURAS, Escena, Palabra } from "./escenas";
 
 export type ReelProps = {
+  historia?: string;
   id: string;
   etiqueta: string;
   paleta?: string;

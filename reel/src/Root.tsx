@@ -1,5 +1,5 @@
 import { Composition } from "remotion";
-import { Luz } from "./Luz";
+import { Historia } from "./Historia";
 import { Prueba3D } from "./Prueba3D";
 import { calcularMetadatos, FPS, Reel, ReelProps } from "./Reel";
 
@@ -45,8 +45,8 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={calcularMetadatos}
       />
       <Composition
-        id="Luz"
-        component={Luz}
+        id="Historia"
+        component={Historia}
         durationInFrames={180}
         fps={FPS}
         width={1080}

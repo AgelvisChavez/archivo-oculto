@@ -135,6 +135,8 @@ def narracion_continua(g, trabajo):
     texto = " ".join(e["texto"] for e in g["escenas"])
     conf = {"motor": motor, "texto": texto, "voz": g.get("voz"), "velocidad": g.get("velocidad"),
             "modelo": g.get("modelo_voz"), "estilo": g.get("estilo_voz")}
+    if g.get("voz_referencia"):
+        conf["referencia"] = g["voz_referencia"]
     ruta_conf, audio = trabajo / "toma.json", trabajo / ("toma.wav" if motor in ("gemini", "kokoro", "qwen") else "toma.mp3")
     ruta_pal = Path(str(audio) + ".json")
     nuevo = json.dumps(conf, ensure_ascii=False)
@@ -149,7 +151,9 @@ def narracion_continua(g, trabajo):
         elif motor == "qwen":
             (trabajo / "toma.txt").write_text(texto, encoding="utf-8")
             extra = []
-            if g.get("estilo_voz"):
+            if g.get("voz_referencia"):
+                extra = [str(RAIZ / g["voz_referencia"])]
+            elif g.get("estilo_voz"):
                 (trabajo / "estilo.txt").write_text(g["estilo_voz"], encoding="utf-8"); extra = [str(trabajo / "estilo.txt")]
             esperadas = len(texto.split())
             for intento in range(4):  # el modelo a veces se salta una frase: se comprueba con la transcripción
@@ -415,7 +419,8 @@ def crear(ruta_guion):
 
     props = {"id": vid, "etiqueta": g.get("etiqueta", "CIENCIA · DATO VERIFICADO"), "paleta": g.get("paleta", "cobalto"),
              "audio": f"{vid}/audio.wav", "total": total, "escenas": escenas,
-             "gancho_pantalla": g.get("gancho_pantalla", "")}
+             "gancho_pantalla": g.get("gancho_pantalla", ""),
+             "historia": g.get("historia", "")}
     ruta_props = trabajo / "props.json"
     ruta_props.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
 

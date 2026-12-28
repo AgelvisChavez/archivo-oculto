@@ -1,18 +1,9 @@
 import React, { useMemo } from "react";
-import { ThreeCanvas } from "@remotion/three";
-import { Audio } from "@remotion/media";
-import { useThree } from "@react-three/fiber";
-import { AbsoluteFill, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { interpolate, random, useCurrentFrame } from "remotion";
 import * as THREE from "three";
-import { SANS as fontFamily } from "./tema";
-import type { ReelProps } from "./Reel";
+import { Brillo, Camara, Cifra, Historia3D, lim, miles, ORO, PropsToma, Puntos, suave } from "../kit3d";
 
-// Formato "una sola historia en 3D hecho con código": cámara siempre en movimiento,
-// contadores grandes y subtítulos que se encienden palabra por palabra.
-const ORO = "#ffd54a";
-const lim = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const suave = (x: number) => { const k = Math.min(1, Math.max(0, x)); return k * k * (3 - 2 * k); };
-
+// Historia: el viaje de la luz del Sol hasta tu ojo (modelo a copiar para las demás).
 const VERT = `varying vec3 vP; varying vec3 vN; varying vec3 vV;
 void main(){ vP = normalize(position); vN = normalize(normalMatrix*normal);
 vec4 mv = modelViewMatrix*vec4(position,1.0); vV = -mv.xyz; gl_Position = projectionMatrix*mv; }`;
@@ -41,44 +32,6 @@ const Sol: React.FC<{ r: number; pos?: [number, number, number]; escala?: number
       <Brillo tam={r * 3.6} color="#ff8a1f" fuerza={0.75} />
     </group>
   );
-};
-
-const useHalo = () => useMemo(() => {
-  const c = document.createElement("canvas"); c.width = c.height = 256;
-  const x = c.getContext("2d")!;
-  const g = x.createRadialGradient(128, 128, 0, 128, 128, 128);
-  g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(0.3, "rgba(255,255,255,.45)"); g.addColorStop(1, "rgba(255,255,255,0)");
-  x.fillStyle = g; x.fillRect(0, 0, 256, 256);
-  return new THREE.CanvasTexture(c);
-}, []);
-
-const Brillo: React.FC<{ tam: number; color: string; fuerza?: number; pos?: [number, number, number] }> = ({ tam, color, fuerza = 1, pos = [0, 0, 0] }) => {
-  const mapa = useHalo();
-  return (
-    <sprite position={pos} scale={[tam, tam, 1]}>
-      <spriteMaterial map={mapa} color={color} opacity={fuerza} transparent depthWrite={false} blending={THREE.AdditiveBlending} />
-    </sprite>
-  );
-};
-
-const Puntos: React.FC<{ n: number; caja: number; tam: number; color: string; semilla: string; pos?: [number, number, number] }> = ({ n, caja, tam, color, semilla, pos = [0, 0, 0] }) => {
-  const mapa = useHalo();
-  const geo = useMemo(() => {
-    const a = new Float32Array(n * 3);
-    for (let i = 0; i < n * 3; i++) a[i] = (random(semilla + i) - 0.5) * caja;
-    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(a, 3)); return g;
-  }, [n, caja, semilla]);
-  return (
-    <points geometry={geo} position={pos}>
-      <pointsMaterial map={mapa} size={tam} color={color} transparent depthWrite={false} blending={THREE.AdditiveBlending} />
-    </points>
-  );
-};
-
-const Camara: React.FC<{ pos: [number, number, number]; mira?: [number, number, number] }> = ({ pos, mira = [0, 0, 0] }) => {
-  const camera = useThree((s) => s.camera);
-  camera.position.set(...pos); camera.lookAt(...mira); camera.updateProjectionMatrix();
-  return null;
 };
 
 // Camino en zigzag de la energía: cada choque la manda hacia otro lado, subiendo muy poco.
@@ -232,9 +185,7 @@ const Escena: React.FC<{ toma: string; k: number; t: number }> = ({ toma, k, t }
   </>);
 };
 
-const miles = (n: number) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-
-const Contador: React.FC<{ toma: string; k: number; t: number }> = ({ toma, k, t }) => {
+const Contador: React.FC<PropsToma> = ({ toma, k, t }) => {
   let n = "", u = "", d = "";
   const e = suave(k / 0.8);
   if (toma === "gancho") [n, d] = ["☀", "la luz de hoy es muy vieja"];
@@ -249,62 +200,11 @@ const Contador: React.FC<{ toma: string; k: number; t: number }> = ({ toma, k, t
   if (!n) return null;
   const eventos = [["era de hielo", 0.34], ["escritura", 0.55], ["pirámides", 0.7]] as const;
   return (
-    <div style={{ position: "absolute", left: 70, top: 260, color: "#fff", textShadow: "0 4px 24px #000c", opacity: Math.min(1, t * 4) }}>
-      <div style={{ fontSize: 150, fontWeight: 800, lineHeight: 1, color: toma === "gancho" ? ORO : "#fff", fontVariantNumeric: "tabular-nums" }}>
-        {n} <span style={{ fontSize: 58, color: ORO }}>{u}</span>
-      </div>
-      <div style={{ fontSize: 40, fontWeight: 600 }}>{d}</div>
-      {toma === "tiempo" && eventos.filter(([, a]) => k >= a).map(([nombre]) => (
+    <Cifra n={n} u={u} d={d} t={t} color={toma === "gancho" ? ORO : "#fff"}
+      extra={toma === "tiempo" && eventos.filter(([, a]) => k >= a).map(([nombre]) => (
         <div key={nombre} style={{ fontSize: 50, fontWeight: 800, color: ORO, marginTop: 18 }}>✓ {nombre}</div>
-      ))}
-    </div>
+      ))} />
   );
 };
 
-type Pal = { w: string; t: number; clave?: boolean };
-
-// Frases cortas: las palabras aún no dichas van en gris; la actual o las clave, en oro.
-const Subtitulos: React.FC<{ palabras: Pal[]; t: number }> = ({ palabras, t }) => {
-  const frases: Pal[][] = [[]];
-  palabras.forEach((p) => {
-    const f = frases[frases.length - 1];
-    f.push(p);
-    if (/[.?!:]$/.test(p.w) || f.length >= 7 || (f.length >= 4 && /,$/.test(p.w))) frases.push([]);
-  });
-  const vivas = frases.filter((f) => f.length);
-  const actual = [...vivas].reverse().find((f) => t >= f[0].t - 0.08) ?? vivas[0];
-  if (!actual) return null;
-  return (
-    <div style={{ position: "absolute", left: 70, right: 70, bottom: 430, textAlign: "center", fontSize: 66, fontWeight: 800, lineHeight: 1.22, textShadow: "0 4px 18px #000, 0 0 40px #000a" }}>
-      {actual.map((p, i) => {
-        const dicha = t >= p.t;
-        return <span key={i} style={{ color: !dicha ? "#ffffff66" : p.clave ? ORO : "#fff" }}>{p.w} </span>;
-      })}
-    </div>
-  );
-};
-
-export const Luz: React.FC<ReelProps> = ({ audio, escenas }) => {
-  const frame = useCurrentFrame();
-  const { fps, width, height } = useVideoConfig();
-  const seg = frame / fps;
-  const e = ([...escenas].reverse().find((x) => seg >= x.inicio) ?? escenas[0]) as ReelProps["escenas"][number] & { toma?: string };
-  const t = seg - e.inicio, k = Math.min(1, t / e.dur), toma = e.toma ?? "final";
-  // destello cálido en cada cambio de toma, para que se sienta un solo viaje
-  const destello = e.inicio > 0 ? interpolate(t, [0, 0.35], [0.85, 0], lim) : 0;
-  return (
-    <AbsoluteFill style={{ fontFamily, background: "radial-gradient(circle at 50% 40%, #101a35 0%, #03040a 70%)" }}>
-      <ThreeCanvas width={width} height={height} camera={{ fov: 45, position: [0, 0, 10] }}>
-        <Puntos n={500} caja={90} tam={0.22} color="#8fb2ff" semilla="fondo" />
-        <Escena toma={toma} k={k} t={t} />
-      </ThreeCanvas>
-      <AbsoluteFill style={{ background: "#ffb547", opacity: destello, mixBlendMode: "screen" }} />
-      <Contador toma={toma} k={k} t={t} />
-      <Subtitulos palabras={e.palabras as Pal[]} t={t} />
-      <div style={{ position: "absolute", bottom: 330, width: "100%", textAlign: "center", color: "#ffffff77", fontSize: 26 }}>
-        Recreación ilustrativa · fuentes: OpenStax, UCAR
-      </div>
-      {audio ? <Audio src={staticFile(audio)} /> : null}
-    </AbsoluteFill>
-  );
-};
+export const luzDelSol: Historia3D = { Escena, Contador, fuentes: "OpenStax, UCAR" };
