@@ -1,0 +1,17 @@
+# Aprendizajes: una mejora por video
+
+Cada día se anota la mejora probada y, 2 días después, su resultado (alcance, segundos vistos, compartidos).
+
+| Fecha | Video | Qué se probó | Qué se esperaba | Resultado |
+|---|---|---|---|---|
+| 2026-12-26 | luz-del-sol | Primer video en 3D con código | Más segundos vistos que con fotos | pendiente |
+| 2026-12-28 | cueva-de-los-cristales | Comparación con un autobús en la primera escena; voz Aoede | Que se queden después del gancho | pendiente |
+| 2026-12-29 | bosque-de-tunguska | El bosque cae en los primeros segundos, antes de explicar nada | Que se queden después del gancho | pendiente |
+
+Punto de partida (métricas del 27 dic. 2026): los últimos videos se ven entre 8 y 17 segundos de media.
+El mejor de la última semana fue rana-congelada (17,2 s); el de más alcance, dientes-lapa (131 cuentas).
+| 2026-12-30 | tormenta-solar-1859 | Desde el primer fotograma se ve lo más raro: cable de batería suelto, chispas y un «0 baterías conectadas» grande | Menos gente que se va en los primeros 2 segundos (más segundos vistos que cascada-de-sangre, 7,6 s) | pendiente |
+
+Revisión del 28 dic.: ninguna prueba anterior se puede medir todavía (luz-del-sol lleva menos de 2 días publicado;
+cueva y Tunguska no han salido porque falta la clave de la voz). Entre los últimos 7 videos la media va de 7,6 a 17,2 s
+y el alcance de 10 a 131 cuentas: son tan pocas vistas que las diferencias no prueban nada.
