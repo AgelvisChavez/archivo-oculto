@@ -246,6 +246,15 @@
     "2026-12-29-bosque-de-tunguska": {
       "estado": "aprobado",
       "enviado": "2026-12-27T06:11:07.339677-06:00"
+    },
+    "2026-12-26-luz-del-sol": {
+      "estado": "publicado",
+      "enviado": "2026-12-27T18:30:28.055450-06:00",
+      "media_id": "18148340098714435",
+      "link": "https://www.instagram.com/reel/DheOG0ihIk3/",
+      "publicado": "2026-12-27T18:32:10.307983-06:00",
+      "fb_id": "29829807163319786",
+      "fb_link": "https://www.facebook.com/reel/29829807163319786"
     }
   },
   "telegram_offset": 999130571,
@@ -439,11 +448,19 @@
       "hora": "2026-12-27T07:11:41-06:00",
       "media_id": "18490024420115270",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-27",
+      "turno": "12:30",
+      "video": "2026-12-26-luz-del-sol",
+      "hora": "2026-12-27T18:32:10-06:00",
+      "media_id": "18148340098714435",
+      "programado": false
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-27T18:10:13-06:00",
+    "hora": "2026-12-27T18:30:28-06:00",
     "actualizaciones": 0,
     "botones": []
   }
