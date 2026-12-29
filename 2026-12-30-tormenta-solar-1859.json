@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-30-tormenta-solar-1859",
+ "historia": "tormentaSolar",
+ "publicar_desde": "2026-12-31",
+ "formato": "reel",
+ "composicion": "Historia",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+ "tempo": 1.12,
+ "solo_voz": true,
+ "musica": "calma",
+ "categoria": "ciencia y datos curiosos",
+ "titulo": "El día que los telégrafos funcionaron sin batería ⚡☀️",
+ "descripcion": "En septiembre de 1859 una enorme tormenta solar, el evento Carrington, llenó el cielo de auroras hasta el Caribe y metió electricidad en los cables del telégrafo. Entre Boston y Portland se pudo transmitir con las baterías desconectadas. ¿Qué es lo primero que extrañarías si pasara hoy? Fuentes: NOAA e History.com. Animación ilustrativa hecha con código. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#ciencia",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#espacio",
+  "#sol"
+ ],
+ "fuentes": [
+  {
+   "nombre": "NOAA Research",
+   "url": "https://research.noaa.gov/?p=22740"
+  },
+  {
+   "nombre": "NOAA SciJinks",
+   "url": "https://scijinks.gov/what-was-the-carrington-event/"
+  },
+  {
+   "nombre": "History.com",
+   "url": "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "gancho",
+   "texto": "Imagina mandar un mensaje con la batería desconectada, usando electricidad que te llega del cielo.",
+   "resaltar": [
+    "batería",
+    "desconectada",
+    "cielo"
+   ]
+  },
+  {
+   "toma": "linea",
+   "texto": "Pasó de verdad, en mil ochocientos cincuenta y nueve. Entre Boston y Portland, el telégrafo siguió funcionando sin sus baterías.",
+   "resaltar": [
+    "Boston",
+    "Portland",
+    "baterías"
+   ]
+  },
+  {
+   "toma": "sol",
+   "texto": "Todo empezó en el Sol. Un astrónomo vio un destello enorme sobre unas manchas oscuras.",
+   "resaltar": [
+    "Sol",
+    "destello",
+    "manchas"
+   ]
+  },
+  {
+   "toma": "viaje",
+   "texto": "Y el Sol lanzó una nube gigante de partículas, que llegó a la Tierra en menos de un día.",
+   "resaltar": [
+    "nube",
+    "partículas",
+    "día"
+   ]
+  },
+  {
+   "toma": "aurora",
+   "texto": "Las auroras, esas luces que suelen verse cerca de los polos, llegaron hasta el Caribe.",
+   "resaltar": [
+    "auroras",
+    "Caribe"
+   ]
+  },
+  {
+   "toma": "noche",
+   "texto": "La noche brillaba tanto que hubo gente leyendo el periódico, y pájaros cantando como si amaneciera.",
+   "resaltar": [
+    "periódico",
+    "pájaros"
+   ]
+  },
+  {
+   "toma": "chispas",
+   "texto": "Pero en las oficinas del telégrafo saltaban chispas, y algunos papeles se incendiaron.",
+   "resaltar": [
+    "chispas",
+    "papeles"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "Hoy dependemos de satélites y redes eléctricas. Si una tormenta así llegara esta noche, ¿qué es lo primero que extrañarías?",
+   "resaltar": [
+    "satélites",
+    "extrañarías"
+   ]
+  }
+ ]
+}
