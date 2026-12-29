@@ -49,6 +49,72 @@ export const Camara: React.FC<{ pos: [number, number, number]; mira?: [number, n
   return null;
 };
 
+// Material propio creado una sola vez. Con <shaderMaterial uniforms={...}> los cambios de valor después del
+// primer fotograma no llegan al material; así sí. Se usa con <primitive object={mat} attach="material" />.
+export const useMaterial = (crear: () => THREE.ShaderMaterialParameters) =>
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useMemo(() => new THREE.ShaderMaterial(crear()), []);
+
+// Material de facetas con luz direccional + linterna (foco) + niebla. Sirve para rocas, cristales, árboles…
+// Se ve mejor que los colores planos y funciona con mallas normales e instanciadas.
+const FACETA_V = `varying vec3 vW; varying vec3 vL; void main(){ vec4 p = vec4(position,1.0); vL = position;
+#ifdef USE_INSTANCING
+p = instanceMatrix*p;
+#endif
+vec4 w = modelMatrix*p; vW = w.xyz; gl_Position = projectionMatrix*viewMatrix*w; }`;
+const FACETA_F = `uniform vec3 color; uniform vec3 color2; uniform float bandas; uniform vec3 luz; uniform vec3 dir; uniform float ambiente;
+uniform vec3 foco; uniform float fuerzaFoco; uniform vec3 borde; uniform vec3 niebla; uniform float cerca; uniform float lejos;
+uniform float vetas; uniform float alfa; varying vec3 vW; varying vec3 vL;
+float h(vec3 p){ return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453); }
+float n(vec3 p){ vec3 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),
+mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z); }
+void main(){ vec3 N = normalize(cross(dFdx(vW),dFdy(vW))); vec3 V = cameraPosition - vW; float dist = length(V); V /= dist;
+if(dot(N,V)<0.0) N = -N;
+vec3 base = color; if(bandas>0.0) base = mix(color,color2,smoothstep(.35,.65,n(vec3(vL.x*.15,vL.y*bandas,vL.z*.15))));
+base *= 1.0 - vetas + 2.0*vetas*n(vec3(vL.x*7.0,vL.y*.9,vL.z*7.0));
+vec3 F = foco - vW; float d2 = dot(F,F);
+float l = max(dot(N,normalize(dir)),0.0); float f = fuerzaFoco*max(dot(N,F/sqrt(d2+.001)),0.0)/(1.0+d2*.05);
+vec3 c = base*(ambiente + luz*l + vec3(1.0,.9,.74)*f) + borde*pow(1.0-max(dot(N,V),0.0),2.2);
+c = 1.0-exp(-c*1.9); // evita blancos quemados
+c = mix(c,niebla,smoothstep(cerca,lejos,dist)); gl_FragColor = vec4(c,alfa); }`;
+export type PropsFaceta = {
+  color: string; color2?: string; bandas?: number; luz?: string; dir?: [number, number, number]; ambiente?: number;
+  foco?: [number, number, number]; fuerzaFoco?: number; borde?: string; niebla?: string; cerca?: number; lejos?: number;
+  vetas?: number; alfa?: number; dentro?: boolean;
+};
+const crudo = (c: string) => new THREE.Color().setStyle(c, THREE.LinearSRGBColorSpace); // el shader pinta el color tal cual
+export const Faceta: React.FC<PropsFaceta> = ({
+  color, color2 = color, bandas = 0, luz = "#ffffff", dir = [0.5, 0.8, 0.6], ambiente = 0.25, foco = [0, 0, 0], fuerzaFoco = 0,
+  borde = "#000000", niebla = "#03040a", cerca = 20, lejos = 60, vetas = 0, alfa = 1, dentro = false,
+}) => {
+  const mat = useMaterial(() => ({ vertexShader: FACETA_V, fragmentShader: FACETA_F, uniforms: Object.fromEntries(["color", "color2",
+    "bandas", "luz", "dir", "ambiente", "foco", "fuerzaFoco", "borde", "niebla", "cerca", "lejos", "vetas", "alfa"].map((k) => [k, { value: null as unknown }])) }));
+  const u = mat.uniforms;
+  Object.assign(u.color, { value: crudo(color) }); Object.assign(u.color2, { value: crudo(color2) });
+  Object.assign(u.luz, { value: crudo(luz) }); Object.assign(u.borde, { value: crudo(borde) }); Object.assign(u.niebla, { value: crudo(niebla) });
+  Object.assign(u.dir, { value: new THREE.Vector3(...dir) }); Object.assign(u.foco, { value: new THREE.Vector3(...foco) });
+  Object.entries({ bandas, ambiente, fuerzaFoco, cerca, lejos, vetas, alfa }).forEach(([k, v]) => { u[k].value = v; });
+  mat.transparent = alfa < 1; mat.depthWrite = alfa >= 1; mat.side = dentro ? THREE.BackSide : THREE.FrontSide;
+  return <primitive object={mat} attach="material" />;
+};
+
+// Fondo de cielo: degradado de arriba a abajo.
+export const Cielo: React.FC<{ arriba: string; abajo: string; r?: number }> = ({ arriba, abajo, r = 120 }) => {
+  const mat = useMaterial(() => ({
+    side: THREE.BackSide, depthWrite: false, uniforms: { a: { value: null }, b: { value: null } },
+    vertexShader: "varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
+    fragmentShader: "uniform vec3 a; uniform vec3 b; varying vec3 v; void main(){ gl_FragColor = vec4(mix(b,a,smoothstep(-.05,.55,v.y)),1.0); }",
+  }));
+  mat.uniforms.a.value = crudo(arriba); mat.uniforms.b.value = crudo(abajo);
+  return (
+    <mesh renderOrder={-5}>
+      <sphereGeometry args={[r, 32, 32]} />
+      <primitive object={mat} attach="material" />
+    </mesh>
+  );
+};
+
 type Pal = { w: string; t: number; clave?: boolean };
 
 // Frases cortas: las palabras aún no dichas van en gris; la actual o las clave, en oro.

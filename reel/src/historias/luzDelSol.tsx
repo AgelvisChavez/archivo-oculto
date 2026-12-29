@@ -83,7 +83,7 @@ const Atomos: React.FC = () => {
   );
 };
 
-const Tierra: React.FC<{ r: number; pos: [number, number, number] }> = ({ r, pos }) => {
+export const Tierra: React.FC<{ r: number; pos: [number, number, number] }> = ({ r, pos }) => {
   const f = useCurrentFrame();
   const u = useMemo(() => ({}), []);
   return (

@@ -146,7 +146,14 @@ def narracion_continua(g, trabajo):
         if motor == "gemini":
             from modulos import voz_gemini
             extra = {k: v for k, v in (("voz", g.get("voz")), ("modelo", g.get("modelo_voz")), ("estilo", g.get("estilo_voz"))) if v}
-            voz_gemini.narrar(texto, audio, **extra)
+            # toma ya generada (p. ej. en una sesión que sí tenía la clave): se usa si es del mismo texto y voz
+            hecha = RAIZ / "contenido/voz/tomas" / f"{g['id']}.wav"
+            meta = hecha.with_suffix(".json")
+            if hecha.exists() and meta.exists() and json.loads(meta.read_text(encoding="utf-8")) == {"texto": texto, "voz": g.get("voz")}:
+                print("   (se usa la voz ya guardada en contenido/voz/tomas)")
+                shutil.copy(hecha, audio)
+            else:
+                voz_gemini.narrar(texto, audio, **extra)
             subprocess.run([_python_voz(), "-m", "modulos.tiempos", str(audio), str(ruta_pal)], cwd=RAIZ, check=True)
         elif motor == "qwen":
             (trabajo / "toma.txt").write_text(texto, encoding="utf-8")
