@@ -255,6 +255,10 @@
       "publicado": "2026-12-27T18:32:10.307983-06:00",
       "fb_id": "29829807163319786",
       "fb_link": "https://www.facebook.com/reel/29829807163319786"
+    },
+    "2026-12-30-tormenta-solar-1859": {
+      "estado": "aprobado",
+      "enviado": "2026-12-29T06:10:21.214386-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -460,7 +464,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-28T22:12:30-06:00",
+    "hora": "2026-12-29T06:10:22-06:00",
     "actualizaciones": 0,
     "botones": []
   }
