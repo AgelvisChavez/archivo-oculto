@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-28-cueva-de-los-cristales",
+ "historia": "cuevaCristales",
+ "publicar_desde": "2026-12-29",
+ "formato": "reel",
+ "composicion": "Historia",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+ "tempo": 1.12,
+ "solo_voz": true,
+ "musica": "calma",
+ "categoria": "ciencia y datos curiosos",
+ "titulo": "Los cristales gigantes escondidos bajo México 💎🇲🇽",
+ "descripcion": "Bajo Naica, en Chihuahua, hay una cueva con cristales de yeso de unos 11 metros. Los más gruesos necesitaron cerca de un millón de años para crecer. La mina se inundó en 2015 y la cueva quedó cerrada. ¿Tú entrarías? Fuentes: National Geographic, PNAS y García-Ruiz (PMC). Animación ilustrativa hecha con código. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#ciencia",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#mexico",
+  "#naturaleza"
+ ],
+ "fuentes": [
+  {
+   "nombre": "National Geographic",
+   "url": "https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved"
+  },
+  {
+   "nombre": "ACS Central Science (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6311688"
+  },
+  {
+   "nombre": "Van Driessche et al., PNAS 2011",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101"
+  },
+  {
+   "nombre": "Live Science",
+   "url": "https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "gancho",
+   "texto": "Imagínate entrar a una cueva donde los cristales son tan largos como un autobús.",
+   "resaltar": [
+    "cristales",
+    "autobús"
+   ]
+  },
+  {
+   "toma": "descenso",
+   "texto": "Existe de verdad. Está en Naica, México, a unos trescientos metros bajo tierra, y unos mineros la encontraron en el año dos mil.",
+   "resaltar": [
+    "Naica",
+    "trescientos",
+    "mineros"
+   ]
+  },
+  {
+   "toma": "calor",
+   "texto": "Parecen de hielo, pero son de yeso. Y ahí adentro hacía unos cincuenta grados, con tanta humedad que sin protección solo podías quedarte unos minutos.",
+   "resaltar": [
+    "yeso",
+    "cincuenta",
+    "minutos"
+   ]
+  },
+  {
+   "toma": "agua",
+   "texto": "¿Cómo crecieron tanto? La cueva estuvo llena de agua cargada de minerales, y el calor del magma, muy abajo, la mantenía casi siempre a la misma temperatura.",
+   "resaltar": [
+    "agua",
+    "minerales",
+    "magma"
+   ]
+  },
+  {
+   "toma": "crecer",
+   "texto": "Así, el cristal crecía capa por capa. Tan lento, que un solo milímetro podía tardar más de dos mil años.",
+   "resaltar": [
+    "milímetro",
+    "años"
+   ]
+  },
+  {
+   "toma": "millon",
+   "texto": "Los más gruesos necesitaron cerca de un millón de años.",
+   "resaltar": [
+    "millón"
+   ]
+  },
+  {
+   "toma": "bombas",
+   "texto": "Solo pudimos verlos porque la mina sacaba el agua con bombas. Pero en dos mil quince el agua ganó, y la mina se inundó.",
+   "resaltar": [
+    "bombas",
+    "agua",
+    "inundó"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "Hoy la cueva está cerrada, a oscuras. Y si el agua vuelve a cubrirla, los cristales pueden seguir creciendo. Si la abrieran mañana, ¿tú entrarías?",
+   "resaltar": [
+    "cerrada",
+    "creciendo",
+    "entrarías"
+   ]
+  }
+ ]
+}
