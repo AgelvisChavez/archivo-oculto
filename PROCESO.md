@@ -79,6 +79,8 @@ Comprobaciones OBLIGATORIAS:
 4. Mira 8-10 fotogramas: nada fuera de cuadro, el protagonista se ve y el texto no lo tapa.
 La voz Aoede necesita la clave de Gemini, guardada en el entorno de la nube como **Network secret** (host
 `generativelanguage.googleapis.com`, header `x-goog-api-key`). No aparece como variable: compruébala con una llamada real.
+Si existe `contenido/voz/tomas/<id>.wav` (voz Aoede ya generada para ese mismo texto), `modulos.reel` la usa sola
+y no hace falta la clave.
 Si Aoede falla, **no uses otra voz ni pongas el video en la cola**: sube guion y escena a `main`, y di en el
 resumen el error exacto y qué debe hacer el dueño.
 
