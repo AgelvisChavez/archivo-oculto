@@ -240,8 +240,13 @@
       "fb_link": "https://www.facebook.com/reel/3322376721289242"
     },
     "2026-12-28-cueva-de-los-cristales": {
-      "estado": "aprobado",
-      "enviado": "2026-12-26T06:10:24.163791-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-26T06:10:24.163791-06:00",
+      "media_id": "18143543998648641",
+      "link": "https://www.instagram.com/reel/DhiJz0RB-L0/",
+      "publicado": "2026-12-29T07:11:26.659933-06:00",
+      "fb_id": "1196780502730435",
+      "fb_link": "https://www.facebook.com/reel/1196780502730435"
     },
     "2026-12-29-bosque-de-tunguska": {
       "estado": "aprobado",
@@ -460,11 +465,19 @@
       "hora": "2026-12-27T18:32:10-06:00",
       "media_id": "18148340098714435",
       "programado": false
+    },
+    {
+      "fecha": "2026-12-29",
+      "turno": "07:00",
+      "video": "2026-12-28-cueva-de-los-cristales",
+      "hora": "2026-12-29T07:11:26-06:00",
+      "media_id": "18143543998648641",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-29T06:40:08-06:00",
+    "hora": "2026-12-29T07:10:09-06:00",
     "actualizaciones": 0,
     "botones": []
   }
