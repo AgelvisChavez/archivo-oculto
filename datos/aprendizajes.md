@@ -15,3 +15,7 @@ El mejor de la última semana fue rana-congelada (17,2 s); el de más alcance, d
 Revisión del 28 dic.: ninguna prueba anterior se puede medir todavía (luz-del-sol lleva menos de 2 días publicado;
 cueva y Tunguska no han salido porque falta la clave de la voz). Entre los últimos 7 videos la media va de 7,6 a 17,2 s
 y el alcance de 10 a 131 cuentas: son tan pocas vistas que las diferencias no prueban nada.
+
+Revisión del 29 dic. (noche del 28 en Texas): no hay métricas nuevas desde el 27, así que ninguna prueba se puede
+medir todavía (luz-del-sol incluida). Cueva, Tunguska y tormenta solar ya tienen voz y van a la cola para el 29,
+30 y 31 de diciembre. Hoy no se crea video nuevo y no se añade prueba.
