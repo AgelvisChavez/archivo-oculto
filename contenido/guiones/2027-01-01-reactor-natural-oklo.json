@@ -1,0 +1,117 @@
+{
+ "id": "2027-01-01-reactor-natural-oklo",
+ "historia": "reactorOklo",
+ "publicar_desde": "2027-01-01",
+ "formato": "reel",
+ "composicion": "Historia",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+ "tempo": 1.12,
+ "solo_voz": true,
+ "musica": "calma",
+ "categoria": "ciencia y datos curiosos",
+ "titulo": "La Tierra encendió sola un reactor nuclear ☢️🌍",
+ "descripcion": "En Oklo (Gabón), hace casi 2.000 millones de años, el uranio y el agua que se filtraba entre las rocas formaron reactores nucleares naturales. Se descubrió en 1972 porque a unas muestras les faltaba un poquito de uranio-235. ¿Qué otro invento crees que la naturaleza hizo primero? Fuentes: Scientific American, Washington University in St. Louis y Wikipedia. Animación ilustrativa hecha con código. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#ciencia",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#naturaleza",
+  "#historia"
+ ],
+ "fuentes": [
+  {
+   "nombre": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/ancient-nuclear-reactor/"
+  },
+  {
+   "nombre": "Washington University in St. Louis",
+   "url": "https://source.washu.edu/2004/12/mother-nature-nuclear-reactor-described-by-wustl-researchers/"
+  },
+  {
+   "nombre": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "gancho",
+   "texto": "El planeta que pisas encendió, él solo, un reactor nuclear. Nadie lo construyó.",
+   "resaltar": [
+    "planeta",
+    "solo",
+    "nuclear",
+    "Nadie"
+   ]
+  },
+  {
+   "toma": "muestra",
+   "texto": "Se descubrió en mil novecientos setenta y dos, en Francia, revisando uranio traído de Gabón, en África.",
+   "resaltar": [
+    "uranio",
+    "Gabón"
+   ]
+  },
+  {
+   "toma": "atomos",
+   "texto": "Algo no cuadraba. De cada cien mil átomos, setecientos veinte debían ser uranio doscientos treinta y cinco, el que sirve de combustible.",
+   "resaltar": [
+    "cuadraba",
+    "veinte",
+    "combustible"
+   ]
+  },
+  {
+   "toma": "falta",
+   "texto": "Pero en esas piedras solo había setecientos diecisiete. Como si alguien ya lo hubiera usado.",
+   "resaltar": [
+    "diecisiete",
+    "usado"
+   ]
+  },
+  {
+   "toma": "antes",
+   "texto": "La pista está hace casi dos mil millones de años. Entonces ese uranio era mucho más abundante: cerca del tres por ciento.",
+   "resaltar": [
+    "millones",
+    "abundante",
+    "tres"
+   ]
+  },
+  {
+   "toma": "agua",
+   "texto": "Bastaba que el agua se filtrara entre las rocas para que arrancara una reacción en cadena.",
+   "resaltar": [
+    "agua",
+    "reacción",
+    "cadena"
+   ]
+  },
+  {
+   "toma": "ciclo",
+   "texto": "Unos treinta minutos encendido. El calor hacía vapor el agua, y se apagaba. Unas dos horas y media después, el agua volvía.",
+   "resaltar": [
+    "encendido",
+    "vapor",
+    "apagaba"
+   ]
+  },
+  {
+   "toma": "zonas",
+   "texto": "Allí se han encontrado dieciséis de estos reactores, sin cables, sin botones y sin nadie mirando.",
+   "resaltar": [
+    "dieciséis"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "La naturaleza se nos adelantó por muchísimo. ¿Qué otro invento crees que ella hizo primero?",
+   "resaltar": [
+    "adelantó",
+    "primero"
+   ]
+  }
+ ]
+}

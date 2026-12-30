@@ -4,10 +4,11 @@ Cada día se anota la mejora probada y, 2 días después, su resultado (alcance,
 
 | Fecha | Video | Qué se probó | Qué se esperaba | Resultado |
 |---|---|---|---|---|
-| 2026-12-26 | luz-del-sol | Primer video en 3D con código | Más segundos vistos que con fotos | pendiente |
+| 2026-12-26 | luz-del-sol | Primer video en 3D con código | Más segundos vistos que con fotos | 16,3 s y 117 cuentas. Con fotos, los 7 anteriores: de 8 a 17,1 s. Está en la parte alta, pero es un solo video: no prueba nada |
 | 2026-12-28 | cueva-de-los-cristales | Comparación con un autobús en la primera escena; voz Aoede | Que se queden después del gancho | pendiente |
 | 2026-12-29 | bosque-de-tunguska | El bosque cae en los primeros segundos, antes de explicar nada | Que se queden después del gancho | pendiente |
 | 2026-12-30 | tormenta-solar-1859 | Desde el primer fotograma se ve lo más raro: cable de batería suelto, chispas y un «0 baterías conectadas» grande | Menos gente que se va en los primeros 2 segundos (más segundos vistos que cascada-de-sangre, 7,6 s) | pendiente |
+| 2027-01-01 | reactor-natural-oklo | Primera frase sin «Imagina»: suelta de una vez el dato más raro («El planeta que pisas encendió, él solo, un reactor nuclear»), con el núcleo ya brillando | Que se queden después del gancho (más de 11,4 s, lo de cascada-de-sangre) | pendiente (sin voz todavía) |
 
 Punto de partida (métricas del 27 dic. 2026): los últimos videos se ven entre 8 y 17 segundos de media.
 El mejor de la última semana fue rana-congelada (17,2 s); el de más alcance, dientes-lapa (131 cuentas).
@@ -19,3 +20,6 @@ y el alcance de 10 a 131 cuentas: son tan pocas vistas que las diferencias no pr
 Revisión del 29 dic. (noche del 28 en Texas): no hay métricas nuevas desde el 27, así que ninguna prueba se puede
 medir todavía (luz-del-sol incluida). Cueva, Tunguska y tormenta solar ya tienen voz y van a la cola para el 29,
 30 y 31 de diciembre. Hoy no se crea video nuevo y no se añade prueba.
+
+Revisión del 30 dic.: cueva-de-los-cristales salió el 29 y aún no cumple 2 días (la única medida es de 4 horas después: 16,2 s y 107 cuentas).
+La clave de la voz dio «API key not valid»: el video de Oklo quedó con guion y escena listos, sin voz.
