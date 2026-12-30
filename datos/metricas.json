@@ -1341,7 +1341,7 @@
     ]
   },
   {
-    "fecha": "2026-12-29T11:10:38.158098-06:00",
+    "fecha": "2026-12-30T10:57:18.211352-06:00",
     "seguidores": 614,
     "reels": [
       {
@@ -1468,15 +1468,15 @@
         "video": "2026-12-08-tardigrados-espacio",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-05T19:31:19.642914-06:00",
-        "views": 134,
-        "reach": 111,
+        "views": 135,
+        "reach": 112,
         "likes": 4,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 4,
-        "ig_reels_avg_watch_time": 9320,
-        "ig_reels_video_view_total_time": 1137093,
+        "ig_reels_avg_watch_time": 9259,
+        "ig_reels_video_view_total_time": 1138878,
         "retencion_seg": 9.3
       },
       {
@@ -1663,16 +1663,16 @@
         "video": "2026-12-25-lago-nyos",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-25T07:11:09.935870-06:00",
-        "views": 26,
-        "reach": 11,
+        "views": 30,
+        "reach": 12,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 10607,
-        "ig_reels_video_view_total_time": 169723,
-        "retencion_seg": 10.6
+        "ig_reels_avg_watch_time": 10512,
+        "ig_reels_video_view_total_time": 178706,
+        "retencion_seg": 10.5
       },
       {
         "video": "2026-12-26-piedras-caminantes",
@@ -1708,16 +1708,31 @@
         "video": "2026-12-28-cueva-de-los-cristales",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-29T07:11:26.659933-06:00",
-        "views": 122,
-        "reach": 107,
-        "likes": 4,
+        "views": 125,
+        "reach": 109,
+        "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 4,
-        "ig_reels_avg_watch_time": 16186,
-        "ig_reels_video_view_total_time": 1699598,
-        "retencion_seg": 16.2
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 15987,
+        "ig_reels_video_view_total_time": 1710622,
+        "retencion_seg": 16.0
+      },
+      {
+        "video": "2026-12-29-bosque-de-tunguska",
+        "categoria": "ciencia y datos curiosos",
+        "publicado": "2026-12-30T07:11:25.492150-06:00",
+        "views": 10,
+        "reach": 3,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 159340,
+        "ig_reels_video_view_total_time": 478020,
+        "retencion_seg": 159.3
       },
       {
         "video": "2026-12-26-luz-del-sol",
