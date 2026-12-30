@@ -249,8 +249,13 @@
       "fb_link": "https://www.facebook.com/reel/1196780502730435"
     },
     "2026-12-29-bosque-de-tunguska": {
-      "estado": "aprobado",
-      "enviado": "2026-12-27T06:11:07.339677-06:00"
+      "estado": "publicado",
+      "enviado": "2026-12-27T06:11:07.339677-06:00",
+      "media_id": "17885954820546300",
+      "link": "https://www.instagram.com/reel/Dhkuj_0BiSf/",
+      "publicado": "2026-12-30T07:11:25.492150-06:00",
+      "fb_id": "1167972289284341",
+      "fb_link": "https://www.facebook.com/reel/1167972289284341"
     },
     "2026-12-26-luz-del-sol": {
       "estado": "publicado",
@@ -473,11 +478,19 @@
       "hora": "2026-12-29T07:11:26-06:00",
       "media_id": "18143543998648641",
       "programado": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "turno": "07:00",
+      "video": "2026-12-29-bosque-de-tunguska",
+      "hora": "2026-12-30T07:11:25-06:00",
+      "media_id": "17885954820546300",
+      "programado": true
     }
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-30T06:40:09-06:00",
+    "hora": "2026-12-30T07:10:09-06:00",
     "actualizaciones": 0,
     "botones": []
   }
