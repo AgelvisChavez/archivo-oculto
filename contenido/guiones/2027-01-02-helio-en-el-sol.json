@@ -1,0 +1,116 @@
+{
+ "id": "2027-01-02-helio-en-el-sol",
+ "historia": "helioSol",
+ "publicar_desde": "2027-01-02",
+ "formato": "reel",
+ "composicion": "Historia",
+ "etiqueta": "CIENCIA · DATO VERIFICADO",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
+ "tempo": 1.12,
+ "solo_voz": true,
+ "musica": "calma",
+ "categoria": "ciencia y datos curiosos",
+ "titulo": "El gas de tu globo se descubrió en el Sol 🎈☀️",
+ "descripcion": "El helio apareció en 1868 como una raya amarilla en la luz del Sol, y hubo que esperar hasta 1895 para tenerlo en un laboratorio. ¿A quién le contarías de dónde viene su globo? Fuentes: Royal Society of Chemistry y Science Museum (Londres). Animación ilustrativa hecha con código. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#ciencia",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#espacio",
+  "#historia"
+ ],
+ "fuentes": [
+  {
+   "nombre": "Royal Society of Chemistry",
+   "url": "https://periodic-table.rsc.org/element/2/helium"
+  },
+  {
+   "nombre": "Science Museum",
+   "url": "https://blog.sciencemuseum.org.uk/150-years-since-the-discovery-of-helium/"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "gancho",
+   "texto": "El gas de tu globo de fiesta se descubrió en el Sol antes que en la Tierra.",
+   "resaltar": [
+    "gas",
+    "globo",
+    "Sol",
+    "Tierra"
+   ]
+  },
+  {
+   "toma": "eclipse",
+   "texto": "En mil ochocientos sesenta y ocho, durante un eclipse, un astrónomo separó en colores la luz del borde del Sol.",
+   "resaltar": [
+    "eclipse",
+    "colores",
+    "Sol"
+   ]
+  },
+  {
+   "toma": "raya",
+   "texto": "Y apareció una raya amarilla que no coincidía con ninguna sustancia conocida.",
+   "resaltar": [
+    "raya",
+    "amarilla",
+    "ninguna"
+   ]
+  },
+  {
+   "toma": "nombre",
+   "texto": "Ese mismo año, otro astrónomo la vio sin eclipse. Pensó que era un elemento nuevo y lo llamó helio, por la palabra griega para Sol.",
+   "resaltar": [
+    "nuevo",
+    "helio",
+    "griega"
+   ]
+  },
+  {
+   "toma": "espera",
+   "texto": "Pero tenerlo en un laboratorio tardó veintisiete años más.",
+   "resaltar": [
+    "laboratorio",
+    "veintisiete"
+   ]
+  },
+  {
+   "toma": "roca",
+   "texto": "En mil ochocientos noventa y cinco salió de una piedra: un mineral con uranio.",
+   "resaltar": [
+    "piedra",
+    "uranio"
+   ]
+  },
+  {
+   "toma": "atomos",
+   "texto": "El uranio se desintegra muy despacio y va soltando helio, que puede quedar atrapado bajo tierra.",
+   "resaltar": [
+    "despacio",
+    "helio",
+    "atrapado"
+   ]
+  },
+  {
+   "toma": "escapa",
+   "texto": "Y es tan ligero que, cuando llega al aire, termina escapando al espacio.",
+   "resaltar": [
+    "ligero",
+    "escapando",
+    "espacio"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "Así que ese globo lleva algo que primero vimos en el cielo. ¿A quién se lo vas a contar?",
+   "resaltar": [
+    "globo",
+    "cielo",
+    "contar"
+   ]
+  }
+ ]
+}
