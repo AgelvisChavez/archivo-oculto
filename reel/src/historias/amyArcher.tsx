@@ -49,7 +49,7 @@ const Escena: React.FC<PropsToma> = ({ toma, k, t }) => {
     <Camara pos={[0, 0.2, 13 - 2.5 * e]} mira={[0, -0.2, 0]} />
     <Cielo arriba="#05040a" abajo="#2a0d0a" />
     <Luces />
-    <Papel pos={[0, 0.5, 0]} rot={[0, Math.sin(t * 0.8) * 0.12, 0.03]} titulo="CONTRATO" lineas={CONTRATO} fondo="#efe2c2" e={0.85 + 0.15 * suave(t * 2)} />
+    <Papel pos={[0, -0.15, 0]} rot={[0, Math.sin(t * 0.8) * 0.12, 0.03]} titulo="CONTRATO" lineas={CONTRATO} fondo="#efe2c2" e={0.85 + 0.15 * suave(t * 2)} />
     <Viuda pos={[2.1, -3.4, -1.2]} e={2.7} ojos={suave((k - 0.55) * 3.5)} />
     <Monedas pos={[0, -2.2, 1]} n={4 + Math.floor(14 * suave(k * 1.4))} />
   </>);
@@ -76,7 +76,8 @@ const Escena: React.FC<PropsToma> = ({ toma, k, t }) => {
       <Interior /><Luces fuerte={libre ? 0.6 : 1} />
       {[-1.9, 0, 1.9].map((x) => <Cama key={x} pos={[x, 0, 0]} />)}
       <group visible={!libre}><Caja pos={[0, 0.78, 0.2]} dim={[1, 0.35, 1.7]} color="#6d7599" /><mesh position={[0, 0.95, -0.75]}><sphereGeometry args={[0.28, 20, 20]} /><meshStandardMaterial color="#8a8fa8" /></mesh></group>
-      <Viuda pos={[-2.8, 0, -1.8]} e={1.6} ojos={libre ? suave((k - 0.45) * 5) : 0} />
+      <Brillo pos={[-1.5, 2.4, -2.4]} tam={4.5} color="#ff3a1a" fuerza={libre ? 0.55 : 0.2} />
+      <Viuda pos={[-1.5, 0, -1.8]} e={1.6} ojos={libre ? suave((k - 0.45) * 5) : 0} />
       <group visible={k > 0.7}><Anciano pos={[3.3 - 2 * suave((k - 0.7) * 3), 0, 1.6]} e={1.1} /></group>
       <pointLight position={[0, 3, 2]} intensity={14} color="#ffb060" />
     </>);

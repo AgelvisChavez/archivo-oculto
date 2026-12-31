@@ -5,7 +5,7 @@ Cada día se anota la mejora probada y, 2 días después, su resultado (alcance,
 | Fecha | Video | Qué se probó | Qué se esperaba | Resultado |
 |---|---|---|---|---|
 | 2026-12-26 | luz-del-sol | Primer video en 3D con código | Más segundos vistos que con fotos | 16,3 s y 117 cuentas. Con fotos, los 7 anteriores: de 8 a 17,1 s. Está en la parte alta, pero es un solo video: no prueba nada |
-| 2026-12-28 | cueva-de-los-cristales | Comparación con un autobús en la primera escena; voz Aoede | Que se queden después del gancho | pendiente |
+| 2026-12-28 | cueva-de-los-cristales | Comparación con un autobús en la primera escena; voz Aoede | Que se queden después del gancho | 15,8 s y 109 cuentas a los 2 días; la semana anterior iba de 7,6 a 17,2 s. No prueba nada |
 | 2026-12-29 | bosque-de-tunguska | El bosque cae en los primeros segundos, antes de explicar nada | Que se queden después del gancho | pendiente |
 | 2026-12-30 | tormenta-solar-1859 | Desde el primer fotograma se ve lo más raro: cable de batería suelto, chispas y un «0 baterías conectadas» grande | Menos gente que se va en los primeros 2 segundos (más segundos vistos que cascada-de-sangre, 7,6 s) | pendiente |
 | 2027-01-01 | reactor-natural-oklo | Primera frase sin «Imagina»: suelta de una vez el dato más raro («El planeta que pisas encendió, él solo, un reactor nuclear»), con el núcleo ya brillando | Que se queden después del gancho (más de 11,4 s, lo de cascada-de-sangre) | descartado: el dueño cambió de temas el 31 dic. |
@@ -36,3 +36,6 @@ Cambio del 31 dic. (dueño): los temas de ciencia no atraen. Ahora son historias
 31 dic., tarde: belle-gunness se rehízo antes de salir, a pedido del dueño, con más maldad (abre con «No le digas a
 nadie», villana de ojos rojos, música de suspenso). La prueba de arriba se mide con esta versión. No se añadió otra
 mejora. Cueva ya cumplió 2 días: 15,8 s y 109 cuentas, contra 7,6 a 17,2 s de la semana anterior; no prueba nada.
+
+31 dic., corrida a mano: amy-archer entra a la cola para el 1 de enero (se mantiene la prueba ya anotada, sin otra mejora).
+Tunguska (56 s) y tormenta solar (23,5 s) tienen solo 6 cuentas cada una: no sirven para comparar.
