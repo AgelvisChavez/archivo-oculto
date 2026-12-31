@@ -8,8 +8,8 @@ Cada día se anota la mejora probada y, 2 días después, su resultado (alcance,
 | 2026-12-28 | cueva-de-los-cristales | Comparación con un autobús en la primera escena; voz Aoede | Que se queden después del gancho | pendiente |
 | 2026-12-29 | bosque-de-tunguska | El bosque cae en los primeros segundos, antes de explicar nada | Que se queden después del gancho | pendiente |
 | 2026-12-30 | tormenta-solar-1859 | Desde el primer fotograma se ve lo más raro: cable de batería suelto, chispas y un «0 baterías conectadas» grande | Menos gente que se va en los primeros 2 segundos (más segundos vistos que cascada-de-sangre, 7,6 s) | pendiente |
-| 2027-01-01 | reactor-natural-oklo | Primera frase sin «Imagina»: suelta de una vez el dato más raro («El planeta que pisas encendió, él solo, un reactor nuclear»), con el núcleo ya brillando | Que se queden después del gancho (más de 11,4 s, lo de cascada-de-sangre) | pendiente (sin voz todavía) |
-| 2027-01-02 | helio-en-el-sol | El primer fotograma junta un objeto de todos los días (un globo) con el Sol (repite la comparación cotidiana de cueva) | Más de 16 s vistos, lo que lleva cueva tras un día | pendiente (sin voz todavía) |
+| 2027-01-01 | reactor-natural-oklo | Primera frase sin «Imagina»: suelta de una vez el dato más raro («El planeta que pisas encendió, él solo, un reactor nuclear»), con el núcleo ya brillando | Que se queden después del gancho (más de 11,4 s, lo de cascada-de-sangre) | descartado: el dueño cambió de temas el 31 dic. |
+| 2027-01-02 | helio-en-el-sol | El primer fotograma junta un objeto de todos los días (un globo) con el Sol (repite la comparación cotidiana de cueva) | Más de 16 s vistos, lo que lleva cueva tras un día | descartado: el dueño cambió de temas el 31 dic. |
 
 Punto de partida (métricas del 27 dic. 2026): los últimos videos se ven entre 8 y 17 segundos de media.
 El mejor de la última semana fue rana-congelada (17,2 s); el de más alcance, dientes-lapa (131 cuentas).
@@ -28,3 +28,5 @@ La clave de la voz dio «API key not valid»: el video de Oklo quedó con guion 
 Revisión del 31 dic.: la última medida (30 dic.) da a cueva-de-los-cristales 16,0 s y 109 cuentas con un día publicado;
 luz-del-sol, 16,3 s y 117. Van en la parte alta, pero son dos videos: no prueba nada. La cifra de Tunguska (159 s con
 3 cuentas, a pocas horas de salir) no sirve para comparar. La voz sigue dando «API key not valid».
+
+Cambio del 31 dic. (dueño): los temas de ciencia no atraen. Ahora son historias reales de muertes, dinero y mujeres.

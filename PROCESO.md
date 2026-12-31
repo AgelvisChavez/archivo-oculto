@@ -1,9 +1,8 @@
 # Proceso diario del "cerebro" (HISTORIA REAL contada en 3D con código)
 
-> Vigente desde el 14 dic. 2026. El dueño eligió un solo tema por 2 semanas: **ciencia y datos curiosos**.
-> Los formatos de dinero, robos y misterios quedan SOLO como archivo: no se usan para videos nuevos.
-> **Desde el 22 dic. 2026, por pedido del dueño: cada video CUENTA UNA HISTORIA real que explica algo
-> interesante de ciencia o naturaleza** (no una lista de datos).
+> **Desde el 31 dic. 2026, por pedido del dueño: historias reales que atrapen, sobre muertes, dinero y mujeres**
+> (crímenes, fortunas, estafas, desapariciones, mujeres con vidas impactantes). Las curiosidades de ciencia o
+> naturaleza ya NO se usan. Sigue siendo UNA historia contada por video (no una lista de datos).
 > Formato y modelo: ver Módulo 3. Si algo de `contenido/ESTILO.md` choca con esto, manda este archivo.
 
 Este archivo son las instrucciones que sigue Claude cada día para crear los Reels.
@@ -28,15 +27,16 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
 4. No cambies por tu cuenta la voz, el tema ni el formato 3D: esos los decide el dueño.
 
 ## Módulo 1 – Elegir la historia
-1. UNA historia real con un misterio o problema al principio y una explicación de ciencia al final
-   (ej.: el lago que mató a un pueblo mientras dormía). Sin inventar nada, sin nombrar personas, sin escenas gráficas.
-2. Tiene que dar ganas de contarla a un amigo y poder dibujarse en 3D con formas sencillas.
+1. UNA historia real sobre muertes, dinero o mujeres, con un gancho fuerte en el primer segundo y un final que
+   deje una pregunta. La historia se entiende completa: quién, qué hizo, cómo se descubrió y cómo acabó.
+2. Para que Instagram y Facebook no la limiten: sin sangre, cuerpos ni detalles de violencia, nada sexual y sin
+   centrarse en niños víctimas. Para no acusar a nadie: casos antiguos o ya juzgados, y lo no probado se dice como duda.
 3. Si hay métricas, prioriza lo que tuvo más alcance y retención. No repitas temas.
 4. Escribe en `contenido/ideas/AAAA-MM-DD.md` 3 candidatas: título, gancho, por qué engancha, nota 1-10.
 
 ## Módulo 2 – Verificador
-- Mínimo **2 fuentes confiables** (revistas científicas, universidades, museos, NASA, National
-  Geographic, enciclopedias). Sin 2 fuentes, se descarta.
+- Mínimo **2 fuentes confiables** (periódicos, archivos, museos, universidades,
+  medios de historia, enciclopedias). Sin 2 fuentes, se descarta.
 - Cada número del guion tiene que estar en las fuentes. Lo dudoso o "según algunos" no entra.
 - `fuentes` en el guion es una lista de objetos `{"nombre": "nasa.gov", "url": "https://..."}`
   (si son textos sueltos, el publicador falla).
@@ -46,8 +46,8 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
 **Todos los videos: una sola historia contada en 3D hecho con código**, sin fotos ni imágenes de IA.
 Modelos a copiar: `contenido/guiones/2026-12-28-cueva-de-los-cristales.json` + `reel/src/historias/cuevaCristales.tsx`
 y `reel/src/historias/tunguska.tsx` (el primero fue `luzDelSol.tsx`).
-El tema y las reglas de historia y verificación siguen igual. Elige historias que se puedan dibujar
-con formas sencillas (espacio, planetas, océano, rocas, partículas, el cuerpo por dentro).
+Las reglas de historia y verificación son las de arriba. Dibuja lugares, objetos y siluetas (casas, cartas,
+billetes, monedas, trenes, fuego) con fondo oscuro. Sin caras de personas reales.
 
 ### Guion `contenido/guiones/AAAA-MM-DD-<slug>.json`
 - 110-160 palabras (45-62 s), 7-9 escenas. Gancho que te hable a ti en la primera frase; cierre con pregunta.
@@ -97,4 +97,5 @@ git worktree add /tmp/cola origin/cola-videos
 cp contenido/videos/<id>.mp4 contenido/guiones/<id>.json /tmp/cola/
 cd /tmp/cola && git add . && git commit -m "Cola: <id>" && git push origin HEAD:cola-videos
 ```
-4. Nunca pongas en la cola videos de otros temas (dinero, robos, misterios) mientras dure este tema.
+4. Nunca pongas en la cola videos de ciencia o naturaleza. Descartados: `reactor-natural-oklo` y `helio-en-el-sol`
+   (no los crees aunque tengan guion).
