@@ -3,15 +3,15 @@
  "composicion": "Historia",
  "motor_voz": "gemini",
  "voz": "Aoede",
- "estilo_voz": "Lee en español latino, con voz natural y cálida, como una persona contándole una historia real a un amigo. Con emoción auténtica, sin exagerar ni sonar a locutor, a buen ritmo. Lee exactamente este texto:",
- "tempo": 1.12,
+ "estilo_voz": "Lee en español latino como quien cuenta una historia de crimen: voz grave, fría e intrigante, con tensión, a ritmo rápido y sin pausas largas. Lee exactamente este texto:",
+ "tempo": 1.18,
  "solo_voz": true,
- "musica": "calma",
+ "musica": "suspenso",
  "id": "2027-01-01-belle-gunness",
  "historia": "belleGunness",
  "publicar_desde": "2027-01-01",
- "titulo": "«Trae todo tu dinero»: los hombres que no volvieron de su granja 💰",
- "descripcion": "Belle Gunness buscaba marido con anuncios en el periódico. Los hombres llegaban a su granja de Indiana con sus ahorros… y varios no volvieron. ¿Murió en el incendio de 1908 o escapó? Fuentes: A&E y Wikipedia. 🤖 Animación y voz creadas con IA.",
+ "titulo": "La viuda que pedía dinero y silencio 🖤",
+ "descripcion": "«No le digas una palabra a nadie». Belle Gunness buscaba hombres solos con ahorros, y varios no volvieron de su granja. ¿Murió en el incendio de 1908 o escapó? Fuentes: A&E, HistoryNet y Wikipedia. 🤖 Animación y voz creadas con IA.",
  "hashtags": [
   "#HistoriasReales",
   "#Misterio",
@@ -27,43 +27,55 @@
   {
    "nombre": "wikipedia.org",
    "url": "https://en.wikipedia.org/wiki/Belle_Gunness"
+  },
+  {
+   "nombre": "historynet.com",
+   "url": "https://historynet.com/belle-gunness-poisonous-pen/"
   }
  ],
  "escenas": [
   {
    "toma": "carta",
-   "texto": "«Saca todo tu dinero del banco y ven cuanto antes». Eso le escribió una mujer a su enamorado. Él obedeció… y nadie volvió a verlo con vida.",
+   "texto": "«No le digas a nadie, ni a tu familia». Así escribía ella al hombre que pensaba desplumar.",
    "resaltar": [
-    "dinero",
-    "vida"
+    "nadie",
+    "desplumar"
    ]
   },
   {
    "toma": "granja",
-   "texto": "Ella se llamaba Belle Gunness. Era viuda y tenía una granja en Indiana, en Estados Unidos.",
+   "texto": "Belle Gunness parecía una viuda solitaria. En realidad, estaba cazando.",
    "resaltar": [
-    "viuda",
-    "granja"
+    "cazando"
+   ]
+  },
+  {
+   "toma": "maridos",
+   "texto": "Sus dos maridos murieron de repente. Las dos veces cobró el seguro.",
+   "resaltar": [
+    "murieron",
+    "seguro"
    ]
   },
   {
    "toma": "anuncio",
-   "texto": "Ponía anuncios en periódicos buscando marido. Y los solteros llegaban con sus ahorros: mil, dos mil dólares, una fortuna en aquella época.",
+   "texto": "Luego puso anuncios buscando pareja. A los que respondían les pedía dinero y silencio.",
    "resaltar": [
-    "marido",
-    "fortuna"
+    "dinero",
+    "silencio"
    ]
   },
   {
    "toma": "puerta",
-   "texto": "Varios cruzaron su puerta y jamás salieron.",
+   "texto": "Entraban a su casa con sus ahorros y no volvían a salir. Ella siempre tenía una excusa.",
    "resaltar": [
-    "jamás"
+    "salir",
+    "excusa"
    ]
   },
   {
    "toma": "hermano",
-   "texto": "Hasta que el hermano de uno de ellos, Andrew, encontró las cartas de ella y empezó a hacer preguntas.",
+   "texto": "Hasta que el hermano de uno, Andrew, encontró sus cartas y empezó a preguntar.",
    "resaltar": [
     "cartas",
     "preguntas"
@@ -71,31 +83,31 @@
   },
   {
    "toma": "incendio",
-   "texto": "Poco después, en abril de mil novecientos ocho, la granja ardió por completo.",
+   "texto": "Entonces, justo a tiempo, la granja ardió.",
    "resaltar": [
     "ardió"
    ]
   },
   {
    "toma": "corral",
-   "texto": "El hermano llegó y mandó cavar junto al corral. Allí estaba Andrew. Y no estaba solo: había restos de al menos once personas.",
+   "texto": "Cavaron junto al corral y apareció Andrew. No estaba solo: había restos de al menos once personas.",
    "resaltar": [
     "once"
    ]
   },
   {
    "toma": "cenizas",
-   "texto": "Entre las cenizas apareció el cuerpo de una mujer, pero no había forma de reconocerlo. ¿Era ella?",
+   "texto": "En las cenizas había un cuerpo de mujer que nadie pudo reconocer. ¿Era ella?",
    "resaltar": [
-    "ella"
+    "lugar"
    ]
   },
   {
    "toma": "final",
-   "texto": "Hubo quien juró verla después en Chicago. Hasta hoy nadie sabe si murió o escapó. ¿Tú qué crees?",
+   "texto": "Hubo quien juró verla viva en Chicago. Nunca pagó. ¿Crees que la viuda ganó?",
    "resaltar": [
-    "murió",
-    "escapó"
+    "viva",
+    "ganó"
    ]
   }
  ]
