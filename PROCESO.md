@@ -45,6 +45,34 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
   (si son textos sueltos, el publicador falla).
 - Nada de consejos médicos ni de salud.
 
+## Módulo 2B – Storytelling: el bucle de dopamina (pedido del dueño, 31 dic. 2026)
+Aplica a TODOS los guiones nuevos, antes de escribir las escenas. Es la base fija del guion, no cuenta como la mejora
+del día del Módulo 0. Resumen con palabras propias de un reel de @bigshortmedia
+(https://www.instagram.com/reel/Df9masghkal/); las adaptaciones a este canal son nuestras.
+
+| Paso | Qué hace | Cómo se aplica aquí |
+|---|---|---|
+| 1. Apuestas | Al espectador le tiene que importar | Tres cosas: un personaje a quien seguir, algo que puede perder y una urgencia. No hace falta que sea de vida o muerte, sí que le toque de cerca (dinero, familia, confianza, amor) |
+| 2. Gran pregunta | Da curiosidad y ganas de seguir | Da solo el contexto justo para que él mismo se la haga («¿adónde fueron todos?»). No la respondas enseguida |
+| 3. Giro mental | Es lo que engancha de verdad | Piensa qué va a suponer un espectador normal (A) y revela B. Cuanto más contraste entre A y B, mejor |
+| 4. Reenganche | No lo deja irse tras el giro | En cuanto se cierra una pregunta, abre otra, en la misma escena o en la siguiente |
+
+**No es un solo bucle: van en cascada.** Reparto orientativo para 7-10 escenas:
+- **1-2:** apuestas y gran pregunta. El gancho sigue en la primera frase; el contexto va después, nunca antes.
+- **3-4:** pistas que empujan a creer A.
+- **5:** primer giro (B), que abre una pregunta más grande.
+- **6-8:** sube la tensión, segundo giro y reenganche.
+- **Última:** responde lo que se sabe y cierra con la pregunta final.
+
+**Antes de escribir**, anota en `contenido/ideas/AAAA-MM-DD.md`, para la historia elegida: personaje, riesgo, urgencia,
+gran pregunta, A → B de cada giro y con qué frase reenganchas. Si falta alguno, busca otro ángulo u otra historia.
+
+**Comprobación:** lee el guion escena por escena. Si al terminar una no queda ninguna pregunta abierta (salvo la última),
+reescríbela. Si el giro se adivina desde el principio, cambia el orden en que das los datos.
+
+**Límites:** el giro sale de ordenar bien hechos reales, nunca de inventar ni de afirmar algo falso para engañar (A la supone
+el espectador; no la digas como un hecho). La urgencia también tiene que ser real. Siguen mandando las 2 fuentes y las 110-160 palabras.
+
 ## Módulo 3 – Guion y escena 3D (vigente desde el 28 dic. 2026, por pedido del dueño)
 **Todos los videos: una sola historia contada en 3D hecho con código**, sin fotos ni imágenes de IA.
 Modelos a copiar: `contenido/guiones/2026-12-28-cueva-de-los-cristales.json` + `reel/src/historias/cuevaCristales.tsx`
