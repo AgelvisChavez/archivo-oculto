@@ -278,6 +278,10 @@
     "2027-01-01-belle-gunness": {
       "estado": "descartado",
       "enviado": "2026-12-31T14:40:14.910978-06:00"
+    },
+    "2027-01-01-amy-archer": {
+      "estado": "aprobado",
+      "enviado": "2026-12-31T17:10:12.511238-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -507,7 +511,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-31T16:40:08-06:00",
+    "hora": "2026-12-31T17:10:13-06:00",
     "actualizaciones": 0,
     "botones": []
   }
