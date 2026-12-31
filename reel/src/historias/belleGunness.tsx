@@ -6,7 +6,7 @@ import { Brillo, Camara, Cielo, Cifra, Historia3D, ORO, PropsToma, Puntos, suave
 // Historia: Belle Gunness, los anuncios para buscar marido y la granja de La Porte (1908).
 type V = [number, number, number];
 
-const Caja: React.FC<{ pos: V; dim: V; color: string; rot?: V; brilla?: number }> = ({ pos, dim, color, rot, brilla = 0 }) => (
+export const Caja: React.FC<{ pos: V; dim: V; color: string; rot?: V; brilla?: number }> = ({ pos, dim, color, rot, brilla = 0 }) => (
   <mesh position={pos} rotation={rot}>
     <boxGeometry args={dim} />
     <meshStandardMaterial color={color} emissive={color} emissiveIntensity={brilla} roughness={0.75} />
@@ -14,7 +14,7 @@ const Caja: React.FC<{ pos: V; dim: V; color: string; rot?: V; brilla?: number }
 );
 
 // Papel con texto dibujado (carta o periódico).
-const usePapel = (titulo: string, lineas: string[], fondo: string) => useMemo(() => {
+export const usePapel = (titulo: string, lineas: string[], fondo: string) => useMemo(() => {
   const c = document.createElement("canvas"); c.width = 700; c.height = 900;
   const x = c.getContext("2d")!;
   x.fillStyle = fondo; x.fillRect(0, 0, 700, 900);
@@ -31,7 +31,7 @@ const usePapel = (titulo: string, lineas: string[], fondo: string) => useMemo(()
 const CARTA = ["Saca todo tu dinero", "del banco", "y ven cuanto antes."];
 const AVISO = ["Viuda con granja", "busca marido."];
 
-const Papel: React.FC<{ pos: V; rot?: V; titulo: string; lineas: string[]; fondo: string; e?: number }> = ({ pos, rot, titulo, lineas, fondo, e = 1 }) => {
+export const Papel: React.FC<{ pos: V; rot?: V; titulo: string; lineas: string[]; fondo: string; e?: number }> = ({ pos, rot, titulo, lineas, fondo, e = 1 }) => {
   const mapa = usePapel(titulo, lineas, fondo);
   return (
     <mesh position={pos} rotation={rot} scale={e}>
@@ -41,7 +41,7 @@ const Papel: React.FC<{ pos: V; rot?: V; titulo: string; lineas: string[]; fondo
   );
 };
 
-const Monedas: React.FC<{ pos: V; n: number }> = ({ pos, n }) => (
+export const Monedas: React.FC<{ pos: V; n: number }> = ({ pos, n }) => (
   <group position={pos}>
     {Array.from({ length: n }, (_, i) => (
       <mesh key={i} position={[(i % 4) * 0.62 - 0.9 + 0.05 * random("mx" + i), Math.floor(i / 4) * 0.13, (random("mz" + i) - 0.5) * 0.2]}>
@@ -52,7 +52,7 @@ const Monedas: React.FC<{ pos: V; n: number }> = ({ pos, n }) => (
   </group>
 );
 
-const Persona: React.FC<{ pos: V; e?: number; color?: string; sombrero?: boolean; falda?: boolean }> = ({ pos, e = 1, color = "#0b0d14", sombrero, falda }) => (
+export const Persona: React.FC<{ pos: V; e?: number; color?: string; sombrero?: boolean; falda?: boolean }> = ({ pos, e = 1, color = "#0b0d14", sombrero, falda }) => (
   <group position={pos} scale={e}>
     <mesh position={[0, falda ? 0.75 : 0.95, 0]}>
       <cylinderGeometry args={[0.22, falda ? 0.62 : 0.34, falda ? 1.5 : 1.1, 20]} /><meshStandardMaterial color={color} roughness={0.9} />
@@ -73,7 +73,7 @@ const Maleta: React.FC<{ pos: V }> = ({ pos }) => (
   </group>
 );
 
-const Casa: React.FC<{ luz?: number; quemada?: boolean }> = ({ luz = 1, quemada }) => {
+export const Casa: React.FC<{ luz?: number; quemada?: boolean }> = ({ luz = 1, quemada }) => {
   const pared = quemada ? "#1a1210" : "#6b3b33";
   return (
     <group>
@@ -87,20 +87,20 @@ const Casa: React.FC<{ luz?: number; quemada?: boolean }> = ({ luz = 1, quemada 
   );
 };
 
-const Cerca: React.FC<{ z: number; x0?: number; x1?: number }> = ({ z, x0 = -7, x1 = 7 }) => (
+export const Cerca: React.FC<{ z: number; x0?: number; x1?: number }> = ({ z, x0 = -7, x1 = 7 }) => (
   <group>
     {Array.from({ length: Math.round((x1 - x0) / 0.8) + 1 }, (_, i) => <Caja key={i} pos={[x0 + i * 0.8, 0.4, z]} dim={[0.1, 0.8, 0.1]} color="#5a4532" />)}
     {[0.35, 0.65].map((y) => <Caja key={y} pos={[(x0 + x1) / 2, y, z]} dim={[x1 - x0, 0.07, 0.06]} color="#5a4532" />)}
   </group>
 );
 
-const Fondo: React.FC<{ rojo?: boolean }> = ({ rojo }) => (<>
+export const Fondo: React.FC<{ rojo?: boolean }> = ({ rojo }) => (<>
   <Cielo arriba="#02030a" abajo={rojo ? "#3a1004" : "#16223f"} />
   <Puntos n={350} caja={60} tam={0.16} color="#cfe0ff" semilla="estrellas" pos={[0, 22, -30]} />
   <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[120, 120]} /><meshStandardMaterial color="#171a22" roughness={1} /></mesh>
 </>);
 
-const Luces: React.FC<{ fuerte?: number }> = ({ fuerte = 1 }) => (<>
+export const Luces: React.FC<{ fuerte?: number }> = ({ fuerte = 1 }) => (<>
   <ambientLight intensity={0.55 * fuerte} />
   <directionalLight position={[4, 8, 9]} intensity={1.5 * fuerte} color="#b9ccff" />
 </>);
@@ -120,7 +120,7 @@ const Fuego: React.FC = () => {
 };
 
 // La viuda: silueta con ojos rojos.
-const Viuda: React.FC<{ pos: V; e?: number; ojos?: number }> = ({ pos, e = 1, ojos = 1 }) => (
+export const Viuda: React.FC<{ pos: V; e?: number; ojos?: number }> = ({ pos, e = 1, ojos = 1 }) => (
   <group position={pos} scale={e}>
     <Persona pos={[0, 0, 0]} falda color="#030305" />
     {ojos > 0.05 && [-0.09, 0.09].map((x) => (<group key={x}>
@@ -130,7 +130,7 @@ const Viuda: React.FC<{ pos: V; e?: number; ojos?: number }> = ({ pos, e = 1, oj
   </group>
 );
 
-const Tumba: React.FC<{ pos: V; rot?: number }> = ({ pos, rot = 0 }) => (
+export const Tumba: React.FC<{ pos: V; rot?: number }> = ({ pos, rot = 0 }) => (
   <group position={pos} rotation={[0, 0, rot]}>
     <Caja pos={[0, 0.7, 0]} dim={[1.2, 1.4, 0.3]} color="#4a4e5e" />
     <mesh position={[0, 1.4, 0]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.6, 0.6, 0.3, 24]} /><meshStandardMaterial color="#4a4e5e" roughness={0.75} /></mesh>

@@ -9,8 +9,9 @@ Cada día se anota la mejora probada y, 2 días después, su resultado (alcance,
 | 2026-12-29 | bosque-de-tunguska | El bosque cae en los primeros segundos, antes de explicar nada | Que se queden después del gancho | pendiente |
 | 2026-12-30 | tormenta-solar-1859 | Desde el primer fotograma se ve lo más raro: cable de batería suelto, chispas y un «0 baterías conectadas» grande | Menos gente que se va en los primeros 2 segundos (más segundos vistos que cascada-de-sangre, 7,6 s) | pendiente |
 | 2027-01-01 | reactor-natural-oklo | Primera frase sin «Imagina»: suelta de una vez el dato más raro («El planeta que pisas encendió, él solo, un reactor nuclear»), con el núcleo ya brillando | Que se queden después del gancho (más de 11,4 s, lo de cascada-de-sangre) | descartado: el dueño cambió de temas el 31 dic. |
+| 2027-01-01 | amy-archer | Storytelling con bucle de dopamina (PROCESO 2B) y villana | Más de 16 s vistos | pendiente |
 | 2027-01-02 | helio-en-el-sol | El primer fotograma junta un objeto de todos los días (un globo) con el Sol (repite la comparación cotidiana de cueva) | Más de 16 s vistos, lo que lleva cueva tras un día | descartado: el dueño cambió de temas el 31 dic. |
-| 2027-01-01 | belle-gunness | Primer tema nuevo (muertes, dinero, mujeres): abre con la carta que pide el dinero y «nadie volvió a verlo» | Más de 16 s vistos, lo que lleva cueva | pendiente |
+| 2027-01-01 | belle-gunness | Primer tema nuevo (muertes, dinero, mujeres): abre con la carta que pide el dinero y «nadie volvió a verlo» | Más de 16 s vistos, lo que lleva cueva | cancelado por el dueño, no salió |
 
 Punto de partida (métricas del 27 dic. 2026): los últimos videos se ven entre 8 y 17 segundos de media.
 El mejor de la última semana fue rana-congelada (17,2 s); el de más alcance, dientes-lapa (131 cuentas).
