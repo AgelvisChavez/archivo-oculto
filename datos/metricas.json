@@ -1341,7 +1341,7 @@
     ]
   },
   {
-    "fecha": "2026-12-30T10:57:18.211352-06:00",
+    "fecha": "2026-12-31T11:07:46.998816-06:00",
     "seguidores": 614,
     "reels": [
       {
@@ -1648,16 +1648,16 @@
         "video": "2026-12-24-rana-congelada",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-24T07:10:52.824542-06:00",
-        "views": 113,
-        "reach": 93,
+        "views": 114,
+        "reach": 94,
         "likes": 5,
         "comments": 1,
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 17054,
-        "ig_reels_video_view_total_time": 1671364,
-        "retencion_seg": 17.1
+        "ig_reels_avg_watch_time": 16895,
+        "ig_reels_video_view_total_time": 1672628,
+        "retencion_seg": 16.9
       },
       {
         "video": "2026-12-25-lago-nyos",
@@ -1708,46 +1708,61 @@
         "video": "2026-12-28-cueva-de-los-cristales",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-29T07:11:26.659933-06:00",
-        "views": 125,
+        "views": 126,
         "reach": 109,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 15987,
-        "ig_reels_video_view_total_time": 1710622,
-        "retencion_seg": 16.0
+        "ig_reels_avg_watch_time": 15789,
+        "ig_reels_video_view_total_time": 1721048,
+        "retencion_seg": 15.8
       },
       {
         "video": "2026-12-29-bosque-de-tunguska",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-30T07:11:25.492150-06:00",
-        "views": 10,
-        "reach": 3,
+        "views": 19,
+        "reach": 6,
         "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "ig_reels_avg_watch_time": 159340,
-        "ig_reels_video_view_total_time": 478020,
-        "retencion_seg": 159.3
+        "ig_reels_avg_watch_time": 56004,
+        "ig_reels_video_view_total_time": 504043,
+        "retencion_seg": 56.0
       },
       {
         "video": "2026-12-26-luz-del-sol",
         "categoria": "ciencia",
         "publicado": "2026-12-27T18:32:10.307983-06:00",
-        "views": 144,
+        "views": 147,
         "reach": 117,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
-        "ig_reels_avg_watch_time": 16292,
-        "ig_reels_video_view_total_time": 1938789,
-        "retencion_seg": 16.3
+        "ig_reels_avg_watch_time": 16223,
+        "ig_reels_video_view_total_time": 1946879,
+        "retencion_seg": 16.2
+      },
+      {
+        "video": "2026-12-30-tormenta-solar-1859",
+        "categoria": "ciencia y datos curiosos",
+        "publicado": "2026-12-31T07:11:44.508806-06:00",
+        "views": 16,
+        "reach": 6,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 23478,
+        "ig_reels_video_view_total_time": 140873,
+        "retencion_seg": 23.5
       }
     ]
   }
