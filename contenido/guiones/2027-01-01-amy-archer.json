@@ -1,0 +1,110 @@
+{
+ "formato": "reel",
+ "composicion": "Historia",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino como quien cuenta una historia de crimen: voz grave, fría e intrigante, con tensión, a ritmo rápido y sin pausas largas. Lee exactamente este texto:",
+ "tempo": 1.18,
+ "solo_voz": true,
+ "musica": "suspenso",
+ "id": "2027-01-01-amy-archer",
+ "historia": "amyArcher",
+ "publicar_desde": "2027-01-01",
+ "titulo": "Le pagabas para cuidarte de por vida… 🖤",
+ "descripcion": "Amy Archer cuidaba ancianos en Connecticut, y muchos morían poco después de darle su dinero. La condenaron por una muerte. ¿Cuántas fueron en realidad? Fuentes: History.com y Wikipedia. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#HistoriasReales",
+  "#CrimenReal",
+  "#Misterio",
+  "#Historia",
+  "#ArchivoOculto"
+ ],
+ "fuentes": [
+  {
+   "nombre": "history.com",
+   "url": "https://www.history.com/articles/arsenic-old-lace-real-murders"
+  },
+  {
+   "nombre": "wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Amy_Archer-Gilligan"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "trato",
+   "texto": "Pagabas mil dólares y ella prometía cuidarte hasta la muerte. Y la muerte llegaba pronto.",
+   "resaltar": [
+    "mil",
+    "muerte"
+   ]
+  },
+  {
+   "toma": "angel",
+   "texto": "Amy Archer parecía un ángel: cuidaba ancianos en su casa.",
+   "resaltar": [
+    "ángel"
+   ]
+  },
+  {
+   "toma": "ahorros",
+   "texto": "Gente que ya no podía valerse sola le entregaba sus ahorros.",
+   "resaltar": [
+    "ahorros"
+   ]
+  },
+  {
+   "toma": "cama",
+   "texto": "Todos creían que morían de viejos. Pero cada muerte le dejaba una cama libre para cobrar otra vez.",
+   "resaltar": [
+    "cobrar"
+   ]
+  },
+  {
+   "toma": "boda",
+   "texto": "Entonces se casó con un viudo con dinero. ¿Por fin había encontrado el amor?",
+   "resaltar": [
+    "dinero",
+    "amor"
+   ]
+  },
+  {
+   "toma": "testamento",
+   "texto": "A los tres meses, él estaba muerto y ella heredó todo. ¿El testamento? Parecía escrito con su letra.",
+   "resaltar": [
+    "muerto",
+    "letra"
+   ]
+  },
+  {
+   "toma": "huesped",
+   "texto": "Nadie la tocó. Hasta que Franklin, un huésped que se veía sano, murió en un solo día.",
+   "resaltar": [
+    "sano"
+   ]
+  },
+  {
+   "toma": "cartas",
+   "texto": "Su hermana encontró cartas donde Amy le exigía dinero, y acudió a un periódico.",
+   "resaltar": [
+    "cartas",
+    "periódico"
+   ]
+  },
+  {
+   "toma": "veneno",
+   "texto": "Abrieron cinco tumbas. Encontraron veneno. El mismo que ella compraba… para las ratas.",
+   "resaltar": [
+    "veneno",
+    "ratas"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "La condenaron por una sola muerte. En su casa hubo decenas. ¿Le habrías confiado a tu abuelo?",
+   "resaltar": [
+    "decenas",
+    "abuelo"
+   ]
+  }
+ ]
+}
