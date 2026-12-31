@@ -98,8 +98,7 @@ const Chispas: React.FC<{ pos: V; n?: number; alcance?: number }> = ({ pos, n = 
 // Mesa con el manipulador del telégrafo y la batería con su cable suelto.
 const SUELTO: V[] = [[-2.3, 0.45, 0], [-1.9, 1.0, 0.5], [-1.3, 0.6, 0.9], [-1.2, 0.1, 1.2]];
 const SALIDA: V[] = [[1.3, 0.2, 0], [2.2, 0.3, -0.4], [2.6, 1.6, -0.8], [2.7, 6, -1.2]];
-const PUESTO: V[] = [[-2.3, 0.45, 0], [-1.6, 0.95, 0.2], [-1.0, 0.5, 0.2], [-0.55, 0.0, 0.1]];
-const Telegrafo: React.FC<{ conectada?: boolean }> = ({ conectada }) => {
+const Telegrafo: React.FC = () => {
   const f = useCurrentFrame();
   const golpe = Math.floor(f / 5) % 3 === 0 ? 0 : 0.12; // el manipulador teclea
   return (
@@ -117,7 +116,7 @@ const Telegrafo: React.FC<{ conectada?: boolean }> = ({ conectada }) => {
           <mesh position={[0, 0.42, 0]}><cylinderGeometry args={[0.07, 0.07, 0.16, 16]} /><meshStandardMaterial color="#d9a441" /></mesh>
         </group>
       ))}
-      <Cable puntos={conectada ? PUESTO : SUELTO} color="#c0392b" />
+      <Cable puntos={SUELTO} color="#c0392b" />
       <Cable puntos={SALIDA} color="#e0a030" />
     </group>
   );
@@ -191,30 +190,6 @@ const Escena: React.FC<PropsToma> = ({ toma, k, t }) => {
     <Energia puntos={RAYO} n={9} vel={0.018} />
     <Chispas pos={[-1.2, 0.1, 1.2]} />
   </>);
-  if (toma === "normal") return (<>
-    <Camara pos={[1.2 - 2 * e, 3, 15.5 - e]} mira={[-0.2, 0.5, 0]} />
-    <Luces />
-    <Telegrafo conectada />
-    <Energia puntos={[[-2.3, 0.45, 0], [-0.55, 0.0, 0.1], [1.3, 0.2, 0], [2.2, 0.3, -0.4], [2.6, 1.6, -0.8], [2.7, 6, -1.2]]} n={12} vel={0.012} />
-  </>);
-  if (toma === "iman") {
-    const sacude = suave((k - 0.15) / 0.2), tiembla = Math.sin(t * 7) * 0.12 * sacude;
-    return (<>
-      <Camara pos={[0, 0.6, 15 - 1.5 * e]} mira={[0, -0.2, 0]} />
-      <Tierra r={1.7} pos={[0, 0.9, 0]} giro={3.6} />
-      {[2.3, 3, 3.8].map((R, i) => [-1, 1].map((l) => (
-        <mesh key={R * l} position={[l * R * 0.5, 0.9, 0]} rotation={[0, 0, tiembla * l * (i + 1) * 0.5]} scale={[1, 1.15 + tiembla, 1]}>
-          <torusGeometry args={[R * 0.5, 0.022, 8, 120]} /><meshBasicMaterial color="#59d8ff" transparent opacity={0.75 - i * 0.15} />
-        </mesh>
-      )))}
-      <group position={[-6 + 3.2 * suave(k / 0.3), 0.9, 0.5]}>
-        <Puntos n={260} caja={2.2} tam={0.18} color="#ff9a4a" semilla="golpe" />
-        <Brillo tam={2.4} color="#ff6a2a" fuerza={0.5 * (1 - suave((k - 0.3) / 0.3))} />
-      </group>
-      <Cable puntos={[[-5, -1.4, 1], [0, -1.7, 1.4], [5, -1.4, 1]]} color="#e0a030" r={0.05} />
-      {sacude > 0.5 && <Energia puntos={[[-5, -1.4, 1], [0, -1.7, 1.4], [5, -1.4, 1]]} n={14} vel={0.02} tam={0.7} />}
-    </>);
-  }
   if (toma === "linea") return (<>
     <Camara pos={[-1 + 2 * e, 1, 14]} mira={[0, -0.2, 0]} />
     <Luces />
@@ -294,8 +269,7 @@ const Contador: React.FC<PropsToma> = ({ toma, k, t }) => {
   if (toma === "gancho") [n, d] = ["0", "baterías conectadas"];
   if (toma === "linea") [n, d] = ["1859", "Boston ⇄ Portland"];
   if (toma === "viaje") [n, u, d] = ["<1", "día", "del Sol a la Tierra"];
-  if (toma === "aurora") [n, d] = ["Cuba", "hasta ahí llegaron las auroras"];
-  if (toma === "iman") [n, d] = ["Imán", "el de la Tierra, sacudido"];
+  if (toma === "aurora") [n, d] = ["Caribe", "hasta ahí llegaron las auroras"];
   if (!n) return null;
   // el primer dato se ve desde el primer fotograma
   return <Cifra n={n} u={u} d={d} t={toma === "gancho" ? 1 : t} color={toma === "gancho" || k > 0.6 ? ORO : "#fff"} />;
