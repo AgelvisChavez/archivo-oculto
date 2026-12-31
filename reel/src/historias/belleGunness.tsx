@@ -125,7 +125,7 @@ const Escena: React.FC<PropsToma> = ({ toma, k, t }) => {
     <Camara pos={[0, 0.2, 13 - 2.5 * e]} mira={[0, -0.2, 0]} />
     <Cielo arriba="#05040a" abajo="#1d120a" />
     <Luces />
-    <Papel pos={[0, 0.5, 0]} rot={[0, Math.sin(t * 0.8) * 0.12, -0.04]} titulo="La Porte" lineas={CARTA} fondo="#efe2c2" e={0.85 + 0.15 * suave(t * 2)} />
+    <Papel pos={[0, -0.15, 0]} rot={[0, Math.sin(t * 0.8) * 0.12, -0.04]} titulo="La Porte" lineas={CARTA} fondo="#efe2c2" e={0.85 + 0.15 * suave(t * 2)} />
     <Monedas pos={[0, -2.2, 1]} n={4 + Math.floor(14 * suave(k * 1.4))} />
     <Puntos n={60} caja={9} tam={0.08} color="#ffcf7a" semilla="polvo" />
   </>);
@@ -142,7 +142,7 @@ const Escena: React.FC<PropsToma> = ({ toma, k, t }) => {
     return (<>
       <Camara pos={[0, 2.2, 13 - e]} mira={[0, 1, 0]} />
       <Fondo /><Luces fuerte={1.3} />
-      <Papel pos={[0, 2.4 + 0.6 * e, -1]} rot={[0, Math.sin(t * 0.7) * 0.15, 0.03]} titulo="AVISOS" lineas={AVISO} fondo="#ded3bb" e={0.8} />
+      <Papel pos={[0, 1.55 + 0.4 * e, -1]} rot={[0, Math.sin(t * 0.7) * 0.15, 0.03]} titulo="AVISOS" lineas={AVISO} fondo="#ded3bb" e={0.8} />
       {[0, 1, 2].map((i) => {
         const x = -5.5 + llega(i) * (5.6 - i * 1.6);
         return (<group key={i}>
