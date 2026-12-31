@@ -31,3 +31,7 @@ luz-del-sol, 16,3 s y 117. Van en la parte alta, pero son dos videos: no prueba 
 3 cuentas, a pocas horas de salir) no sirve para comparar. La voz sigue dando «API key not valid».
 
 Cambio del 31 dic. (dueño): los temas de ciencia no atraen. Ahora son historias reales de muertes, dinero y mujeres.
+
+31 dic., tarde: belle-gunness se rehízo antes de salir, a pedido del dueño, con más maldad (abre con «No le digas a
+nadie», villana de ojos rojos, música de suspenso). La prueba de arriba se mide con esta versión. No se añadió otra
+mejora. Cueva ya cumplió 2 días: 15,8 s y 109 cuentas, contra 7,6 a 17,2 s de la semana anterior; no prueba nada.
