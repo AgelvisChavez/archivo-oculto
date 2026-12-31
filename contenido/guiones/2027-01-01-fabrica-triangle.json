@@ -1,0 +1,121 @@
+{
+ "formato": "reel",
+ "composicion": "Historia",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino como quien cuenta una historia de crimen: voz grave, fría e intrigante, con tensión, a ritmo rápido y sin pausas largas. Lee exactamente este texto:",
+ "tempo": 1.18,
+ "solo_voz": true,
+ "musica": "suspenso",
+ "id": "2027-01-01-fabrica-triangle",
+ "historia": "triangle",
+ "publicar_desde": "",
+ "titulo": "$400 para los jefes, $75 para la familia 🔒",
+ "descripcion": "Nueva York, 1911: una puerta cerrada con llave, 146 muertos y unos dueños que salieron libres. Fuentes: History.com y Wikipedia. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#HistoriasReales",
+  "#Historia",
+  "#Mujeres",
+  "#Dinero",
+  "#ArchivoOculto"
+ ],
+ "fuentes": [
+  {
+   "nombre": "history.com",
+   "url": "https://www.history.com/articles/triangle-shirtwaist-fire"
+  },
+  {
+   "nombre": "Wikipedia (copia)",
+   "url": "https://en-academic.com/dic.nsf/enwiki/206195"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "precio",
+   "texto": "Por cada muchacha que murió, sus jefes cobraron cuatrocientos dólares. Las familias, setenta y cinco.",
+   "resaltar": [
+    "cuatrocientos",
+    "setenta"
+   ]
+  },
+  {
+   "toma": "fabrica",
+   "texto": "Nueva York, mil novecientos once. En los pisos altos de una fábrica de blusas,",
+   "resaltar": [
+    "fábrica"
+   ]
+  },
+  {
+   "toma": "costura",
+   "texto": "cientos de mujeres cosen todo el día por muy poco dinero.",
+   "resaltar": [
+    "mujeres"
+   ]
+  },
+  {
+   "toma": "bolso",
+   "texto": "Antes de salir, les revisan el bolso. Los dueños temen que les roben tela.",
+   "resaltar": [
+    "bolso",
+    "roben"
+   ]
+  },
+  {
+   "toma": "candado",
+   "texto": "Por eso, una puerta se queda cerrada con llave.",
+   "resaltar": [
+    "llave"
+   ]
+  },
+  {
+   "toma": "fuego",
+   "texto": "Un sábado, casi a la hora de irse, algo se prende.",
+   "resaltar": [
+    "prende"
+   ]
+  },
+  {
+   "toma": "noabre",
+   "texto": "Corren a la puerta. No abre.",
+   "resaltar": [
+    "abre"
+   ]
+  },
+  {
+   "toma": "cifra",
+   "texto": "Murieron ciento cuarenta y seis personas. La mayoría, mujeres.",
+   "resaltar": [
+    "mujeres"
+   ]
+  },
+  {
+   "toma": "juicio",
+   "texto": "¿Y los dueños? Fueron a juicio. Salieron libres: nadie probó que supieran de la llave.",
+   "resaltar": [
+    "libres"
+   ]
+  },
+  {
+   "toma": "seguro",
+   "texto": "Después cobraron el seguro: unos sesenta mil dólares más de lo que perdieron.",
+   "resaltar": [
+    "sesenta",
+    "más"
+   ]
+  },
+  {
+   "toma": "otravez",
+   "texto": "Dos años después, uno volvió a cerrar con llave. La multa: veinte dólares.",
+   "resaltar": [
+    "veinte"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "Por ellas cambiaron las leyes. ¿Ya miraste si tu salida abre?",
+   "resaltar": [
+    "salida"
+   ]
+  }
+ ]
+}

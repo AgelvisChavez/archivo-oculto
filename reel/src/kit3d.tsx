@@ -154,6 +154,6 @@ export const Cifra: React.FC<{ n: string; u?: string; d?: string; t: number; col
 
 export type PropsToma = { toma: string; k: number; t: number };
 // Cada historia aporta su mundo 3D (Escena), sus contadores (Contador) y la línea de fuentes.
-export type Historia3D = { Escena: React.FC<PropsToma>; Contador: React.FC<PropsToma>; fuentes: string };
+export type Historia3D = { Escena: React.FC<PropsToma>; Contador: React.FC<PropsToma>; fuentes: string; cartel?: boolean };
 
 export { fontFamily };

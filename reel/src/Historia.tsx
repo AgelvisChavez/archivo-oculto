@@ -11,7 +11,7 @@ type Pal = { w: string; t: number; clave?: boolean };
 export const Historia: React.FC<ReelProps> = ({ audio, escenas, historia }) => {
   const h = HISTORIAS[historia ?? ""];
   if (!h) throw new Error(`Historia 3D no registrada en historias/index.ts: ${historia}`);
-  const { Escena, Contador, fuentes } = h;
+  const { Escena, Contador, fuentes, cartel } = h; // cartel: colores planos, sin estrellas y corte blanco
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const seg = frame / fps;
@@ -22,12 +22,14 @@ export const Historia: React.FC<ReelProps> = ({ audio, escenas, historia }) => {
   return (
     <AbsoluteFill style={{ fontFamily, background: "radial-gradient(circle at 50% 40%, #101a35 0%, #03040a 70%)" }}>
       <ThreeCanvas width={width} height={height} camera={{ fov: 45, position: [0, 0, 10] }}>
-        <Puntos n={500} caja={90} tam={0.22} color="#8fb2ff" semilla="fondo" />
+        {cartel ? null : <Puntos n={500} caja={90} tam={0.22} color="#8fb2ff" semilla="fondo" />}
         <Escena toma={toma} k={k} t={t} />
       </ThreeCanvas>
-      <AbsoluteFill style={{ background: "#ffb547", opacity: destello, mixBlendMode: "screen" }} />
+      <AbsoluteFill style={{ background: cartel ? "#fff" : "#ffb547", opacity: cartel ? destello * 0.6 : destello, mixBlendMode: "screen" }} />
       {/* sombra detrás del contador y de los subtítulos, para que se lean también sobre escenas claras */}
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, #00000080 0%, #00000070 22%, #0000 36%, #0000 60%, #00000088 74%, #00000088 100%)" }} />
+      <AbsoluteFill style={{ background: cartel
+        ? "linear-gradient(180deg, #0000 0%, #0000 62%, #00000099 72%, #00000099 82%, #0000 92%)"
+        : "linear-gradient(180deg, #00000080 0%, #00000070 22%, #0000 36%, #0000 60%, #00000088 74%, #00000088 100%)" }} />
       <Contador toma={toma} k={k} t={t} />
       <Subtitulos palabras={e.palabras as Pal[]} t={t} />
       <div style={{ position: "absolute", bottom: 330, width: "100%", textAlign: "center", color: "#ffffff77", fontSize: 26 }}>
