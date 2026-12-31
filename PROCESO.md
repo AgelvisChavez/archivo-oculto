@@ -29,6 +29,9 @@ Lee `datos/metricas.json` (si existe), `datos/estado.json` y la lista de `conten
 ## Módulo 1 – Elegir la historia
 1. UNA historia real sobre muertes, dinero o mujeres, con un gancho fuerte en el primer segundo y un final que
    deje una pregunta. La historia se entiende completa: quién, qué hizo, cómo se descubrió y cómo acabó.
+   **CON MALDAD (dueño, 31 dic. 2026: «los videos son muy aburridos»):** un villano claro, qué hizo y cómo engañaba,
+   tensión que sube, ambiente oscuro (silueta amenazante, ojos rojos, rojo y sombras), `"musica": "suspenso"`, voz
+   grave e intrigante y un golpe final. Sin inventar hechos y sin sangre. Modelo: `2027-01-01-belle-gunness`.
 2. Para que Instagram y Facebook no la limiten: sin sangre, cuerpos ni detalles de violencia, nada sexual y sin
    centrarse en niños víctimas. Para no acusar a nadie: casos antiguos o ya juzgados, y lo no probado se dice como duda.
 3. Si hay métricas, prioriza lo que tuvo más alcance y retención. No repitas temas.
@@ -53,7 +56,7 @@ billetes, monedas, trenes, fuego) con fondo oscuro. Sin caras de personas reales
 - 110-160 palabras (45-62 s), 7-9 escenas. Gancho que te hable a ti en la primera frase; cierre con pregunta.
 - Campos fijos: `"formato": "reel"`, `"composicion": "Historia"`, `"historia": "<clave>"`,
   `"motor_voz": "gemini"`, `"voz": "Aoede"` (la voz que eligió el dueño el 27 dic. 2026: NO la cambies),
-  `estilo_voz` igual al de `2026-12-28-cueva-de-los-cristales.json`, `"tempo": 1.12`, `"solo_voz": true`, `"musica": "calma"`, `titulo`, `descripcion`
+  `estilo_voz` igual al de `2027-01-01-belle-gunness.json` (no añadas texto después de «Lee exactamente este texto:», lo lee en voz alta), `"tempo": 1.18`, `"solo_voz": true`, `"musica": "suspenso"`, `titulo`, `descripcion`
   (con fuentes y "🤖 Animación y voz creadas con IA."), 5 hashtags, `fuentes`, `publicar_desde`.
 - Cada escena: `{"toma": "<nombre>", "texto": "...", "resaltar": [...]}`. Números escritos como se dicen.
 
