@@ -274,6 +274,10 @@
       "publicado": "2026-12-31T07:11:44.508806-06:00",
       "fb_id": "1167019222632765",
       "fb_link": "https://www.facebook.com/reel/1167019222632765"
+    },
+    "2027-01-01-belle-gunness": {
+      "estado": "aprobado",
+      "enviado": "2026-12-31T14:40:14.910978-06:00"
     }
   },
   "telegram_offset": 999130571,
@@ -503,7 +507,7 @@
   ],
   "telegram_chat_id": 115659387,
   "ultima_revision": {
-    "hora": "2026-12-31T14:10:08-06:00",
+    "hora": "2026-12-31T14:40:15-06:00",
     "actualizaciones": 0,
     "botones": []
   }
