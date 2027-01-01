@@ -5,6 +5,7 @@ import { cuevaCristales } from "./cuevaCristales";
 import { helioSol } from "./helioSol";
 import { luzDelSol } from "./luzDelSol";
 import { reactorOklo } from "./reactorOklo";
+import { theresaHumbert } from "./theresaHumbert";
 import { tunguska } from "./tunguska";
 import { tormentaSolar } from "./tormentaSolar";
 
@@ -18,4 +19,5 @@ export const HISTORIAS: Record<string, Historia3D> = {
   helioSol,
   belleGunness,
   amyArcher,
+  theresaHumbert,
 };

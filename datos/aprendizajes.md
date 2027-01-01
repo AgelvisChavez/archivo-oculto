@@ -12,6 +12,7 @@ Cada día se anota la mejora probada y, 2 días después, su resultado (alcance,
 | 2027-01-01 | amy-archer | Storytelling con bucle de dopamina (PROCESO 2B) y villana | Más de 16 s vistos | cancelado por el dueño (no le gustó), no salió |
 | 2027-01-02 | helio-en-el-sol | El primer fotograma junta un objeto de todos los días (un globo) con el Sol (repite la comparación cotidiana de cueva) | Más de 16 s vistos, lo que lleva cueva tras un día | descartado: el dueño cambió de temas el 31 dic. |
 | 2027-01-01 | belle-gunness | Primer tema nuevo (muertes, dinero, mujeres): abre con la carta que pide el dinero y «nadie volvió a verlo» | Más de 16 s vistos, lo que lleva cueva | cancelado por el dueño, no salió |
+| 2027-01-02 | therese-humbert | El primer fotograma muestra el objeto del misterio (caja fuerte sellada) con la villana asomada detrás, y la primera frase te pregunta por TU dinero | Más de 16 s vistos (cueva hizo 15,8 s) | pendiente: falta la voz |
 
 Punto de partida (métricas del 27 dic. 2026): los últimos videos se ven entre 8 y 17 segundos de media.
 El mejor de la última semana fue rana-congelada (17,2 s); el de más alcance, dientes-lapa (131 cuentas).
@@ -39,3 +40,6 @@ mejora. Cueva ya cumplió 2 días: 15,8 s y 109 cuentas, contra 7,6 a 17,2 s de 
 
 31 dic., corrida a mano: amy-archer entra a la cola para el 1 de enero (se mantiene la prueba ya anotada, sin otra mejora).
 Tunguska (56 s) y tormenta solar (23,5 s) tienen solo 6 cuentas cada una: no sirven para comparar.
+
+1 ene. 2027: Tunguska (56 s) y tormenta solar (23,5 s) siguen con 6 cuentas cada una: no prueban nada. La clave de la
+voz volvió a dar «API key not valid»: therese-humbert quedó con guion y escena listos, sin voz.

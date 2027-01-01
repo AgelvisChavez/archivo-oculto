@@ -1,0 +1,108 @@
+{
+ "formato": "reel",
+ "composicion": "Historia",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino como quien cuenta una historia de crimen: voz grave, fría e intrigante, con tensión, a ritmo rápido y sin pausas largas. Lee exactamente este texto:",
+ "tempo": 1.18,
+ "solo_voz": true,
+ "musica": "suspenso",
+ "id": "2027-01-02-therese-humbert",
+ "historia": "theresaHumbert",
+ "publicar_desde": "2027-01-02",
+ "titulo": "La caja fuerte que valía millones 🖤",
+ "descripcion": "Thérèse Humbert pidió fortunas prestadas contra una herencia guardada en una caja fuerte sellada. El millonario que se la dejó nunca existió. ¿Tú le habrías creído? Fuentes: Cambridge University Press, Edwardian Promenade y Wikipedia. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#HistoriasReales",
+  "#Estafa",
+  "#Misterio",
+  "#Historia",
+  "#ArchivoOculto"
+ ],
+ "fuentes": [
+  {
+   "nombre": "cambridge.org",
+   "url": "https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/swindle-of-the-century-fraud-finance-and-femininity-in-the-gilded-age/488A50C43BDB0530130CCD720BCDB085"
+  },
+  {
+   "nombre": "edwardianpromenade.com",
+   "url": "https://www.edwardianpromenade.com/gossip/laffaire-humbert/"
+  },
+  {
+   "nombre": "wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Humbert"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "caja",
+   "texto": "¿Le prestarías tus ahorros a una caja fuerte que nadie puede abrir? En Francia lo hicieron.",
+   "resaltar": [
+    "ahorros",
+    "nadie"
+   ]
+  },
+  {
+   "toma": "tren",
+   "texto": "Thérèse Humbert contaba que había salvado en un tren a un millonario americano.",
+   "resaltar": [
+    "millonario"
+   ]
+  },
+  {
+   "toma": "herencia",
+   "texto": "Al morir, él le dejó cien millones de francos. Estaban ahí dentro, sellados.",
+   "resaltar": [
+    "millones",
+    "sellados"
+   ]
+  },
+  {
+   "toma": "pleito",
+   "texto": "Pero unos sobrinos reclamaron la herencia. Hasta que terminara el juicio, nadie podía tocarla.",
+   "resaltar": [
+    "sobrinos",
+    "nadie"
+   ]
+  },
+  {
+   "toma": "prestamos",
+   "texto": "Así que ella pedía préstamos. Su suegro había sido ministro de Justicia: ¿quién iba a dudar?",
+   "resaltar": [
+    "préstamos",
+    "dudar"
+   ]
+  },
+  {
+   "toma": "hermanos",
+   "texto": "¿Y los sobrinos que la demandaban? Eran sus propios hermanos. Mientras peleaban, el dinero seguía llegando.",
+   "resaltar": [
+    "hermanos",
+    "dinero"
+   ]
+  },
+  {
+   "toma": "orden",
+   "texto": "Unos veinte años después, los acreedores se cansaron. Un tribunal ordenó abrir la caja.",
+   "resaltar": [
+    "abrir"
+   ]
+  },
+  {
+   "toma": "abierta",
+   "texto": "No había fortuna. Casi nada: unos hablan de un ladrillo, otros de un botón. El millonario jamás existió.",
+   "resaltar": [
+    "nada",
+    "jamás"
+   ]
+  },
+  {
+   "toma": "final",
+   "texto": "Huyó a España, la atraparon y le dieron cinco años. Después siguió jurando que el dinero existía. ¿Le habrías creído?",
+   "resaltar": [
+    "cinco",
+    "creído"
+   ]
+  }
+ ]
+}
