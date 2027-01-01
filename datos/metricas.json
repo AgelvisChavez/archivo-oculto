@@ -1341,7 +1341,7 @@
     ]
   },
   {
-    "fecha": "2026-12-31T11:07:46.998816-06:00",
+    "fecha": "2027-01-01T11:17:50.748626-06:00",
     "seguidores": 614,
     "reels": [
       {
@@ -1693,31 +1693,31 @@
         "video": "2026-12-27-cascada-de-sangre",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-27T07:11:41.903319-06:00",
-        "views": 55,
-        "reach": 47,
+        "views": 57,
+        "reach": 48,
         "likes": 3,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 3,
-        "ig_reels_avg_watch_time": 11376,
-        "ig_reels_video_view_total_time": 557431,
-        "retencion_seg": 11.4
+        "ig_reels_avg_watch_time": 11484,
+        "ig_reels_video_view_total_time": 574205,
+        "retencion_seg": 11.5
       },
       {
         "video": "2026-12-28-cueva-de-los-cristales",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-29T07:11:26.659933-06:00",
-        "views": 126,
-        "reach": 109,
+        "views": 127,
+        "reach": 110,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 5,
-        "ig_reels_avg_watch_time": 15789,
-        "ig_reels_video_view_total_time": 1721048,
-        "retencion_seg": 15.8
+        "ig_reels_avg_watch_time": 15650,
+        "ig_reels_video_view_total_time": 1721596,
+        "retencion_seg": 15.7
       },
       {
         "video": "2026-12-29-bosque-de-tunguska",
@@ -1753,16 +1753,16 @@
         "video": "2026-12-30-tormenta-solar-1859",
         "categoria": "ciencia y datos curiosos",
         "publicado": "2026-12-31T07:11:44.508806-06:00",
-        "views": 16,
-        "reach": 6,
-        "likes": 1,
+        "views": 144,
+        "reach": 116,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 1,
-        "ig_reels_avg_watch_time": 23478,
-        "ig_reels_video_view_total_time": 140873,
-        "retencion_seg": 23.5
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 11148,
+        "ig_reels_video_view_total_time": 1315580,
+        "retencion_seg": 11.1
       }
     ]
   }
