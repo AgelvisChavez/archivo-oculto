@@ -28,7 +28,7 @@ const CajaFuerte: React.FC<{ pos?: V; e?: number; abre?: number; sello?: boolean
   </group>
 );
 
-const Billetes: React.FC<{ n: number; t: number; ancho?: number }> = ({ n, t, ancho = 8 }) => (
+export const Billetes: React.FC<{ n: number; t: number; ancho?: number }> = ({ n, t, ancho = 8 }) => (
   <group>
     {Array.from({ length: n }, (_, i) => {
       const v = (t * (0.18 + 0.1 * random("bv" + i)) + random("by" + i)) % 1;
@@ -38,7 +38,7 @@ const Billetes: React.FC<{ n: number; t: number; ancho?: number }> = ({ n, t, an
   </group>
 );
 
-const Sala: React.FC<{ calida?: boolean }> = ({ calida }) => (<>
+export const Sala: React.FC<{ calida?: boolean }> = ({ calida }) => (<>
   <Cielo arriba="#040308" abajo={calida ? "#2a1508" : "#2a0608"} />
   <Luces fuerte={0.85} />
   <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[120, 120]} /><meshStandardMaterial color="#191218" roughness={1} /></mesh>

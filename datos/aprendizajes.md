@@ -43,3 +43,9 @@ Tunguska (56 s) y tormenta solar (23,5 s) tienen solo 6 cuentas cada una: no sir
 
 1 ene. 2027: Tunguska (56 s) y tormenta solar (23,5 s) siguen con 6 cuentas cada una: no prueban nada. La clave de la
 voz volvió a dar «API key not valid»: therese-humbert quedó con guion y escena listos, sin voz.
+
+2 ene. 2027. Mejora para cassie-chadwick: el primer fotograma ya está en movimiento (un pagaré de 2 millones cayendo,
+con la villana detrás) y la primera frase pregunta cuánto te prestarían a TI. Se espera más de 11,1 s vistos
+(tormenta solar con un día). therese-humbert sigue sin voz («API key not valid»).
+Pruebas anteriores, medida del 1 ene.: tormenta solar 11,1 s y 116 cuentas con un día publicado (esperábamos más de
+7,6 s; cascada ahora marca 11,5 s, o sea casi igual: no prueba nada). Tunguska, 56 s con 6 cuentas: no sirve.

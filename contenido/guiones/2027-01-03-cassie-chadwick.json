@@ -1,0 +1,112 @@
+{
+ "formato": "reel",
+ "composicion": "Historia",
+ "motor_voz": "gemini",
+ "voz": "Aoede",
+ "estilo_voz": "Lee en español latino como quien cuenta una historia de crimen: voz grave, fría e intrigante, con tensión, a ritmo rápido y sin pausas largas. Lee exactamente este texto:",
+ "tempo": 1.18,
+ "solo_voz": true,
+ "musica": "suspenso",
+ "id": "2027-01-03-cassie-chadwick",
+ "historia": "cassieChadwick",
+ "publicar_desde": "2027-01-03",
+ "titulo": "El papel que le abrió los bancos 🖤",
+ "descripcion": "Cassie Chadwick dejó caer un papel de dos millones de dólares y dijo ser hija de Andrew Carnegie. Los bancos le creyeron. ¿Tú le habrías prestado? Fuentes: Wikipedia, Museum of Hoaxes y FinHist. 🤖 Animación y voz creadas con IA.",
+ "hashtags": [
+  "#HistoriasReales",
+  "#Estafa",
+  "#Misterio",
+  "#Historia",
+  "#ArchivoOculto"
+ ],
+ "fuentes": [
+  {
+   "nombre": "wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Cassie_Chadwick"
+  },
+  {
+   "nombre": "hoaxes.org",
+   "url": "https://hoaxes.org/archive/permalink/cassie_chadwick"
+  },
+  {
+   "nombre": "finhist.com",
+   "url": "https://finhist.com/bank-runs/episodes/15300.html"
+  }
+ ],
+ "escenas": [
+  {
+   "toma": "pagare",
+   "texto": "¿Cuánto dinero te prestaría un banco si tu padre fuera multimillonario? Ella lo averiguó.",
+   "resaltar": [
+    "dinero",
+    "multimillonario"
+   ]
+  },
+  {
+   "toma": "mansion",
+   "texto": "Cassie Chadwick llevó a un abogado hasta la mansión de Andrew Carnegie y lo dejó esperando.",
+   "resaltar": [
+    "abogado",
+    "Carnegie"
+   ]
+  },
+  {
+   "toma": "caida",
+   "texto": "Adentro solo habló con una empleada. Pero al salir, se le cayó un papel.",
+   "resaltar": [
+    "solo",
+    "papel"
+   ]
+  },
+  {
+   "toma": "firma",
+   "texto": "Era un pagaré por dos millones de dólares, con la firma de Carnegie.",
+   "resaltar": [
+    "millones",
+    "firma"
+   ],
+   "golpe": true
+  },
+  {
+   "toma": "secreto",
+   "texto": "Entonces ella le pidió guardar el secreto: era su hija oculta. El secreto voló.",
+   "resaltar": [
+    "secreto",
+    "hija"
+   ]
+  },
+  {
+   "toma": "bancos",
+   "texto": "Los banqueros hacían fila para prestarle, soñando con cobrarle intereses enormes al millonario.",
+   "resaltar": [
+    "fila",
+    "intereses"
+   ]
+  },
+  {
+   "toma": "cobro",
+   "texto": "Años después, uno quiso recuperar casi doscientos mil dólares. Ella no podía pagar.",
+   "resaltar": [
+    "doscientos",
+    "pagar"
+   ]
+  },
+  {
+   "toma": "carnegie",
+   "texto": "Le preguntaron a Carnegie. Jamás había oído hablar de ella. La firma era falsa.",
+   "resaltar": [
+    "Jamás",
+    "falsa"
+   ],
+   "golpe": true
+  },
+  {
+   "toma": "final",
+   "texto": "Un banco quebró por prestarle. A ella le dieron más de diez años y murió presa. ¿Le habrías creído?",
+   "resaltar": [
+    "quebró",
+    "creído"
+   ]
+  }
+ ]
+}

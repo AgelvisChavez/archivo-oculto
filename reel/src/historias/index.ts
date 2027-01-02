@@ -1,6 +1,7 @@
 import type { Historia3D } from "../kit3d";
 import { amyArcher } from "./amyArcher";
 import { belleGunness } from "./belleGunness";
+import { cassieChadwick } from "./cassieChadwick";
 import { cuevaCristales } from "./cuevaCristales";
 import { helioSol } from "./helioSol";
 import { luzDelSol } from "./luzDelSol";
@@ -20,4 +21,5 @@ export const HISTORIAS: Record<string, Historia3D> = {
   belleGunness,
   amyArcher,
   theresaHumbert,
+  cassieChadwick,
 };
